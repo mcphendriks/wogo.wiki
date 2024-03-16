@@ -101,6 +101,7 @@ Om de twee weken een feedback-sessie.
 
 ## 1.6 Tech stack 
 
+[Link naar 2e fase onderzoek Tech-stack](https://github.com/mcphendriks/wogo/wiki/WEEK-03#20-heronderzoek-tech-stack)
 
 Voor het onderzoek van de een mogelijke tech-stack heb onderstaande mogelijk keuze gevonden op https://jamstack.org/. Bij het onderzoek heb ik de belanghebbende(stakeholders) goed in acht genomen. Bij het werken met de tech-stack komen immers meerdere partijen samen. De gebruiker die uiteindelijk met het systeem moet gaan werken én (medewerkers van) de opdrachtgever die het systeem gaat beheren.
 Daarom heb ik ervoor gekozen bij het onderzoeken van een mogelijke tech-stack verschillende invalshoeken te gebruiken.
