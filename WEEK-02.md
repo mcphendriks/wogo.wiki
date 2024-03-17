@@ -45,9 +45,6 @@ Elke sprint doe ik een sprint review en ga ik de taken van de volgende sprint do
 - **Wat kan verbeteren:**
   - [Identificeer gebieden voor verbetering]
 
-## 1.3 Meet-up opdrachtgever
-
-
 # 2.0 Ontwerpfase  🎨
 
 ## 2.1 Information architecture
