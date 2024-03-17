@@ -1,5 +1,7 @@
 _**Datum: 19-02-2024 tot 29-02-2024**_
 
+[@Projectboard taken week 2](https://github.com/users/mcphendriks/projects/17/views/4?filterQuery=week+2)
+
 # 1.0 Analysefase 🔎
 
 ## 1.1 Meeting opdrachtgever
