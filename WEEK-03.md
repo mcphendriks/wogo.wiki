@@ -15,6 +15,15 @@ Op basis van de projectvereisten wordt zorgvuldig zowel de Development Experienc
 ### 1.0 User Experience 
 📅 05-03-2024
 
+Voor een begrip van de gebruikerservaring van de WOGO website is er een klein onderzoek uitgevoerd, rekening houdend met de diverse aspecten die de UX beïnvloeden. Hierbij hebben we de kennis en ervaring die ik eerder heb opgedaan bij FDND met betrekking tot UX in acht genomen.  Het doel is inzicht inzicht te krijgen in de laaggeletterdheid, het bezit van apparaten en internetverbindingssnelheden onder zowel inwoners als toeristen in Amsterdam. De informatie uit dit onderzoek zal worden gebruikt om gedetailleerde persona's te creëren. Er Verschillende bronnen zijn geraadpleegd om een analyse uit te voeren. 
+
+> Tech-geletterdheid:
+   
+
+> Apparaten:
+  De doepgroep heeft een leefdtijd van 20 tot 45 jaar en volgens een table gebruiken de doelgroep verschillende apparaten 
+  zie excel bestand
+
 
 ### 2.1 Development Experience
 Het doel van dit onderzoek is om de Development experience (DX) van vier populaire web development frameworks, namelijk Svelte Kit, Nuxt, Next.js, en Astro, te onderzoeken.
