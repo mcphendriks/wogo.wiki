@@ -255,6 +255,10 @@ Het ontwikkelen van de WOGO-webpagina in een custom-code webpagina de performanc
 
 Kortom, het gebruik van custom-code-programmeertalen biedt meer flexibiliteit en controle over de optimalisaties die kunnen worden toegepast,
 
+## 4.0 Inspiratie
+<img width="400" alt="Screenshot 2024-03-21 at 22 42 39" src="https://github.com/mcphendriks/wogo/assets/106346778/02a0e1d6-b618-447a-ab42-f91d09c18b96">
+<img width="400" alt="Screenshot 2024-03-21 at 22 42 48" src="https://github.com/mcphendriks/wogo/assets/106346778/823bc8dd-af30-47cc-a092-673ba9f13c9e">
+<img width="400" alt="Screenshot 2024-03-21 at 22 43 00" src="https://github.com/mcphendriks/wogo/assets/106346778/5e5d7cf5-9e41-43b7-9cc9-ac489dad93ce">
 
 
 
