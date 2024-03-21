@@ -17,7 +17,7 @@ Uitleg gekregen over knelpunten huidige webapplicatie(WIXX). De door mij geschre
 <img width="800" alt="Screenshot 2024-03-21 at 19 59 32" src="https://github.com/mcphendriks/wogo/assets/106346778/7e62ea36-a718-45c9-acea-740815c558de">
 
 
-[Link naar briefing-presentatie in Figma]()
+[Link naar briefing]()
 
 - **Feedback:**
 
