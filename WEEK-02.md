@@ -46,19 +46,21 @@ Elke sprint doe ik een sprint review en ga ik de taken van de volgende sprint do
 
 # 2.0 Ontwerpfase  🎨
 
+Als ontwerper binnen dit project, ga ik gebruik maken van de ontwerpmethodes: Design Thinking en Atomic Design om een website te creëren die niet alleen gebruiksvriendelijk is, maar ook functioneel en visueel aantrekkelijk. 
+
 ## 2.1 Information architecture
 
 ###  2.1.1 Interface inventory WOGO
 📅 26-02-2024
 
-Om meer inzicht te krijgen in alle elementen van de oude WOGO-website heb ik een interface-audit gedaan. Dit hielp mij bij een duidelijk beeld krijgen van wat er momenteel is en herbruikbare elementen identificeren, zoals de knoppen het formulier en de navigatie balk. Er vallen mij een aantal dingen op zoals de knoppen die niet consistent zijn en de bepaalde pagina een overload aan informatie geven en er bijvoorbeeld dat er op 1 pagina 5x book knoppen staan met allemaal dezelfde functie.
+Om meer inzicht te krijgen in alle elementen van de oude WOGO-website heb ik een interface-audit gedaan. Dit hielp mij bij een duidelijk beeld krijgen van wat er momenteel is en herbruikbare elementen te identificeren, zoals de knoppen het formulier en de navigatie balk. Er vallen mij een aantal dingen op zoals de knoppen die niet consistent zijn en de bepaalde pagina een overload aan informatie geven. Bijvoorbeeld dat er op 1 pagina 5x book knoppen staan met allemaal dezelfde functie.
 
 <img width="700" alt="Screenshot 2024-03-07 at 10 21 30" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/959c98b2-0902-48fd-b0ea-70312f80e396">
 
 ### 2.1.2 Content inventory audit
 📅 27-02-2024
 
-De Content inventory geef mij inzicht over alle digitale inhoud die momenteel wordt gebruikt. 
+De Content inventory geeft mij inzicht over alle digitale inhoud die momenteel wordt gebruikt. 
 Het doel van een contentinventarisatie is niet om te beslissen welke content belangrijk of onbelangrijk is, maar om de content die al beschikbaar is te documenteren. 
 
 <img width="620" alt="Screenshot 2024-03-07 at 10 28 52" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/7d20aa88-f6e4-4869-8466-bbd3f9daea35">
@@ -83,6 +85,11 @@ Om dit project te laten slagen, heb ik mij verdiept in onderwerpen die ermee te 
 📅 27-02-2024 
 
 In het UX-ontwerpproces heb ik de UX-understand de Design Thinking-methode gebruikt om de problemen van de gebruiker te begrijpen. 
+
+Het UX-ontwerpproces: vanuit de ervaring van het ontwikkelen van een website met WOGO, wordt een “User Flow” gemaakt om de problemen te ontdekken waarmee de gebruiker wordt geconfronteerd met het gebruik van WOGO. Vervolgens wordt op basis van de verzamelde gegevens uit de vorige stap een prototype ontwikkeld. Ten slotte wordt de testmethode uitgevoerd om de bruikbaarheid van de prototypes te beoordelen. Mogelijke testmethoden kunnen gebruikersobservatie, enquêtes en bruikbaarheidstests zijn.  
+
+
+Het project is opgedeeld in 3 verschillende fasen: UX, UI en Front-end. Elke fase behandelt verschillende aspecten van webontwikkeling. In dit hoofdstuk is bij UX de Design Thinking-methode gebruikt om de problemen van de gebruiker te begrijpen en prototypes te ontwikkelen die deze problemen oplossen op basis van de resultaten van het gebruiksscenario en de testresultaten van de prototypes.
 
 
 # 3.0 Performance audit WOGO 
