@@ -84,12 +84,43 @@ Om dit project te laten slagen, heb ik mij verdiept in onderwerpen die ermee te 
 ### 2.2.1 UX-ontwerproces
 📅 27-02-2024 
 
-In het UX-ontwerpproces heb ik de UX-understand de Design Thinking-methode gebruikt om de problemen van de gebruiker te begrijpen. 
+Het project is opgedeeld in 3 verschillende fasen: UX, UI en Front-end. In de UX-fase gebruiken we de Design Thinking-methode. De methode wordt gebruikt om de problemen van de gebruiker te begrijpen en prototypes te ontwikkelen die deze problemen oplossen op basis van de resultaten van het gebruiksscenario en de testresultaten van de prototypes.
 
-Het UX-ontwerpproces: vanuit de ervaring van het ontwikkelen van een website met WOGO, wordt een “User Flow” gemaakt om de problemen te ontdekken waarmee de gebruiker wordt geconfronteerd met het gebruik van WOGO. Vervolgens wordt op basis van de verzamelde gegevens uit de vorige stap een prototype ontwikkeld. Ten slotte wordt de testmethode uitgevoerd om de bruikbaarheid van de prototypes te beoordelen. Mogelijke testmethoden kunnen gebruikersobservatie, enquêtes en bruikbaarheidstests zijn.  
+UX-ontwerp in 3 stappen:
+1. Eerst ontdekken we gebruikersproblemen met WOGO door een "User Flow" te maken. 
+2. Daarna ontwikkelen we een prototype gebaseerd op wat we vinden. 
+3. Tenslotte testen we het prototype op gebruiksvriendelijkheid met observaties, enquêtes en bruikbaarheidstests.
+
+#### UX-understand
+Onderstaan heb ik een user flow test gemaakt van de huidige WOGO-website.
+
+ 
+> <img width="400" alt="Screenshot 2024-03-21 at 21 08 38" src="https://github.com/mcphendriks/wogo/assets/106346778/8fc4abc1-fa41-47d7-85b8-9ea0954b1c92">
+> <img width="200" alt="Screenshot 2024-03-21 at 21 08 45" src="https://github.com/mcphendriks/wogo/assets/106346778/2bae4cde-6ea7-40b9-86a5-f5bda35a214e">
+
+> <img width="400" alt="Screenshot 2024-03-21 at 21 14 59" src="https://github.com/mcphendriks/wogo/assets/106346778/2e34d1ca-a572-42cc-b943-0198822eb409">
+> <img width="200" alt="Screenshot 2024-03-21 at 21 15 12" src="https://github.com/mcphendriks/wogo/assets/106346778/96ab2a84-92d3-4d82-a937-f39c687f2125">
 
 
-Het project is opgedeeld in 3 verschillende fasen: UX, UI en Front-end. Elke fase behandelt verschillende aspecten van webontwikkeling. In dit hoofdstuk is bij UX de Design Thinking-methode gebruikt om de problemen van de gebruiker te begrijpen en prototypes te ontwikkelen die deze problemen oplossen op basis van de resultaten van het gebruiksscenario en de testresultaten van de prototypes.
+> <img width="400" alt="Screenshot 2024-03-21 at 21 16 33" src="https://github.com/mcphendriks/wogo/assets/106346778/2cf6fea0-5a8d-4848-9dc7-67a63a46a426">
+> <img width="200" alt="Screenshot 2024-03-21 at 21 16 40" src="https://github.com/mcphendriks/wogo/assets/106346778/693108c5-16eb-41e3-b4aa-0f4869b919ff">
+
+> <img width="400" alt="Screenshot 2024-03-21 at 21 19 36" src="https://github.com/mcphendriks/wogo/assets/106346778/842c08c7-9049-4876-bcb3-b0c0dd97517c">
+> <img width="200" alt="Screenshot 2024-03-21 at 21 19 46" src="https://github.com/mcphendriks/wogo/assets/106346778/3c6e3053-a2fc-4a36-a57b-6ecacbee64fd">
+
+> <img width="400" alt="Screenshot 2024-03-21 at 21 21 14" src="https://github.com/mcphendriks/wogo/assets/106346778/2dc070ef-3c06-4afb-b76b-5da939b643ea">
+> <img width="200" alt="Screenshot 2024-03-21 at 21 21 23" src="https://github.com/mcphendriks/wogo/assets/106346778/17d1b3cc-653d-46d1-a581-3bb2b34212aa">
+
+
+> <img width="400" alt="Screenshot 2024-03-21 at 21 22 18" src="https://github.com/mcphendriks/wogo/assets/106346778/694844b1-3028-42a7-a29f-869f787821f2">
+> <img width="200" alt="Screenshot 2024-03-21 at 21 22 24" src="https://github.com/mcphendriks/wogo/assets/106346778/8298b56e-fff1-4545-b97e-f333f152d393">
+
+
+> <img width="400" alt="Screenshot 2024-03-21 at 21 23 16" src="https://github.com/mcphendriks/wogo/assets/106346778/d7bf4d08-4a4a-4baa-8b17-193855d1ce26">
+> <img width="200" alt="Screenshot 2024-03-21 at 21 23 23" src="https://github.com/mcphendriks/wogo/assets/106346778/179bfb02-1190-42de-8887-29991897b67a">
+
+
+
 
 
 # 3.0 Performance audit WOGO 
