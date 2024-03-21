@@ -51,7 +51,7 @@ Elke sprint doe ik een sprint review en ga ik de taken van de volgende sprint do
 ###  2.1.1 Interface inventory WOGO
 📅 26-02-2024
 
-Om meer inzicht te krijgen in alle elementen van de oud website heb ik een interface-audit gedaan. Dit hielp mij bij een duidelijk beeld krijgen van wat er momenteel is en herbruikbare elementen identificeren, zoals de knoppen het formulier en de navigatie balk. Er vallen mij een aantal dingen op zoals de knoppen die niet consistent zijn en de bepaalde pagina een overload aan informatie geven en er bijvoorbeeld dat er op 1 pagina 5x book knoppen staan met allemaal dezelfde functie.
+Om meer inzicht te krijgen in alle elementen van de oude WOGO-website heb ik een interface-audit gedaan. Dit hielp mij bij een duidelijk beeld krijgen van wat er momenteel is en herbruikbare elementen identificeren, zoals de knoppen het formulier en de navigatie balk. Er vallen mij een aantal dingen op zoals de knoppen die niet consistent zijn en de bepaalde pagina een overload aan informatie geven en er bijvoorbeeld dat er op 1 pagina 5x book knoppen staan met allemaal dezelfde functie.
 
 <img width="700" alt="Screenshot 2024-03-07 at 10 21 30" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/959c98b2-0902-48fd-b0ea-70312f80e396">
 
