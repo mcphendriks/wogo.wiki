@@ -43,16 +43,16 @@ De doelstellingen voor de opdrachtgever zijn het herontwerpen en optimaliseren v
 #### 1.4.2 Oplevering
 * Een volledig responsive webapplicatie die voldoet aan webstandaarden.
 * Een dynamische app-like gebruiksvriendelijke interface.
-* Een content management system(CMS)voor eenvoudig beheer van de inhoud van de webapplicatie.
+* Een content management system(CMS)
 * Gedetailleerde readme van het project, inclusief technische specificaties en instructies voor het beheer en onderhoud van de webapplicatie.
 * Hosting: Selectie van een geschikte hostingomgeving
 * Kostenoverzicht: Licentiekosten CMS, beveilingskosten en hostingkosten.
 
 #### 1.4.3 Planning
 De planning met voor alle belangrijke milestones.
-Week 1-2 Projectvoorbereiding
-Week 3-4 Ontwerp van de gebruikersinterface
-WEEK 5-6 Project opzetten, basis functionaliteiten
+* Week 1-2 Projectvoorbereiding.
+* Week 3-4 Ontwerp van de gebruikersinterface.
+* WEEK 5-6 Project opzetten, basis functionaliteiten, Contentful(CMS inrichten).
  
 #### 1.4.4 Noodzakelijk om te kunnen starten
 * Aanleveren van alle benodigde content.
@@ -62,14 +62,40 @@ WEEK 5-6 Project opzetten, basis functionaliteiten
 Mijzelf als frontend developer en eventueel nog iemand die kan bijspringen?
 
 #### 1.4.7 Techniek
-Sveltekit, HTML, CSS, JavaScript, Typescript, Figma, Vercel, Stripe, shopify of Wordpess
+
+> Ontwikkelingsframeworks en -libraries
+
+> * SvelteKit
+
+> Programmeer- en Opmaaktalen
+
+> * HTML
+> * CSS
+> * TypeScript
+
+> Ontwerptools
+
+> * Figma
+
+> Deployment en Hosting Services
+
+> * Vercel
+
+> Betalingsprocessors
+
+> * Stripe
+
+> Content Management System (CMS)
+
+> * Contentful
 
 #### 1.4.9 Specificaties en eisen
-**Responsive website**
-**Gebruiksvriendelijke interface**
-**Snelle laadtijd**
-**Goede vindbaarheid in zoekmachines**
-**Volledig functioneel op alle browsers **
+
+* **Responsive website**
+* **Gebruiksvriendelijke interface**
+* **Snelle laadtijd**
+* **Goede vindbaarheid in zoekmachines**
+* **Volledig functioneel op alle browsers**
 
 #### 1.4.10 Externe obstakels
 * Vertragingen bij de levering van content
@@ -85,13 +111,13 @@ Sveltekit, HTML, CSS, JavaScript, Typescript, Figma, Vercel, Stripe, shopify of 
 
 #### 1.4.12 Contact
 **Communicatiekanaal:** 
-Whats-app groep telefoon, videobellen.
+* Whats-app groep telefoon, videobellen.
  
-**Updates project:** |
-Wekelijkse stand-up op maandag.
+**Updates project:** 
+* Wekelijkse stand-up op maandag.
 
 **Feedbackproces:**
-Om de twee weken een feedback-sessie.
+* Om de twee weken een feedback-sessie.
 
 
 
