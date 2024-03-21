@@ -17,19 +17,21 @@ Uitleg gekregen over knelpunten huidige webapplicatie(WIXX). De door mij geschre
 <img width="800" alt="Screenshot 2024-03-21 at 19 59 32" src="https://github.com/mcphendriks/wogo/assets/106346778/7e62ea36-a718-45c9-acea-740815c558de">
 
 
-[Link naar briefing]()
+[Link naar briefing](https://github.com/mcphendriks/wogo/wiki/WEEK-01#10-analyseren-)
 
 - **Feedback:**
 
 Opdrachtgever gaf de volgende feedback: 
 
-- Bedoel je met app op pagina 4, ook de website? We willen wel een app uiteindelijk maar eerst dat de website goed loopt.
+Feedback: Bedoel je met app op pagina 4, ook de website? We willen wel een app uiteindelijk maar eerst dat de website goed loopt.
 
-<code style="color : blue">Aangeven dat ik met webapp het volgende bedoelde: Een website is anders dan een webapp. Een website is namelijk het overbrengen van informatie terwijl het doel van een webapp.</code>
+Reactie: Een website presenteert voornamelijk informatie, terwijl een webapplicatie interactieve diensten en functionaliteiten biedt.
 
-- ⁠Denk wel dat t belangrijk is bij opdracht omschrijving om goed onderscheid te maken tussen het reseveringsysteem wat conflicten oplost voor de cocktail walk kaartjes (dus het verkoop van de hele tour, pre-paid drinks bij meerdere bars) zodat alle drie bars een melding krijgen en het resevering systeem voor alleen het boeken van 1 drankje bij 1 bar ( het los verkoop van pre-paid drinks bij 1 bar) Dit was nog alleen beetje onduidelijk vanuit de tekst
+Feedback: Denk wel dat t belangrijk is bij opdracht omschrijving om goed onderscheid te maken tussen het reseveringsysteem wat conflicten oplost voor de cocktail walk kaartjes (dus het verkoop van de hele tour, pre-paid drinks bij meerdere bars) zodat alle drie bars een melding krijgen en het resevering systeem voor alleen het boeken van 1 drankje bij 1 bar ( het los verkoop van pre-paid drinks bij 1 bar) Dit was nog alleen beetje onduidelijk vanuit de tekst
 
-<code style="color : blue">Bovenstaande verwerkt zie voorbeeld:</code>
+Feedback verwerkt: 
+
+* WOGO wil een oplossing voor het reserveringssysteem voor losse tickets bij een specifieke bar, gericht op individuele aankopen van prepaid drankjes.
 
 
 ## 1.2 Planning 
@@ -42,19 +44,14 @@ Elke sprint doe ik een sprint review en ga ik de taken van de volgende sprint do
 <img width="500" alt="Screenshot 2024-02-21 at 10 56 56" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/c6ee1427-f929-485b-9344-72ea03bfd1df">
 <img width="200" alt="Screenshot 2024-02-21 at 10 57 17" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/e147ac6b-ca29-4ca1-87dd-f687adcfab8a">
 
-- **Wat ging goed:**
-  - [Beschrijf positieve aspecten van je werkzaamheden]
-
-- **Wat kan verbeteren:**
-  - [Identificeer gebieden voor verbetering]
-
 # 2.0 Ontwerpfase  🎨
 
 ## 2.1 Information architecture
+
 ###  2.1.1 Interface inventory WOGO
 📅 26-02-2024
 
-Om meer inzicht te krijgen in alle elementen van de oud  website heb ik een interface-audit gedaan. Dit hielp mij bij een duidelijk beeld krijgen van wat er momenteel is en herbruikbare elementen identificeren, zoals de knoppen het formulier en de navigatie balk. Er vallen mij een aantal dingen op zoals de knoppen die niet consistent zijn en de bepaalde pagina een overload aan informatie geven en er bijvoorbeeld dat er op 1 pagina 5x book knoppen staan met allemaal dezelfde functie.
+Om meer inzicht te krijgen in alle elementen van de oud website heb ik een interface-audit gedaan. Dit hielp mij bij een duidelijk beeld krijgen van wat er momenteel is en herbruikbare elementen identificeren, zoals de knoppen het formulier en de navigatie balk. Er vallen mij een aantal dingen op zoals de knoppen die niet consistent zijn en de bepaalde pagina een overload aan informatie geven en er bijvoorbeeld dat er op 1 pagina 5x book knoppen staan met allemaal dezelfde functie.
 
 <img width="700" alt="Screenshot 2024-03-07 at 10 21 30" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/959c98b2-0902-48fd-b0ea-70312f80e396">
 
@@ -79,32 +76,26 @@ Om de website en structuur beter te begrijpen(inhoudshiërachie) en alle pagina'
 ## 2.2 UX/UI
 📅 27-02-2024
 
-Om dit project te laten slagen, heb ik onderwerpen bestudeerd die verband houden met dit project.De disciplines die erbij betrokken zijn, zijn UI-ontwerp, UX-ontwerp en Front-end ontwikkeling. Voordat we beginnen, moeten we begrijpen wat de verschillen zijn en hoe deze disciplines samenhangen: UI, UX en Front-end Development.
+Om dit project te laten slagen, heb ik mij verdiept in onderwerpen die ermee te maken hebben. We praten over drie belangrijke dingen: hoe het eruitziet (UI-ontwerp), hoe het voelt (UX-ontwerp) en hoe we het bouwen (Front-end ontwikkeling). Voordat we aan de slag gaan, is het handig om te snappen wat precies het verschil is tussen deze drie en hoe ze samenwerken. 
 
-[Link Figma UX/UI](https://www.figma.com/file/iq4idRZtm9nEvCP3wEEW3S/WOGO?type=design&node-id=200-320&mode=design&t=MVP7fZzn6rvIkEbL-0)
+<img width="1371" alt="Screenshot 2024-03-21 at 20 16 48" src="https://github.com/mcphendriks/wogo/assets/106346778/72460fd3-7ba5-4674-ab2a-2400ac843ffa">
 
 ### 2.1 UX-ontwerproces
 📅 27-02-2024 
+
 In het UX-ontwerpproces heb ik de UX-understand de Design Thinking-methode gebruikt om de problemen van de gebruiker te begrijpen. 
 
-[Link naar UX-understand Figma-file](https://www.figma.com/file/iq4idRZtm9nEvCP3wEEW3S/WOGO?type=design&node-id=265-1247&mode=design&t=MVP7fZzn6rvIkEbL-0)
-
-   
 
 # 3.0 Performance audit WOGO 
 📅 28-02-2024
 
 Huidige website gebouwd met Wix. Cocktail drinkers ervaren vertraging, lange laadtijd bij het maken van reserveringen. Dit heeft invloed op het koopgedrag. Daarnaast het handmatig annuleren van een boekingen van klanten 
 
-## 3.1 Onderzoeksdoelen:
-* P1: Hoeveel invloed heeft het gebruik van Wix-website op de presentatie en snelheid van een webpagina. Bied custom-code meer mogelijkheden?
-* P2: is de Wix-website een rem op de schaalbaarheid, in hoeverre is dit een zorg, met als doel mogelijke beperkingen.
-* P3: Hoe de implementatie van een op maat gemaakt framework de beperking op huidge platform oplossen,  met als doel een meer gepersonaliseerde en efficiënte website-ervaring te bieden.
-
 Tijdens de analyse heb ik gebruik gemaakt van [PageSpeed Insights](https://pagespeed.web.dev) om de performance WOGO te testen.
+
 [🔗Link naar PageSpeed](https://pagespeed.web.dev/analysis/https-www-wogoamsterdam-com/zgr5adbyes?form_factor=mobile)
 
-## 3.2 P1: Hoeveel invloed heeft het gebruik van Wix-website op de presentatie en snelheid van een webpagina. Bied custom-code meer mogelijkheden?
+## 3.2  Hoeveel invloed heeft het gebruik van Wix-website op de presentatie en snelheid van een webpagina. Bied custom-code meer mogelijkheden?
 <img width="500" alt="Screenshot 2024-03-07 at 10 41 31" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/c77f6d60-f3a9-4d16-926e-c1b79b3447c6">
 De algehele laadsnelheid(Speed index) is 13.8s voor mobiel, idealiter is dit 4-5s.
 
