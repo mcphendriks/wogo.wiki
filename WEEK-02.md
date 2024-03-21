@@ -14,9 +14,10 @@ Uitleg gekregen over knelpunten huidige webapplicatie(WIXX). De door mij geschre
 ### 1.1.1  Briefing
 📅 19-02-2024
 
-<img width="400" alt="Screenshot 2024-02-20 at 13 10 51" src="https://github.com/mcphendriks/WOGO-web/assets/106346778/ca9050f0-8cc9-4e86-8b75-88a80de336ca">
+<img width="800" alt="Screenshot 2024-03-21 at 19 59 32" src="https://github.com/mcphendriks/wogo/assets/106346778/7e62ea36-a718-45c9-acea-740815c558de">
 
-[Link naar briefing-presentatie in Figma](https://www.figma.com/file/iq4idRZtm9nEvCP3wEEW3S/WOGO?type=design&node-id=265%3A1225&mode=dev&t=Mqkizxf6Lk1yJTZh-1)
+
+[Link naar briefing-presentatie in Figma]()
 
 - **Feedback:**
 
