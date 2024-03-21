@@ -200,7 +200,6 @@ Het "beperkte ecosysteem" of "minder bibliotheken" is eigenlijk geen probleem va
 
 Voor een vergelijking die misschien wat gedateerd is: een React/Vue/etc-specifieke bibliotheek lijkt op een jQuery-plug-in. Je moet de conventies volgen voor React/Vue/jQuery om JavaScript ermee te laten werken. Met Svelte daarentegen kun je de reguliere JavaScript-bibliotheek gebruiken.
 
-## Aanpak Project 
 
 #### Materiaal
 - https://medium.com/swlh/what-is-dx-developer-experience-401a0e44a9d9
