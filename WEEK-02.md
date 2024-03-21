@@ -55,14 +55,14 @@ Om meer inzicht te krijgen in alle elementen van de oude WOGO-website heb ik een
 
 <img width="700" alt="Screenshot 2024-03-07 at 10 21 30" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/959c98b2-0902-48fd-b0ea-70312f80e396">
 
-#### 2.1.2 Content inventory audit
+### 2.1.2 Content inventory audit
 📅 27-02-2024
+
 De Content inventory geef mij inzicht over alle digitale inhoud die momenteel wordt gebruikt. 
 Het doel van een contentinventarisatie is niet om te beslissen welke content belangrijk of onbelangrijk is, maar om de content die al beschikbaar is te documenteren. 
 
 <img width="620" alt="Screenshot 2024-03-07 at 10 28 52" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/7d20aa88-f6e4-4869-8466-bbd3f9daea35">
 
-[Link naar content inventory in figma-file](https://www.figma.com/file/iq4idRZtm9nEvCP3wEEW3S/WOGO?type=design&node-id=245%3A841&mode=dev&t=MVP7fZzn6rvIkEbL-1)
 
 ### 2.1.3  Site-map
 📅 27-02-2024
@@ -71,7 +71,6 @@ Om de website en structuur beter te begrijpen(inhoudshiërachie) en alle pagina'
 
 <img width="500" alt="Screenshot 2024-03-07 at 10 15 08" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/ec9cd3ec-92e9-468b-814b-4518dfca77e0">
 
-[🔗 Link naar Figma Sitemap](https://www.figma.com/file/iq4idRZtm9nEvCP3wEEW3S/WOGO?type=design&node-id=260-4989&mode=design&t=MVP7fZzn6rvIkEbL-0)
 
 ## 2.2 UX/UI
 📅 27-02-2024
