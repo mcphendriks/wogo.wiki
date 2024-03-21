@@ -25,7 +25,7 @@ Na het gesprek met Cyd aan dat het complex is om woocommerce te gebruiken.
 ## Sprint review Team
 📅 20-03-2024
 
-## GraphQL fetchen
+## GraphQL inrichten
 📅 20-03-2024
 
 ## Sprint review opdrachtgever
