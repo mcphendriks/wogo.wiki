@@ -1,27 +1,43 @@
-_**Datum: 04-03-2024 tot 08-03-2024**_
-
-
+Datum: 04-03-2024 tot 08-03-2024
 
 ## 1.0 Analyseren 
 
 ***
+
+### 1.1 Heronderzoek Tech-stack 
+📅 05-03-2024
+
+* De fase van front-end ontwikkeling: 
+Op basis van de projectvereisten wordt zorgvuldig zowel de Development Experience (DX) als de Content Management Experience (CX) onderzocht. Na dit onderzoek wordt er een geschikte technologie stack gekozen die optimaal aansluit bij de behoeften van de opdrachtgever, gebruiker en ontwikkelaar. Vervolgens wordt de ontwikkelomgeving ingericht met een logische mappenstructuur en koppelen we het CMS. Om snel van start te gaan, wordt er een basis responsive lay-out ontworpen.In latere fasen worden de complexere functionaliteiten toegevoegd, zoals een reserveringssysteem en een login systeem. Er worden regelmatig tests uit op verschillende browsers en apparaten uitgevoerd om een brede compatibiliteit te waarborgen. De code wordt voortdurend aangepast op basis van feedback, waardoor er een iteratieve en responsieve ontwikkelingsaanpak wordt gehanteerd.
+
+* [Link naar eerste bevindingen.](https://github.com/mcphendriks/WOGO-webapp/wiki/WEEK-01#13-development-experience)
+
 ### 1.0 User Experience 
 📅 04-03-2024
 
 
-### 2.0 Onderzoeksfase 2e Tech-stack 
-📅 05-03-2024
+### 2.1 Development Experience
+Het doel van dit onderzoek is om de Development experience (DX) van vier populaire web development frameworks, namelijk Svelte Kit, Nuxt, Next.js, en Astro, te onderzoeken.
 
-* [Link naar eerste bevindingen.](https://github.com/mcphendriks/WOGO-webapp/wiki/WEEK-01#13-development-experience)
+[Link naar onderzoek DX](https://www.figma.com/file/iq4idRZtm9nEvCP3wEEW3S/WOGO?type=design&node-id=138%3A331&mode=dev&t=RJ2KBkBtJMLWvpwe-1)
 
-#### 2.1 Development Experience
+<img width="200" alt="Screenshot 2024-03-21 at 23 03 34" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/5c105efd-6dab-42a0-85af-9832b2fbeaf8">
 
+#### Sveltekit 
+<img width="393" alt="Screenshot 2024-03-21 at 23 04 57" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/3a9656df-ea75-4100-abb0-51e297db3522">
 
+#### Astro
+<img width="468" alt="Screenshot 2024-03-21 at 23 05 09" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/dbb5d1ac-c1e7-4520-a8e1-c714c1b1c15e">
 
-#### Conclusie DX
+#### Nuxt
+<img width="466" alt="Screenshot 2024-03-21 at 23 05 17" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/6976b94a-ab29-48a6-aa81-ee941ada2e31">
+
+#### Next.js 
+<img width="474" alt="Screenshot 2024-03-21 at 23 05 25" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/93102913-8d27-44db-9f9e-54bb0853de59">
+
+##### Conclusie DX
 
 In deze conclusie geef ik mijn persoonlijke voorkeur voor de pluspunten en nadelen van het bovengenoemde onderzoek naar de development experience (DX) van vier populaire frontend-frameworks, namelijk Svelte Kit, Nuxt, Next.js en Astro.
-
 
 | Framework  | Pluspunten  | nadelen |
 | ------------- | ------------- | ------------- |
@@ -29,7 +45,6 @@ In deze conclusie geef ik mijn persoonlijke voorkeur voor de pluspunten en nadel
 | Astro  |  Dicht bij webstandaarden, minder complexiteit in vergelijking met andere frameworks. SEO is erg sterk | Astro is mogelijk minder geschikt voor toepassingen die zeer interactieve gebruikersinterfaces vereisen, Het ontbreken van ingebouwde ondersteuning voor dynamische routing kan de ontwikkelaarservaring beïnvloeden bij het werken aan grotere projecten. Kleine community |
 | Nuxt       | Grote community met veel tutorials en ondersteuningsbronnen, Kan worden gebruikt om grote en complexe webapplicaties te bouwen. project sneller overdraagbaar door grote community | De leercurve kan steiler zijn vanwege de vele features en opties, maar komt wel dichtbij Svelte in de buurt. Kost tijd door verdieping in nieuw techstack |
 | Next.js | Het geeft veel controle om dingen precies zo aan te passen als jij wilt. Dit is vooral handig voor grote, gecompliceerde websites. De grootste community  | Kan complexer zijn omdat het verder weg staat van webstandaarden.   |
-
 
 SvelteKit heb ik al gebruikt in eerdere projecten, wat mijn ervaring en vertrouwdheid met de syntax vergroot. Dit leidt tot efficiëntie, aangezien ik geen nieuw concept hoef te leren. Hoewel SvelteKit niet zo'n grote community heeft als Next.js en Nuxt, heeft het aanzienlijke groei doorgemaakt en voldoende ondersteuning. Dit wordt bevestigd door het bovenstaande onderzoek, waaruit blijkt dat er maar liefst 10.000 video's beschikbaar zijn en SvelteKit in 2022 op de vierde plaats staat met 21% van de meest gedownloade frameworks.
 
