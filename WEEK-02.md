@@ -131,21 +131,52 @@ In de UX-understand heb ik de functies van de huidige WOGO-website doorlopen, de
 > <img width="200" alt="Screenshot 2024-03-21 at 21 24 23" src="https://github.com/mcphendriks/wogo/assets/106346778/660eca43-6605-4264-bc0c-9d255d6a8138">
 
 
-
 # 3.0 Performance audit WOGO 
 📅 28-02-2024
 
-Huidige website gebouwd met Wix. Cocktail drinkers ervaren vertraging, lange laadtijd bij het maken van reserveringen. Dit heeft invloed op het koopgedrag. Daarnaast het handmatig annuleren van een boekingen van klanten 
-
-Tijdens de analyse heb ik gebruik gemaakt van [PageSpeed Insights](https://pagespeed.web.dev) om de performance WOGO te testen.
+Tijdens de performance heb ik gebruik gemaakt van [PageSpeed Insights](https://pagespeed.web.dev) om de performance WOGO te testen.
 
 [🔗Link naar PageSpeed](https://pagespeed.web.dev/analysis/https-www-wogoamsterdam-com/zgr5adbyes?form_factor=mobile)
 
-## 3.2  Hoeveel invloed heeft het gebruik van Wix-website op de presentatie en snelheid van een webpagina. Bied custom-code meer mogelijkheden?
-<img width="500" alt="Screenshot 2024-03-07 at 10 41 31" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/c77f6d60-f3a9-4d16-926e-c1b79b3447c6">
+## 3.1 Achtergrond informatie
+> Tijdslot reservering/synchroniseren:  WOGO ervaart plaatst conflicten tijdens boekingen  met derde partij.
+
+> Aanpassingsmogelijk-heden: WOGO ervaart beperkingen in aanpassingsmogelijk om een unieke visuele identiteit.
+
+> Responsive: 95% procent is een mobiele gebruiker. Eigenaar ervaart responsive problemen bij mobiel.
+
+> Schaalbaarheid:  WOGO groeit snel en wil opschalen door de grote hoeveelheid verkeer. 
+
+## 3.2 Onderzoeksvragen: 
+* Hoeveel invloed heeft het gebruik van Wix-website op de presentatie en snelheid van een webpagina. Bied custom-code meer mogelijkheden?
+* is de Wix-website een rem op de schaalbaarheid?
+* Hoe de implementatie van een op maat gemaakt framework de beperking op huidge platform oplossen?
+
+## 3.3 Onderzoeksdoelen:
+
+1. Tijdslot Reservering en Synchronisatie:
+* Onderzoek naar de oorzaak van boekingconflicten met derde partijen en beperkingen in de huidige boekingssysteeminfrastructuur van WIX.
+* Evaluatie van alternatieve boekingssystemen of -platforms die betere integratie met derde partijen bieden, inclusief de mogelijkheid voor realtime synchronisatie van beschikbaarheid en boekingen.
+
+2. Aanpassingsmogelijkheden:
+* Onderzoek waarom Wix niet voldoet voor WOGO's UI oplossing.
+
+3. Responsiviteit op Mobiele Apparaten:
+* Evaluatie van de huidige responsive ontwerpproblemen op mobiele apparaten en onderzoek de knelpunten.
+
+4. Schaalbaarheid:
+* Analyse van de huidige infrastructuur en prestaties van de WOGO-website om de beperkingen van het Wix-platform in termen van verkeersvolumes en schaalbaarheid te begrijpen.
+
+
+
+## 3.3 Schaalbaarheid: 
+Analyse van de huidige infrastructuur en prestaties van de WOGO-website om de beperkingen van het Wix-platform in termen van verkeersvolumes en schaalbaarheid te begrijpen.
+
+<img width="300" alt="Screenshot 2024-03-07 at 10 41 31" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/c77f6d60-f3a9-4d16-926e-c1b79b3447c6">
+
 De algehele laadsnelheid(Speed index) is 13.8s voor mobiel, idealiter is dit 4-5s.
 
-### 3.2.1 Wat is Largest Contentful Paint (LCP)
+### 3.3.1 Wat is Largest Contentful Paint (LCP)
 
 De WOGO webpagina laadt langzaam. De grootste elementen (afbeeldingen of video's) zijn pas na 18.3 seconden op mobiel en 1.5 seconden op desktop zichtbaar, ver boven ideale 2.5s. Dit kan komen door de grote hoeveelheid JavaScript (1.4 MB) en de totale omvang van de pagina (7.487 KiB). Om de laadtijd te verkorten, kan WOGO tekstcompressie gebruiken en de hoeveelheid JavaScript en de totale omvang van de pagina verkleinen
 
@@ -169,7 +200,7 @@ Meet hoe snel de webpagina laadt. Het meet hoe lang het duurt voordat het groots
 
 Bij het herontwikkelen van een Wix-website naar een frameworks kan helpen bij het beperken van de hoeveelheid third-party(plugin) code die nodig is. Dit komt doordat frameworks vaak ingebouwde functies bevatten die de functionaliteit van third-party libraries. Ook bundelen ze vaak geoptimaliseerde versies van populaire externe bibliotheken. Dit kan de laadtijd van de pagina verkorten.
 
-### 3.2.2 Cumulative Layout Shift (CLS)
+### 3.3.2 Cumulative Layout Shift (CLS)
 
 De WOGO laat de eerste content op de website laat verschijnen door ontbrekende tekstcompressie (146.9 KiB), overmatig JavaScript-gebruik (1.4 MB), FOUC door vertraagde webfonts, en 51 KiB aan ongebruikte CSS, wat de laadtijd negatief beïnvloedt.
 
@@ -179,7 +210,7 @@ Wanneer de CLS slecht is, zorgt dit voor een onverwachtse beweging op de website
 
 De CLS moet ten minsten 0.1.s zijn of minder, de WOGO heeft een score van 0,015(mobile) en op desktop **0.045,** dit laat een zeer kleine visuele verschuiving aan. Gebruikers zullen **geen of minimale waarneembare verschuivingen** ervaren, wat leidt tot een **betere gebruikerservaring**.
 
-## 3.3 First Contentful Paint (FCP)
+### 3.3.3 First Contentful Paint (FCP)
 
 meet hoe snel de eerste inhoud van een webpagina verschijnt. Dit kan bijvoorbeeld tekst zijn, een afbeelding of een ander element. Een goede FCP score betekent dat gebruikers snel iets zien en dat de pagina begint te laden.Een goede FCP score is onder de 2-3 seconden.
 
@@ -200,7 +231,7 @@ meet hoe snel de eerste inhoud van een webpagina verschijnt. Dit kan bijvoorbeel
 - **Verwijder ongebruikte CSS-regels:** Verwijder CSS-regels die niet worden toegepast op elementen op de pagina.
 - **Uitstellen van niet-kritieke CSS:** Gebruik `defer` of `media queries` om het laden van CSS uit te stellen dat niet nodig is voor het renderen van de "above-the-fold" content (het gedeelte van de pagina dat direct zichtbaar is zonder te scrollen).
 
-### 3.2.3 Speed Index (SI)
+### 3.3.4 Speed Index (SI)
 
 meet de algehele laadsnelheid van een webpagina meet. In tegenstelling (FCP) en (LCP) die enkel de snelheid meten van het eerste of grootste inhoudselement, meet SI hoe snel de hele pagina zichtbaar wordt voor de gebruiker.
 
@@ -208,7 +239,7 @@ meet de algehele laadsnelheid van een webpagina meet. In tegenstelling (FCP) en 
 
 - WOGO heeft een Speed index score van 13.8s(mobile) en 2.0s (desktop). Een goede SI score is afhankelijk van de grootte van de pagina en de complexiteit ervan, maar over het algemeen wordt een score onder de 4-5 seconden beschouwd als goed.
 
-### 3.2.4 Total Blocking Time (TBT)
+### 3.3.5 Total Blocking Time (TBT)
 
 meet hoe lang een webpagina onbruikbaar is voor de gebruiker vanwege het laden van de pagina. Dit kan gebeuren wanneer scripts en andere elementen op de pagina de browser blokkeren en de gebruiker niet in staat stellen om te interageren met de pagina totdat deze volledig is geladen.
 
@@ -218,27 +249,19 @@ meet hoe lang een webpagina onbruikbaar is voor de gebruiker vanwege het laden v
 
 <img width="500" alt="Screenshot 2024-02-27 at 19 31 38" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/89fbea7f-52f6-4723-95d9-9758a295adf7">
 
-[Link Figma voor presentatie WOGO Performance-audit](https://www.figma.com/file/iq4idRZtm9nEvCP3wEEW3S/WOGO?type=design&node-id=200%3A320&mode=dev&t=MVP7fZzn6rvIkEbL-1)
 
-#### Conclusie P1: 
+#### Conclusie 
 Het ontwikkelen van de WOGO-webpagina in een custom-code webpagina de performance aanzienlijke verbeteren, waaronder het verminderen van bestandgrroottes, onnodige gebruikte code te verminderen, onnodige functies verwijderen, beheren van webfonts. Bij het kiezen van een framework is het mogelijk op geoptimaliseerde versies van library's te integreren, waardoor algehele laadsnelheid verbeterd. 
 
-Kortom, het gebruik van custom-code-programmeertalen biedt meer flexibiliteit en controle over de optimalisaties die kunnen worden toegepast.
+Kortom, het gebruik van custom-code-programmeertalen biedt meer flexibiliteit en controle over de optimalisaties die kunnen worden toegepast,
 
-## 3.3 P2: is de Wix-website een rem op de schaalbaarheid?
 
-**Bezoekers piekmomenten**
 
-Het hoogste piekmoment van de afgelopen 7 zijn er 28 bezoekers vastgesteld.Het hoogste piekmoment van de afgelopen 7 zijn er 28 bezoekers vastgesteld. In het algemeen kan Wix websites met tot 50.000 maandelijkse bezoekers zonder problemen aan. Vanuit de performance test blijkt dat het aantal plugin voor de slechte performance zorgt. 
-<img width="458" alt="Screenshot 2024-03-07 at 10 47 48" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/f316bd5a-7c43-4021-9e2b-1bfbc9bdb030">
 
-### 3.3.1 Functionele beperkingen
 
-<img width="600" alt="Screenshot 2024-03-07 at 10 52 45" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/8fe87e5b-0e94-4d66-ad06-68cd8f2eb111">
 
-### 3.3.2 Technologie concurrenten WOGO 
 
-<img width="685" alt="Screenshot 2024-03-07 at 10 55 20" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/bd7d142b-6968-4227-aadd-93e6923b07f7">
+
 
 
 
