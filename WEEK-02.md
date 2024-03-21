@@ -120,6 +120,8 @@ Onderstaan heb ik een user flow test gemaakt van de huidige WOGO-website.
 > <img width="200" alt="Screenshot 2024-03-21 at 21 23 23" src="https://github.com/mcphendriks/wogo/assets/106346778/179bfb02-1190-42de-8887-29991897b67a">
 
 
+> <img width="400" alt="Screenshot 2024-03-21 at 21 24 16" src="https://github.com/mcphendriks/wogo/assets/106346778/6f306cca-dfbf-47b7-8dea-07dfa3530572">
+> <img width="200" alt="Screenshot 2024-03-21 at 21 24 23" src="https://github.com/mcphendriks/wogo/assets/106346778/660eca43-6605-4264-bc0c-9d255d6a8138">
 
 
 
