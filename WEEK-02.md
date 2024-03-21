@@ -91,7 +91,15 @@ UX-ontwerp in 3 stappen:
 * UX-Explore: Daarna ontwikkelen we een prototype gebaseerd op wat we vinden.
 * UX-Materialize: Tenslotte testen we het prototype op gebruiksvriendelijkheid met observaties, enquêtes en bruikbaarheidstests.
 
-#### UX-understand
+#### UX-doelen: 
+1. Het gebruik van User Flow om de klantreis te visualiseren bij het uitvoeren van diverse taken op de WOGO-website en het identificeren van eventuele problemen die gebruikers ondervinden tijdens hun interactie.
+
+2. Het ontwikkelen van een prototype dat de geconstateerde interactieproblemen oplost in verschillende stadia van het gebruik van WOGO voor het ontwikkelen van websites.
+
+3. Het uitvoeren van een bruikbaarheidstest om vast te stellen of de interacties zijn verbeterd in het geteste prototype en om eventuele verdere aanpassingen te identificeren.
+
+
+#### 2.2.2 UX-understand
 In de UX-understand heb ik de functies van de huidige WOGO-website doorlopen, de functies heb ik onderstaand opgesomd. Om deze aannames door mijzelf te bevestigen heb ik een gebruikerstest op de oude website laten uitvoeren door de doelgroep.
  
 > <img width="400" alt="Screenshot 2024-03-21 at 21 08 38" src="https://github.com/mcphendriks/wogo/assets/106346778/8fc4abc1-fa41-47d7-85b8-9ea0954b1c92">
