@@ -1,11 +1,11 @@
 Datum: 04-03-2024 tot 08-03-2024
 
-## 1.0 Analyseren 
+## 🔎 1.0 Analyseren 
 
 ***
 
 ### 1.1 Heronderzoek Tech-stack 
-📅 05-03-2024
+📅 04-03-2024
 
 * De fase van front-end ontwikkeling: 
 Op basis van de projectvereisten wordt zorgvuldig zowel de Development Experience (DX) als de Content Management Experience (CX) onderzocht. Na dit onderzoek wordt er een geschikte technologie stack gekozen die optimaal aansluit bij de behoeften van de opdrachtgever, gebruiker en ontwikkelaar. Vervolgens wordt de ontwikkelomgeving ingericht met een logische mappenstructuur en koppelen we het CMS. Om snel van start te gaan, wordt er een basis responsive lay-out ontworpen.In latere fasen worden de complexere functionaliteiten toegevoegd, zoals een reserveringssysteem en een login systeem. Er worden regelmatig tests uit op verschillende browsers en apparaten uitgevoerd om een brede compatibiliteit te waarborgen. De code wordt voortdurend aangepast op basis van feedback, waardoor er een iteratieve en responsieve ontwikkelingsaanpak wordt gehanteerd.
@@ -13,7 +13,7 @@ Op basis van de projectvereisten wordt zorgvuldig zowel de Development Experienc
 * [Link naar eerste bevindingen.](https://github.com/mcphendriks/WOGO-webapp/wiki/WEEK-01#13-development-experience)
 
 ### 1.0 User Experience 
-📅 04-03-2024
+📅 05-03-2024
 
 
 ### 2.1 Development Experience
