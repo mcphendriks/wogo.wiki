@@ -79,7 +79,7 @@ Om dit project te laten slagen, heb ik mij verdiept in onderwerpen die ermee te 
 
 <img width="1371" alt="Screenshot 2024-03-21 at 20 16 48" src="https://github.com/mcphendriks/wogo/assets/106346778/72460fd3-7ba5-4674-ab2a-2400ac843ffa">
 
-### 2.1 UX-ontwerproces
+### 2.2.1 UX-ontwerproces
 📅 27-02-2024 
 
 In het UX-ontwerpproces heb ik de UX-understand de Design Thinking-methode gebruikt om de problemen van de gebruiker te begrijpen. 
