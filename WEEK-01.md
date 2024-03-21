@@ -58,10 +58,7 @@ De planning met voor alle belangrijke milestones.
 * Aanleveren van alle benodigde content.
 * Huisstijl Gids
 
-#### 1.4.5 Team
-Mijzelf als frontend developer en eventueel nog iemand die kan bijspringen?
-
-#### 1.4.7 Techniek
+#### 1.4.5 Techniek
 
 > Ontwikkelingsframeworks en -libraries
 
@@ -89,7 +86,7 @@ Mijzelf als frontend developer en eventueel nog iemand die kan bijspringen?
 
 > * Contentful
 
-#### 1.4.9 Specificaties en eisen
+#### 1.4.6 Specificaties en eisen
 
 * **Responsive website**
 * **Gebruiksvriendelijke interface**
@@ -97,19 +94,19 @@ Mijzelf als frontend developer en eventueel nog iemand die kan bijspringen?
 * **Goede vindbaarheid in zoekmachines**
 * **Volledig functioneel op alle browsers**
 
-#### 1.4.10 Externe obstakels
+#### 1.4.7 Externe obstakels
 * Vertragingen bij de levering van content
 * Onvoorziene technische problemen
 * Wijzigingen in de eisen van de klant
 
-#### 1.4.11 Overige afspraken
+#### 1.4.8 Overige afspraken
 * De klant is verantwoordelijk voor het aanleveren van alle benodigde content.
 * De website wordt opgeleverd in een test-omgeving. Na goedkeuring van de klant wordt de website live gezet.
 * De klant heeft recht op twee rondes feedback na oplevering.
 * Na oplevering is ben ik als student niet verantwoordelijk voor de website. Het project kan eventueel worden ondergebracht bij FDND-agency, waar andere studenten verder gaan werken. 
 * Als tweedejaars frontend student kan volledige productproof garantie niet worden gegarandeerd. Toewijding aan de ontwikkeling van Interface, het boekingssysteem en de betalingsgateway wordt geboden.
 
-#### 1.4.12 Contact
+#### 1.4.9 Contact
 **Communicatiekanaal:** 
 * Whats-app groep telefoon, videobellen.
  
@@ -120,14 +117,7 @@ Mijzelf als frontend developer en eventueel nog iemand die kan bijspringen?
 * Om de twee weken een feedback-sessie.
 
 
-
-
-
-
-
-
-
-## 1.6 Tech stack 
+## 1.5 Tech stack 
 
 [Link naar 2e fase onderzoek Tech-stack](https://github.com/mcphendriks/wogo/wiki/WEEK-03#20-heronderzoek-tech-stack)
 
@@ -140,7 +130,7 @@ Daarom heb ik ervoor gekozen bij het onderzoeken van een mogelijke tech-stack ve
 
 [Link naar UX & CX](https://www.google.com/search?q=tech+stack+maken&sourceid=chrome&ie=UTF-8)
 
-### 1.6.1 Development experience 
+### 1.5.1 Development experience 
 📅 16-02-2024
 
 Categorie: | Next.js | SvelteKit | Nuxt
@@ -166,7 +156,7 @@ Populair library | • Populaire bibliotheken zijn onder andere React Router, Re
 Payment methodes | Werkt met mollie, stripe en shopify | Werkt met mollie, stripe en shopify | Werkt met mollie, stripe en shopify
 Webstandaarden | SvelteKit maakt gebruik van native webcomponenten en CSS-in-JS. | React en Server-Side Rendering (SSR) | HTML, CSS en JavaScript. De code is eenvoudig te leren en te gebruiken, maar kan minder performant zijn dan SvelteKit.
 
-## 1.7 Advies Reddit
+## 1.6 Advies Reddit
 
 Voor het onderzoek heb ik een bericht geplaatst op Reddit waar ik advies vraag voor het kiezen van een tech-stack. Er is ook een opmerking over het gebruik van WordPress of Squarespace, vooral voor marketingwebsites, vanwege de gebruiksvriendelijkheid en beschikbare plugins.
 
