@@ -87,13 +87,12 @@ Om dit project te laten slagen, heb ik mij verdiept in onderwerpen die ermee te 
 Het project is opgedeeld in 3 verschillende fasen: UX, UI en Front-end. In de UX-fase gebruiken we de Design Thinking-methode. De methode wordt gebruikt om de problemen van de gebruiker te begrijpen en prototypes te ontwikkelen die deze problemen oplossen op basis van de resultaten van het gebruiksscenario en de testresultaten van de prototypes.
 
 UX-ontwerp in 3 stappen:
-1. Eerst ontdekken we gebruikersproblemen met WOGO door een "User Flow" te maken. 
-2. Daarna ontwikkelen we een prototype gebaseerd op wat we vinden. 
-3. Tenslotte testen we het prototype op gebruiksvriendelijkheid met observaties, enquêtes en bruikbaarheidstests.
+* UX-understand: Eerst ontdekken we gebruikersproblemen met WOGO door een "User Flow" te maken.
+* UX-Explore: Daarna ontwikkelen we een prototype gebaseerd op wat we vinden.
+* UX-Materialize: Tenslotte testen we het prototype op gebruiksvriendelijkheid met observaties, enquêtes en bruikbaarheidstests.
 
 #### UX-understand
-Onderstaan heb ik een user flow test gemaakt van de huidige WOGO-website.
-
+In de UX-understand heb ik de functies van de huidige WOGO-website doorlopen, de functies heb ik onderstaand opgesomd. Om deze aannames door mijzelf te bevestigen heb ik een gebruikerstest op de oude website laten uitvoeren door de doelgroep.
  
 > <img width="400" alt="Screenshot 2024-03-21 at 21 08 38" src="https://github.com/mcphendriks/wogo/assets/106346778/8fc4abc1-fa41-47d7-85b8-9ea0954b1c92">
 > <img width="200" alt="Screenshot 2024-03-21 at 21 08 45" src="https://github.com/mcphendriks/wogo/assets/106346778/2bae4cde-6ea7-40b9-86a5-f5bda35a214e">
