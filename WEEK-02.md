@@ -169,14 +169,14 @@ Tijdens de performance heb ik gebruik gemaakt van [PageSpeed Insights](https://p
 
 
 
-## 3.3 Schaalbaarheid: 
+## 3.4 Schaalbaarheid: 
 Analyse van de huidige infrastructuur en prestaties van de WOGO-website om de beperkingen van het Wix-platform in termen van verkeersvolumes en schaalbaarheid te begrijpen.
 
 <img width="300" alt="Screenshot 2024-03-07 at 10 41 31" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/c77f6d60-f3a9-4d16-926e-c1b79b3447c6">
 
 De algehele laadsnelheid(Speed index) is 13.8s voor mobiel, idealiter is dit 4-5s.
 
-### 3.3.1 Wat is Largest Contentful Paint (LCP)
+### 3.4.1 Wat is Largest Contentful Paint (LCP)
 
 De WOGO webpagina laadt langzaam. De grootste elementen (afbeeldingen of video's) zijn pas na 18.3 seconden op mobiel en 1.5 seconden op desktop zichtbaar, ver boven ideale 2.5s. Dit kan komen door de grote hoeveelheid JavaScript (1.4 MB) en de totale omvang van de pagina (7.487 KiB). Om de laadtijd te verkorten, kan WOGO tekstcompressie gebruiken en de hoeveelheid JavaScript en de totale omvang van de pagina verkleinen
 
@@ -200,7 +200,7 @@ Meet hoe snel de webpagina laadt. Het meet hoe lang het duurt voordat het groots
 
 Bij het herontwikkelen van een Wix-website naar een frameworks kan helpen bij het beperken van de hoeveelheid third-party(plugin) code die nodig is. Dit komt doordat frameworks vaak ingebouwde functies bevatten die de functionaliteit van third-party libraries. Ook bundelen ze vaak geoptimaliseerde versies van populaire externe bibliotheken. Dit kan de laadtijd van de pagina verkorten.
 
-### 3.3.2 Cumulative Layout Shift (CLS)
+### 3.4.2 Cumulative Layout Shift (CLS)
 
 De WOGO laat de eerste content op de website laat verschijnen door ontbrekende tekstcompressie (146.9 KiB), overmatig JavaScript-gebruik (1.4 MB), FOUC door vertraagde webfonts, en 51 KiB aan ongebruikte CSS, wat de laadtijd negatief beïnvloedt.
 
@@ -210,7 +210,7 @@ Wanneer de CLS slecht is, zorgt dit voor een onverwachtse beweging op de website
 
 De CLS moet ten minsten 0.1.s zijn of minder, de WOGO heeft een score van 0,015(mobile) en op desktop **0.045,** dit laat een zeer kleine visuele verschuiving aan. Gebruikers zullen **geen of minimale waarneembare verschuivingen** ervaren, wat leidt tot een **betere gebruikerservaring**.
 
-### 3.3.3 First Contentful Paint (FCP)
+### 3.4.3 First Contentful Paint (FCP)
 
 meet hoe snel de eerste inhoud van een webpagina verschijnt. Dit kan bijvoorbeeld tekst zijn, een afbeelding of een ander element. Een goede FCP score betekent dat gebruikers snel iets zien en dat de pagina begint te laden.Een goede FCP score is onder de 2-3 seconden.
 
@@ -231,7 +231,7 @@ meet hoe snel de eerste inhoud van een webpagina verschijnt. Dit kan bijvoorbeel
 - **Verwijder ongebruikte CSS-regels:** Verwijder CSS-regels die niet worden toegepast op elementen op de pagina.
 - **Uitstellen van niet-kritieke CSS:** Gebruik `defer` of `media queries` om het laden van CSS uit te stellen dat niet nodig is voor het renderen van de "above-the-fold" content (het gedeelte van de pagina dat direct zichtbaar is zonder te scrollen).
 
-### 3.3.4 Speed Index (SI)
+### 3.4.4 Speed Index (SI)
 
 meet de algehele laadsnelheid van een webpagina meet. In tegenstelling (FCP) en (LCP) die enkel de snelheid meten van het eerste of grootste inhoudselement, meet SI hoe snel de hele pagina zichtbaar wordt voor de gebruiker.
 
@@ -239,7 +239,7 @@ meet de algehele laadsnelheid van een webpagina meet. In tegenstelling (FCP) en 
 
 - WOGO heeft een Speed index score van 13.8s(mobile) en 2.0s (desktop). Een goede SI score is afhankelijk van de grootte van de pagina en de complexiteit ervan, maar over het algemeen wordt een score onder de 4-5 seconden beschouwd als goed.
 
-### 3.3.5 Total Blocking Time (TBT)
+### 3.4.5 Total Blocking Time (TBT)
 
 meet hoe lang een webpagina onbruikbaar is voor de gebruiker vanwege het laden van de pagina. Dit kan gebeuren wanneer scripts en andere elementen op de pagina de browser blokkeren en de gebruiker niet in staat stellen om te interageren met de pagina totdat deze volledig is geladen.
 
@@ -250,7 +250,7 @@ meet hoe lang een webpagina onbruikbaar is voor de gebruiker vanwege het laden v
 <img width="500" alt="Screenshot 2024-02-27 at 19 31 38" src="https://github.com/mcphendriks/WOGO-webapp/assets/106346778/89fbea7f-52f6-4723-95d9-9758a295adf7">
 
 
-#### Conclusie 
+#### 3.4.6 Conclusie 
 Het ontwikkelen van de WOGO-webpagina in een custom-code webpagina de performance aanzienlijke verbeteren, waaronder het verminderen van bestandgrroottes, onnodige gebruikte code te verminderen, onnodige functies verwijderen, beheren van webfonts. Bij het kiezen van een framework is het mogelijk op geoptimaliseerde versies van library's te integreren, waardoor algehele laadsnelheid verbeterd. 
 
 Kortom, het gebruik van custom-code-programmeertalen biedt meer flexibiliteit en controle over de optimalisaties die kunnen worden toegepast,
