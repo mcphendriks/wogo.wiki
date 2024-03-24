@@ -17,9 +17,10 @@ Bovenstaand staat de juiste site-map. De feedback van Justus was dat het menu ov
 ## 2.0 Inrichten ontwikkel omgeving
 📅 13-03-2024
 
-<img width="408" alt="Screenshot 2024-03-24 at 21 25 43" src="https://github.com/mcphendriks/wogo/assets/106346778/1b309adb-0f84-48f0-8c86-733daec89a42">
+<img width="200" alt="Screenshot 2024-03-24 at 21 25 43" src="https://github.com/mcphendriks/wogo/assets/106346778/1b309adb-0f84-48f0-8c86-733daec89a42">
 
-De getoonde mappenstructuur volgt het atomic design-principe binnen een SvelteKit-project. Hierin worden UI-componenten georganiseerd van klein (atoms) tot groot (organisms), met templates en pages die de layout en inhoud voorstellen. SvelteKit's routes map beheert de pagina's en de lib map bevat herbruikbare modules en helpers. Dit zorgt voor een modulaire en schaalbare codebase.
+Ik kies voor de atomic design architectuur in mijn SvelteKit-project omdat het me helpt om mijn interface consistent en modulair te houden. Door componenten op te delen in atomen, moleculen, en organismen, kan ik kleine, herbruikbare stukjes code creëren die makkelijk aan te passen zijn. Dit maakt het niet alleen efficiënter voor mij als ontwikkelaar, maar ook mijn codebase wordt er georganiseerder en onderhoudbaarder van. Als ik bijvoorbeeld een knopstijl wil veranderen, hoef ik dat alleen te doen in de 'atoms' map en het heeft overal in mijn app effect waar die knop wordt gebruikt. Het past perfect bij SvelteKit’s reactiviteit en component-based structuur, waardoor ik snel en effectief rijke, interactieve webapplicaties kan ontwikkelen.
+
 
 
 ## 3.0 Navigatie bouwen 
