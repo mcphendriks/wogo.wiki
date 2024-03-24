@@ -14,13 +14,74 @@ Bovenstaand staat de juiste site-map. De feedback van Justus was dat het menu ov
 
 # 🎨 2.0 Bouwen 
 
-***
-
 ## 2.0 Inrichten ontwikkel omgeving
 📅 13-03-2024
 
+<img width="408" alt="Screenshot 2024-03-24 at 21 25 43" src="https://github.com/mcphendriks/wogo/assets/106346778/1b309adb-0f84-48f0-8c86-733daec89a42">
+
+De getoonde mappenstructuur volgt het atomic design-principe binnen een SvelteKit-project. Hierin worden UI-componenten georganiseerd van klein (atoms) tot groot (organisms), met templates en pages die de layout en inhoud voorstellen. SvelteKit's routes map beheert de pagina's en de lib map bevat herbruikbare modules en helpers. Dit zorgt voor een modulaire en schaalbare codebase.
+
+
 ## 3.0 Navigatie bouwen 
 📅 14-03-2024 tot 15-03-2024
+
+Onderstaand geef ik uitleg over de belangrijkste onderdelen en keuzes in code van de header navigatie component. 
+
+**Script:**
+
+Met de isActive en subMenuActive Booleaanse variabelen controleert het script de zichtbaarheid van het hoofdmenu en submenu, die toggelen via de toggleMenu() en toggleSubMenu() functies.
+
+Door gebruik te maken van Sveltekit syntax wordt de UI automatische bijgewerkt. In tegenstelling tot plain Javascript. Daarnaast minder code, beteren leesbaarheid en onderhoudbaarheid. 
+
+```
+let isActive = false;
+function toggleMenu() {
+  isActive = !isActive;
+}
+
+```
+
+In de HTML-structuur wordt een hamburgericoon gebruikt om het menu op mobiele apparaten te openen, en een kruisicoon voor het sluiten. Links binnen <nav> tonen menu-items en een submenu dat dynamisch verschijnt gebaseerd op de actieve staat.
+
+```
+<a class="hamburger-container" on:click={toggleMenu}>
+  <div class="hamburger"><span></span></div>
+</a>
+
+```
+
+CSS-stijlen verbergen of tonen de menu-items afhankelijk van de schermgrootte met mediaqueries, en zorgen voor een soepele overgang tussen de verschillende toestanden van het menu.
+
+```
+@media only screen and (max-width: 600px) {
+  .hamburger, .cross { display: block; }
+}
+```
+
+De :target pseudo-klasse in CSS wordt gebruikt om het submenu zichtbaar te maken wanneer de URL een specifiek fragment bevat, zoals #menu2. Dit vereenvoudigt de navigatie door het direct tonen of verbergen van elementen op basis van de URL, zonder extra JavaScript, waardoor de code efficiënt en toegankelijk blijft.
+
+Het zorg voor het verminderen van JavaScript, zodra JavaScript uitstaat werkt de navigatie nog steeds
+
+```
+<a href="#menu2" title="more" on:click={toggleSubMenu}>Meer</a>
+<ul id="menu2" class={subMenuActive ? 'active' : 'sub-menu'}>
+  <!-- Submenu items -->
+</ul>
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
