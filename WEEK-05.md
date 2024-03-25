@@ -80,10 +80,10 @@ Ik heb het veldtype 'References, many' gebruikt omdat dit mij in staat stelt om 
 Vandaag heb ik een presentatie gehouden voor de teamleden van FNDN-agency. Ik heb voornamelijk toegelicht waar ik aan gewerkt heb en de keuzes die ik tijdens mijn onderzoek heb gemaakt. Na deze presentatie heb ik de volgende feedback ontvangen van mijn medestudenten:
 
 ### Ontvangen feedback 
-[Feedback Badr.](https://github.com/mcphendriks/wogo/issues/4)
-[Feedback Moktar](https://github.com/mcphendriks/wogo/issues/3)
-[Feedback Zenit](https://github.com/mcphendriks/wogo/issues/2)
-[Feedback  Rayan](https://github.com/mcphendriks/wogo/issues/1)
+* [Feedback Badr.](https://github.com/mcphendriks/wogo/issues/4)
+* [Feedback Moktar](https://github.com/mcphendriks/wogo/issues/3)
+* [Feedback Zenit](https://github.com/mcphendriks/wogo/issues/2)
+* [Feedback  Rayan](https://github.com/mcphendriks/wogo/issues/1)
 
 
 ## Sprint review opdrachtgever
