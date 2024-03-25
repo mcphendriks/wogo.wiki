@@ -57,7 +57,7 @@ export default contentfulFetch;
 ```
 
 ## GraphQL inrichten Navigatie
-<img width="200" alt="Screenshot 2024-03-25 at 09 29 45" src="https://github.com/mcphendriks/wogo/assets/106346778/9e20a6e6-2e93-485a-9f18-ebcf853ac7b2">
+<img width="500" alt="Screenshot 2024-03-25 at 09 29 45" src="https://github.com/mcphendriks/wogo/assets/106346778/9e20a6e6-2e93-485a-9f18-ebcf853ac7b2">
 
 
 Ik heb het veldtype 'References, many' gebruikt omdat dit mij in staat stelt om meerdere verwijzingen naar verschillende entiteiten, zoals pagina's, artikelen of producten, op te zetten. Dit biedt de flexibiliteit om dezelfde linkstructuren op meerdere plekken binnen de website te gebruiken, zonder dat ik ze telkens opnieuw moet aanmaken. Zo kan ik eenvoudig dezelfde links implementeren in bijvoorbeeld zowel het navigatiemenu als de footer. 
