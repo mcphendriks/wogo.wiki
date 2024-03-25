@@ -9,10 +9,17 @@ _**Datum: 18-03-2024 tot 23-03-2024**_
 ## Inlezen installatie Wordpress
 📅 18-03-2024
 
+
+Vandaag heb ik met Cyd gesproken over mijn overweging om WordPress headless te gebruiken in combinatie met WooCommerce voor e-commerce integratie. Cyd gaf aan dat dit veel backend API-verzoeken vereist en aanzienlijke expertise vergt. Ze stelde voor om PHP te leren, maar ik neig naar SvelteKit als een snellere oplossing vanwege de prestatievoordelen. Bovendien werk ik graag met SvelteKit en vind ik JavaScript leesbaarder. Na deze dit gesprek heb ik besloten om een compleet nieuw CMS te zoeken wat dezelfde oplossingen kan bieden. Er is ook niet veel documentatie beschikbaar voor de intergratie van een Headless Wordpress intergratie. 
+
+####  Materiaal:
+
+* [what-is-managed-wordpress-hosting](https://wordpress.com/go/website-building/what-is-managed-wordpress-hosting/)
+* [sveltekit_and_headless_wordpress reddit](https://www.reddit.com/r/sveltejs/comments/17msy18/sveltekit_and_headless_wordpress/)
+
 ## Heronzoek Nieuw CMS
 📅 19-03-2024
-Vandaag heb ik veel gelezen gelezen over hoe het werk met het installeren van Wordpress. 
-Na het gesprek met Cyd aan dat het complex is om woocommerce te gebruiken.
+
 
 
 ## Intergratie CMS en TUTORIALS
@@ -22,12 +29,12 @@ Na het gesprek met Cyd aan dat het complex is om woocommerce te gebruiken.
 📅 20-03-2024
 
 ## GrahQL Fetching
-📅 20-03-2024
+📅 21-03-2024
 
 ## Sprint review Team
-📅 20-03-2024
+📅 22-03-2024
 
 ## GraphQL inrichten
-📅 20-03-2024
+📅 21-03-2024
 
 ## Sprint review opdrachtgever
