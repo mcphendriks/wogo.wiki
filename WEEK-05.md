@@ -18,6 +18,8 @@ Na het gesprek met Cyd aan dat het complex is om woocommerce te gebruiken.
 ## Intergratie CMS en TUTORIALS
 📅 20-03-2024
 
+## Remote user test script
+📅 20-03-2024
 
 ## GrahQL Fetching
 📅 20-03-2024
