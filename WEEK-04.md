@@ -32,12 +32,49 @@ TODO:
 
 # 🎨 2.0 Bouwen 
 
-Hier is een uitleg van de belangrijkste onderdelen en keuzes in de code:
 
 ## 2.0 Inrichten ontwikkel omgeving
 📅 13-03-2024
 
+<img width="200" alt="Screenshot 2024-03-24 at 21 25 43" src="https://github.com/mcphendriks/wogo/assets/106346778/2aa5ccbe-b5f2-400f-a654-bbe74db26e59">
+
+Ik kies voor de atomic design architectuur in mijn SvelteKit-project omdat het me helpt om mijn interface consistent en modulair te houden. Door componenten op te delen in atomen, moleculen, en organismen, kan ik kleine, herbruikbare stukjes code creëren die makkelijk aan te passen zijn. Dit maakt het niet alleen efficiënter voor mij als ontwikkelaar, maar ook mijn codebase wordt er georganiseerder en onderhoudbaarder van. Als ik bijvoorbeeld een knopstijl wil veranderen, hoef ik dat alleen te doen in de 'atoms' map en het heeft overal in mijn app effect waar die knop wordt gebruikt. Het past perfect bij SvelteKit’s reactiviteit en component-based structuur, waardoor ik snel en effectief rijke, interactieve webapplicaties kan ontwikkelen.
+
+
 ## 3.0 Navigatie bouwen 
 📅 14-03-2024 tot 15-03-2024
 
+Hier is een uitleg van de belangrijkste onderdelen en keuzes in de code:
+
+Deze code zorgt ervoor dat het navigatiemenu responsief en toegankelijk isvoor een webapplicatie. Met de isActive en subMenuActive Booleaanse(false) variabelen controleert het script de zichtbaarheid van het hoofdmenu en submenu, die toggelen via de toggleMenu() en toggleSubMenu() functies.
+
+```
+let isActive = false;
+function toggleMenu() {
+  isActive = !isActive;
+}
+```
+
+In de HTML-structuur wordt een hamburgericoon gebruikt om het menu op mobiele apparaten te openen, en een kruisicoon voor het sluiten. Links binnen <nav> tonen menu-items en een submenu dat dynamisch verschijnt gebaseerd op de actieve staat.
+
+```
+<a class="hamburger-container" on:click={toggleMenu}>
+  <div class="hamburger"><span></span></div>
+</a>
+```
+
+In deze code maakt ik gebruik van de :target CSS pseudo-klasse, die helpt bij het beheren van het submenu zonder extra JavaScript te schrijven. De :target pseudo-klasse selecteert een element dat overeenkomt met de identificatie (ID) in de URL. Wanneer een gebruiker bijvoorbeeld op een link klikt die verwijst naar #menu2, wordt het element met id="menu2" het doel (target) element.
+
+```
+<a href="#menu2" title="more" on:click={toggleSubMenu}>Meer</a>
+<ul id="menu2" class={subMenuActive ? 'active' : 'sub-menu'}>
+  <!-- Submenu items -->
+</ul>
+
+
+.sub-menu:target {
+  display: block;
+}
+
+```
 
