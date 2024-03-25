@@ -78,3 +78,41 @@ In deze code maakt ik gebruik van de :target CSS pseudo-klasse, die helpt bij he
 
 ```
 
+## Waarom Wordpress als headless CMS?
+
+Het bouwen van een blog/e-commerce oplossing voor een bedrijf dat cocktailwandelingen aanbiedt en over cocktails schrijft met Sveltekit als frontend-framework, is het integreren van een CMS (Content Management Systeem) dat e-commerce functionaliteiten en een blog ondersteunt, naast realtime e-mailupdates voor klanten, essentieel. 
+
+Volgende vereisten van een CMS
+* E-commerce functionaliteiten: Productbeheer, winkelwagentje en integratie van betalingen.
+* Blogmogelijkheden: Gemakkelijke contentcreatie, categorisering (bijv. cocktailrecepten, evenementupdates) en SEO-tools.
+* API-gedreven: Zorgt voor naadloze integratie met SvelteKit voor het dynamisch ophalen en weergeven van content.
+* Populaire Opties:
+
+
+Sanity.io: Zeer aanpasbaar en biedt realtime contentbeheer. Je kunt zijn e-commerce schema's gebruiken of integreren met Shopify via hun API's voor complexere e-commercebehoeften.
+
+Strapi: Een open-source optie die kan worden aangepast voor e-commerce en bloggen. Het biedt een rijke set plugins, inclusief e-mail voor realtime updates.
+
+Contentful: Bekend om zijn gebruiksgemak en flexibiliteit, waardoor het geschikt is voor het beheren van zowel e-commerce als blogcontent.
+
+SSR (Server-Side Rendering): Benut SvelteKit’s SSR voor SEO-vriendelijke blogposts en productpagina's.
+E-commerce Functionaliteit
+
+Voor het afhandelen van e-commerce transacties, overweeg het integreren van een derde partij dienst als je CMS niet voorziet in robuuste e-commerce functies:
+
+* Snipcart: Integreert gemakkelijk in elke website, inclusief die aangedreven door SvelteKit. Het biedt een winkelwagentje en afreken systeem dat kan worden verbonden met je CMS voor productbeheer.**
+* Stripe: Gebruik Stripe's API voor betalingsverwerking. Omdat je een serverloze functie binnen SvelteKit creëren om afrekenprocessen veilig te hanteren.
+
+Realtime E-mail Updates
+Om realtime e-mailupdates aan je klanten te bieden:
+Integreer met een E-mail Service Provider (ESP): Diensten zoals SendGrid, Mailgun, of Mailchimp bieden API's om e-mails programmatisch te versturen. Je kunt e-mails triggeren op basis van specifieke acties, zoals nieuwe blogposts of aankomende evenementen.
+
+SvelteKit Endpoints: Gebruik server-side endpoints in SvelteKit om formulierinzendingen te hanteren (bijv. aanmeldingen voor nieuwsbrieven) en te interageren met de API van je ESP om e-mails te versturen.
+
+Ontwikkeling en Deployment
+Ontwikkel lokaal met SvelteKit’s ontwikkelingsserver, door te integreren met je CMS en de e-commerce flow te testen.
+
+Deploy op platformen die SvelteKit ondersteunen, zoals Vercel, Netlify, of Cloudflare Pages. Deze platformen bieden wereldwijde CDN, serverloze functies en meer, wat de prestaties en schaalbaarheid van je site verbetert.
+
+
+
