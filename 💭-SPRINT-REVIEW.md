@@ -1,1 +1,3 @@
--
+Voortgangsbewaking met WOGO:
+
+In de briefing geef ik een duidelijke planning met belangrijke mijlmalen en technische vereisten voor het project. De tweewekelijkse stand-ups die ik uitvoer waar ik de voortgang bespreek. Gesprek met opdrachtgever bijsturen van taken en doelen.
