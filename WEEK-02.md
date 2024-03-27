@@ -268,10 +268,18 @@ Kortom, het gebruik van custom-code-programmeertalen biedt meer flexibiliteit en
 <img width="652" alt="Screenshot 2024-03-27 at 11 22 22" src="https://github.com/mcphendriks/wogo/assets/106346778/41d6959a-a78e-4166-b30f-c4400c7087af">
 
 
-
 <img width="662" alt="Screenshot 2024-03-27 at 11 22 28" src="https://github.com/mcphendriks/wogo/assets/106346778/07131eed-2d5b-47e5-83a3-4897ebcf75be">
 
 
+In het 2e design is de homepage van WOGO te zien. In dit ontwerp maakt gebruik van een strakke, moderne lay-out die de gebruiker op een intuïtieve wijze begeleidt door het aanbod en de boekingsprocedure.
+
+Bovenaan staat een duidelijke, grote titel die de essentie van WOGO vangt, gevolgd door een uitnodigende call-to-action knop om een ticket te boeken. Dit wordt ondersteund door een aantrekkelijke afbeelding die het thema van de website benadrukt.
+
+Direct daaronder bevindt zich een zoekfunctie waar gebruikers hun gewenste locatie, datum en het aantal mensen kunnen ingeven, wat een gepersonaliseerde ervaring biedt en het zoeken naar een passende tour vergemakkelijkt.
+
+Het middelste gedeelte presenteert drie verschillende soorten cocktailwandelingen in een duidelijk, kaartgestuurd format dat de verschillende opties en prijzen weergeeft. Elke kaart heeft een eigen 'Boek' knop, wat directe actie mogelijk maakt.
+
+Het design benadrukt gebruikersvriendelijkheid met goed leesbare tekst, een logische indeling en visuele elementen zoals kaarten die de locaties van de wandelingen aanduiden. Het kleurenschema is warm en nodigt uit, wat goed past bij het thema van gezelligheid en het genieten van cocktails.
 
 
 
