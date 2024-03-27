@@ -283,11 +283,12 @@ Ik heb gekozen voor een reversringsfucntie waar gebruikers de gewenste locatie, 
 ## Feedback opdrachtgever 
 
 Feedback 1e design: 
-Momenteel hebben mijn gebruikers om de verschillen tussen de cocktailwandelingen te onderscheiden. Om dit visueel beter te benadrukken, kun je overwegen om een korte, unieke beschrijving of lijst met kenmerken voor elke route direct in het overzicht te plaatsen. Icons of badges die de unieke kenmerken van elke route aangeven, zoals 'populair', 'premium', of 'inclusief museumbezoek', kunnen ook helpen.
+De opdrachtgever merkt op dat gebruikers vaak vragen stellen over de verschillen tussen de aangeboden routes. Er is behoefte aan een ontwerpoplossing die deze verschillen duidelijker in beeld brengt. Ook vraagt de opdrachtgever zich af of het icoon op de boekingsknop intuïtief genoeg is voor gebruikers om te begrijpen dat ze daar kunnen boeken.
 
-Wat betreft het boeken, het kan zijn dat het boekingsicoon niet intuïtief genoeg is. Een grotere en meer opvallende 'Boek Nu'-knop met een winkelwagenicoon of een tekstlabel kan de boodschap verduidelijken dat dit de knop is om te klikken wanneer men klaar is om de ervaring te reserveren.
+Ook wordt voorgesteld om de enkele sfeerafbeelding dynamischer te maken door meerdere sfeerbeelden te tonen met behulp van een afbeeldingen wisselaar, om zo een beter beeld van de ervaring te geven.
 
-Voor de sfeerfoto's zou je een afbeelding carrousel of slider kunnen introduceren waarbij gebruikers door verschillende sfeerbeelden kunnen bladeren. Dit zou niet alleen meer dynamiek aan de pagina geven, maar ook een breder scala aan impressies van de ervaringen kunnen tonen. Je kunt overwegen om de afbeeldingen automatisch te laten roteren of gebruikers de mogelijkheid te geven om zelf door de afbeeldingen te klikken of swipen.
+Feedback 2e design: 
+De opdrachtgever vindt de 2e route niet echt mooi en geeft aan dat de filteroptie niet echt nodig is omdat het maar weinig tickets zijn.
 
 
 
