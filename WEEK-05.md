@@ -89,8 +89,8 @@ Vandaag heb ik een presentatie gehouden voor de teamleden van FNDN-agency. Ik he
 ## Sprint review opdrachtgever
 📅 18-03-2024
 
-Vandaag de planning doorgelopen en alle taken van week 5 doorgenomen
+Vandaag de planning doorgelopen en alle taken van week 3 en 4 doorgenomen
 
 * [Voorstel planning ](https://github.com/mcphendriks/wogo/wiki/WEEK-03#voorstel-opdrachtgever-planning-wijziging)
-* [Opdrachtgever op de hoogte gehouden door week 5 te bespreken](https://github.com/mcphendriks/wogo/wiki/WEEK-05)
+* [Opdrachtgever op de hoogte gehouden door week 3 en 4 te bespreken](https://github.com/mcphendriks/wogo/wiki/WEEK-04)
 
