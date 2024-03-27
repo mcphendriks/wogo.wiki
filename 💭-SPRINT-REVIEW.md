@@ -10,18 +10,18 @@ In de briefing geef ik een duidelijke planning met belangrijke mijlmalen en tech
 
 [Briefing/debriefing opdrachtgever](https://github.com/mcphendriks/wogo/wiki/WEEK-02#11-meeting-opdrachtgever)
 
-## 📅  26-02-2024 stand-up
+## 📅  26-02-2024 2e stand-up
 Eerste design voorstel besproken, 
 Tech-stack voorgesteld en de prijs nog niet kunnen meegeven deze is nog niet helder.
 [Stand up opdrachtgever documentatie](https://github.com/mcphendriks/wogo/wiki/WEEK-02#week-planning-besproken)
 
-## 📅 13-03-2024:
+## 📅 13-03-2024 3e stand-up:
 
 [Stand-up-opdrachtgever documentatie](https://github.com/mcphendriks/wogo/wiki/WEEK-04#stand-up-opdrachtgever)
 
-## 📅 18-03-2024 3e stand-up
+## 📅 18-03-2024 4e stand-up
 
-## 
+
 
 
 
