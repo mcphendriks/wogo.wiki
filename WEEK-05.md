@@ -91,5 +91,6 @@ Vandaag heb ik een presentatie gehouden voor de teamleden van FNDN-agency. Ik he
 
 Vandaag de planning doorgelopen en alle taken van week 5 doorgenomen
 
-[Voorstel planning ](https://github.com/mcphendriks/wogo/wiki/WEEK-03#voorstel-opdrachtgever-planning-wijziging)
+* [Voorstel planning ](https://github.com/mcphendriks/wogo/wiki/WEEK-03#voorstel-opdrachtgever-planning-wijziging)
+* [Opdrachtgever op de hoogte gehouden door week 5 te bespreken](https://github.com/mcphendriks/wogo/wiki/WEEK-05)
 
