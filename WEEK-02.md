@@ -266,13 +266,11 @@ Kortom, het gebruik van custom-code-programmeertalen biedt meer flexibiliteit en
 
 <img width="737" alt="Screenshot 2024-03-27 at 11 21 12" src="https://github.com/mcphendriks/wogo/assets/106346778/e49ed230-5418-4f7f-a937-f1228072a9ee">
 
-In het 2e ontwerp heb je gekozen voor een duidelijk gedefinieerde grid layout die de inhoud ordent en eenvoudig navigeerbaar maakt. De koptekst ‘WOGO, explore your city, one cocktail at a time’ vangt direct de aandacht en communiceert de essentie van het aanbod.
+In het 1e ontwerp heb ik gekozen voor een grid layout die de inhoud ordent(geeft rust). De koptekst ‘WOGO, explore your city, one cocktail at a time’ vangt direct de aandacht en communiceert de essentie van het aanbod.
 
-Er is gebruik gemaakt van aantrekkelijk beeldmateriaal dat de ervaring van het genieten van een cocktail illustreert, wat bijdraagt aan het sfeergevoel. De informatie over de cocktailwandelingen is gepresenteerd in overzichtelijke kaarten die de verschillende opties onderscheiden en gemakkelijk vergelijkbaar maken.
+Ik heb gebruik gemaakt van aantrekkelijk beeldmateriaal dat de ervaring van het genieten van een cocktail illustreert, wat bijdraagt aan het sfeergevoel. De informatie over de cocktailwandelingen staat in een overzichtelijke kaarten die de verschillende opties onderscheiden en gemakkelijk vergelijkbaar maken.
 
-De twee knoppen onder de koptekst – 'BOOK NOW' en 'More Information' – bieden een duidelijk pad voor de gebruiker om actie te ondernemen. De eerste knop is een directe oproep tot actie voor degenen die klaar zijn om te boeken, terwijl de tweede optie meer informatie biedt voor gebruikers die nog aan het oriënteren zijn.
-
-Dit ontwerp werkt goed voor gebruikers omdat het intuïtief en toegankelijk is. Het maakt een snelle evaluatie van opties mogelijk en moedigt interactie aan zonder overweldigend te zijn. De visuele consistentie en duidelijke navigatie-elementen ondersteunen een soepele gebruikerservaring (UX) en versterken het merk WOGO.
+Het maakt een snelle evaluatie van opties mogelijk en moedigt interactie aan zonder overweldigend te zijn. De visuele consistentie en duidelijke navigatie-elementen ondersteunen een soepele gebruikerservaring (UX) en versterken het merk WOGO.
 
 
 <img width="500" alt="Screenshot 2024-03-27 at 11 21 21" src="https://github.com/mcphendriks/wogo/assets/106346778/3f5916e1-38a8-4682-8ca3-2833d87e178a">
@@ -283,6 +281,14 @@ In het 2e design is de homepage van WOGO te zien. In dit ontwerp maakt gebruik v
 Ik heb gekozen voor een reversringsfucntie waar gebruikers de gewenste locatie, datum en het aantal mensen kan ingegeven, zodat ze meteen kunnen boek voor dat aantal en niet eerst naar een andere pagina worden gestuurd voor een reservering te maken.
 
 ## Feedback opdrachtgever 
+
+Feedback 1e design: 
+Momenteel hebben mijn gebruikers om de verschillen tussen de cocktailwandelingen te onderscheiden. Om dit visueel beter te benadrukken, kun je overwegen om een korte, unieke beschrijving of lijst met kenmerken voor elke route direct in het overzicht te plaatsen. Icons of badges die de unieke kenmerken van elke route aangeven, zoals 'populair', 'premium', of 'inclusief museumbezoek', kunnen ook helpen.
+
+Wat betreft het boeken, het kan zijn dat het boekingsicoon niet intuïtief genoeg is. Een grotere en meer opvallende 'Boek Nu'-knop met een winkelwagenicoon of een tekstlabel kan de boodschap verduidelijken dat dit de knop is om te klikken wanneer men klaar is om de ervaring te reserveren.
+
+Voor de sfeerfoto's zou je een afbeelding carrousel of slider kunnen introduceren waarbij gebruikers door verschillende sfeerbeelden kunnen bladeren. Dit zou niet alleen meer dynamiek aan de pagina geven, maar ook een breder scala aan impressies van de ervaringen kunnen tonen. Je kunt overwegen om de afbeeldingen automatisch te laten roteren of gebruikers de mogelijkheid te geven om zelf door de afbeeldingen te klikken of swipen.
+
 
 
 
