@@ -11,9 +11,9 @@ In de briefing geef ik een duidelijke planning met belangrijke mijlmalen en tech
 [Briefing/debriefing opdrachtgever](https://github.com/mcphendriks/wogo/wiki/WEEK-02#11-meeting-opdrachtgever)
 
 ## 📅  26-02-2024 stand-up
-eerste design voorstel
-en tech-stack headless cms besproken
-kosten nog niet helder.
+Eerste design voorstel besproken, 
+Tech-stack voorgesteld en de prijs nog niet kunnen meegeven deze is nog niet helder.
+[Stand up opdrachtgever documentatie](https://github.com/mcphendriks/wogo/wiki/WEEK-02#week-planning-besproken)
 
 ## 📅 13-03-2024:
 
