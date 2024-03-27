@@ -3,7 +3,14 @@ Voortgangsbewaking met WOGO:
 In de briefing geef ik een duidelijke planning met belangrijke mijlmalen en technische vereisten voor het project. De tweewekelijkse stand-ups die ik uitvoer waar ik de voortgang bespreek. Gesprek met opdrachtgever bijsturen van taken en doelen.
 
 
-## 📅 19-02-2024:
+## 📅 19-02-2024 1e stand-up
+
+## 📅  2e stand-up
+
+
+## 📅 19-02-2024 3e stand-up
+
+
 
 ## 📅 13-03-2024:
 
