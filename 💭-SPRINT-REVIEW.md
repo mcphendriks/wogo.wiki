@@ -19,7 +19,10 @@ Tech-stack voorgesteld en de prijs nog niet kunnen meegeven deze is nog niet hel
 
 [Stand-up-opdrachtgever documentatie](https://github.com/mcphendriks/wogo/wiki/WEEK-04#stand-up-opdrachtgever)
 
+
 ## 📅 18-03-2024 4e stand-up
+
+[Stand-up opdrachtgever week 3 en 4](https://github.com/mcphendriks/wogo/wiki/WEEK-05#sprint-review-opdrachtgever)
 
 
 
