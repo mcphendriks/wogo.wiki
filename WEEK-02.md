@@ -261,8 +261,15 @@ Kortom, het gebruik van custom-code-programmeertalen biedt meer flexibiliteit en
 <img width="400" alt="Screenshot 2024-03-21 at 22 42 48" src="https://github.com/mcphendriks/wogo/assets/106346778/823bc8dd-af30-47cc-a092-673ba9f13c9e">
 <img width="400" alt="Screenshot 2024-03-21 at 22 43 00" src="https://github.com/mcphendriks/wogo/assets/106346778/5e5d7cf5-9e41-43b7-9cc9-ac489dad93ce">
 
-## 5.0 Chatbox WOGO geanalyseerd 
+## 5.0 Stand-up 
+📅 26-02-2024
 
+
+<img width="652" alt="Screenshot 2024-03-27 at 11 22 22" src="https://github.com/mcphendriks/wogo/assets/106346778/41d6959a-a78e-4166-b30f-c4400c7087af">
+
+
+
+<img width="662" alt="Screenshot 2024-03-27 at 11 22 28" src="https://github.com/mcphendriks/wogo/assets/106346778/07131eed-2d5b-47e5-83a3-4897ebcf75be">
 
 
 
