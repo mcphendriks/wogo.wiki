@@ -291,6 +291,13 @@ Feedback 2e design:
 De opdrachtgever vindt de 2e route niet echt mooi en geeft aan dat de filteroptie niet echt nodig is omdat het maar weinig tickets zijn.
 
 
+### Week planning besproken
+
+Wat is er gedaan: 
+* Onderzoek
+
+Wat ga ik volgende week doen
+- Volgende twee weken ga ik werken aan het design en onderzoeken van tech-stack. 
 
 
 
