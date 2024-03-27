@@ -133,4 +133,21 @@ Conclusie
 De WordPress headless te gebruiken in combinatie met WooCommerce, zorgt voor contentmanagementsysteem, uitgebreide e-commerce mogelijkheden, en de flexibiliteit om een op maat gemaakte, moderne webervaring te bouwen. Deze combinatie is geschikt voor projecten die een rijke interactie met gebruikers vereisen, geavanceerde contentstrategieën implementeren en een naadloze online winkelervaring willen bieden. Het biedt een solide basis die zowel aan de huidige behoeften voldoet als gemakkelijk kan worden aangepast en uitgebreid naarmate je project groeit en evolueert.
 
 
+## Stand-up Opdrachtgever: 
+
+<img width="200" alt="Screenshot 2024-03-27 at 09 28 39" src="https://github.com/mcphendriks/wogo/assets/106346778/07aee16a-03cd-408a-8ad8-22f3218fa3f3">
+
+De volgende Ontwerpkeuzes toegelicht: 
+
+**Card Cocktailwalk routes:** 
+In de vernieuwde mobiele versie van het design voor Cocktailwalk routes, is de navigatie aanzienlijk verbeterd door de introductie van een carrousel. Dit stelt gebruikers in staat om met eenvoudige veegbewegingen snel door de verschillende opties te bladeren, zonder dat ze hoeven te scrollen, wat een meer gestroomlijnde en efficiënte gebruikerservaring biedt. De visuele rust is ook verbeterd door de kleuren te verzachten en de hoeveelheid informatie op elke kaart te minimaliseren.
+
+In plaats van twee knoppen, is er nu één duidelijke 'Boek Nu' knop die niet alleen dient als call-to-action, maar gebruikers ook direct meer informatie verschaft zodra ze erop klikken. Dit elimineert onnodige keuzes en vermindert beslissingsvermoeidheid voor de gebruiker. Bovendien is in de navigatie een permanente link naar een overzicht van alle routes opgenomen, zodat gebruikers gemakkelijk meer gedetailleerde informatie kunnen vinden.
+
+Een carrousel werkt beter voor de gebruiker om meerdere redenen: het maakt optimaal gebruik van beperkte schermruimte op mobiele apparaten, biedt een visuele hint dat er meer content beschikbaar is, en het past bij de natuurlijke gebruikspatronen van swipen die gebruikers gewend zijn van het navigeren op hun touch-apparaten. Deze aanpak draagt bij aan een intuïtieve UX/UI-ervaring, die in lijn is met hedendaagse designprincipes voor het web. Gebruikerstests zullen uitwijzen in hoeverre deze wijzigingen de gebruikservaring verder optimaliseren.
+
+
+**Hoe het werkt section:**
+Door de 'Hoe het werkt'-sectie prominent op de homepage te plaatsen, biedt WOGO bezoekers direct duidelijkheid over de service, wat verwarring vermindert en betrokkenheid vergroot. Dit helpt twijfels bij klanten wegnemen en kan daarmee de conversieratio verhogen. Een heldere uitleg verhoogt ook de gebruiksvriendelijkheid en onderstreept de professionaliteit van de site. Het stelt gebruikers in staat snel de gewenste informatie te vinden, waardoor ze minder geneigd zijn de site te verlaten. Dit kan de bounce rate verbeteren en bijdragen aan een betere SEO-ranking.
+
 
