@@ -66,13 +66,46 @@ Wat betreft Astro, hoewel het dicht bij webstandaarden ligt, heb ik ervoor gekoz
 ### 4.0 Planning 
 📅 07-03-2024
 
-Recentelijk ben ik me bewust geworden dat ik het overzicht ben kwijtgeraakt in de planning. Dit heeft mogelijk gevolgen voor de voortgang van het project. Daarom heb ik besloten om het plan van aanpak te herzien. 
+Nadat ik had gemerkt dat ik het overzicht over mijn project aan het verliezen was, leidde zelfreflectie me tot het besluit mijn aanpak te veranderen(zie vorige ingeleverde bewijslast voor 1e aanpak)
 
-Risco wat heeft prioriteit en wat kan wachten, wat red ik niet en waar heb ik hulp bij nodig? 
+Op aanraden van Motker, wiens projectboard effectief bleek volgens Justus, heb ik zijn projectbord als voorbeeld gebruikt om mijn overzicht te herstellen. Door dit te doen, kon ik de taken die ik te abstract vond - zoals de punten geschat door Planning Poker - vervangen door een meer voor mij begrijpelijke methode. Ik koppelde uren aan elke taak, wat mij een helderheid gaf van wat haalbaar was binnen de tijd.
 
-| Dev-fase | To-do | Done |
-| ------------- | ------------- | ------------- |
-| Analysefase  | Content Cell  |Content Cell  |
+Ik heb alle taken herbekeken en ze ingericht volgens de development lifecycle. Ik heb specifieke taken gekoppeld aan elke webpagina om beter te begrijpen wat nodig was. Deze taken kwamen uit het prototype ontwerp.
+
+Ik heb ook de MoSCoW-methode gebruikt om taken te prioriteren. Dit hielp mij om te focussen op de meest urgente taken eerst. Met een duidelijk overzicht van de uren die voor elke taak staan, heb ik een weekplanning gemaakt, met labels die aantonen wat er elke week moet gebeuren.
+
+
+### Voorstel opdrachtgever planning wijziging
+
+
+Initieel was het plan om de volgende componenten te leveren:
+
+* Een Contentbeheersysteem (CMS)
+* Uitgebreide projectdocumentatie (Readme)
+* Een responsieve homepage
+* Een detailpagina voor tickets
+* Een boekingssysteem
+* Een chatbox
+* Een betalingsmethode
+* Een e-mailservice
+* Een kostenoverzicht voor CMS en hosting
+
+Na het evalueren van de prioriteiten en de haalbaarheid binnen de gestelde tijd, heb ik de focus gelegd op het opleveren van de UI:
+
+* De Homepage**
+* Een ticketpagina**
+* Een detailpagina**
+* Een boekingssysteem**
+* Een 'Work with us'-pagina, misschien?**
+
+
+Secundaire prioriteiten zijn:
+
+* Een giftcard-optie
+* Een chatbox
+* Een e-mailservice
+
+
 
 
 
