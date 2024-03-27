@@ -1,10 +1,12 @@
-Voortgangsbewaking met WOGO:
 
-In de briefing geef ik een duidelijke planning met belangrijke mijlmalen en technische vereisten voor het project. De tweewekelijkse stand-ups die ik uitvoer waar ik de voortgang bespreek. Gesprek met opdrachtgever bijsturen van taken en doelen.
 
 
 ## 📅 19-02-2024 1e stand-up
 briefing/debriefing
+
+Voortgangsbewaking met WOGO:
+
+In de briefing geef ik een duidelijke planning met belangrijke mijlmalen en technische vereisten voor het project. De tweewekelijkse stand-ups die ik uitvoer waar ik de voortgang bespreek. Gesprek met opdrachtgever bijsturen van taken en doelen.
 
 [Briefing/debriefing opdrachtgever](https://github.com/mcphendriks/wogo/wiki/WEEK-02#11-meeting-opdrachtgever)
 
