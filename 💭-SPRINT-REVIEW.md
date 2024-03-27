@@ -6,6 +6,8 @@ In de briefing geef ik een duidelijke planning met belangrijke mijlmalen en tech
 ## 📅 19-02-2024 1e stand-up
 briefing/debriefing
 
+[Briefing/debriefing opdrachtgever](https://github.com/mcphendriks/wogo/wiki/WEEK-02#11-meeting-opdrachtgever)
+
 ## 📅  26-02-2024 stand-up
 eerste design voorstel
 
