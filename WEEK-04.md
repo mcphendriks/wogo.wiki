@@ -134,6 +134,7 @@ De WordPress headless te gebruiken in combinatie met WooCommerce, zorgt voor con
 
 
 ## Stand-up Opdrachtgever: 
+📅 13-03-2024
 
 <img width="200" alt="Screenshot 2024-03-27 at 09 28 39" src="https://github.com/mcphendriks/wogo/assets/106346778/07aee16a-03cd-408a-8ad8-22f3218fa3f3">
 
