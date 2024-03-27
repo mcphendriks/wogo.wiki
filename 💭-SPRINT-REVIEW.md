@@ -7,6 +7,8 @@ In de briefing geef ik een duidelijke planning met belangrijke mijlmalen en tech
 
 ## 📅 13-03-2024:
 
+[Stand-up-opdrachtgever documentatie](https://github.com/mcphendriks/wogo/wiki/WEEK-04#stand-up-opdrachtgever)
+
 
 
 
