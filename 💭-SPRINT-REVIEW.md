@@ -4,17 +4,18 @@ In de briefing geef ik een duidelijke planning met belangrijke mijlmalen en tech
 
 
 ## 📅 19-02-2024 1e stand-up
+briefing/debriefing
 
-## 📅  2e stand-up
-
-
-## 📅 19-02-2024 3e stand-up
-
-
+## 📅  26-02-2024 stand-up
+eerste design voorstel
 
 ## 📅 13-03-2024:
 
 [Stand-up-opdrachtgever documentatie](https://github.com/mcphendriks/wogo/wiki/WEEK-04#stand-up-opdrachtgever)
+
+## 📅 18-03-2024 3e stand-up
+
+## 
 
 
 
