@@ -11,7 +11,7 @@ _**Datum: 19-02-2024 tot 29-02-2024**_
 
 Uitleg gekregen over knelpunten huidige webapplicatie(WIXX). De door mij geschreven user stories besproken. De user stories zijn duidelijk. Afspraak gemaakt voor volgende week maandag 1e design voorstel homepage 
 
-### 1.1.1  Briefing
+### 1.1.1  Debriefing
 📅 19-02-2024
 
 <img width="800" alt="Screenshot 2024-03-21 at 19 59 32" src="https://github.com/mcphendriks/wogo/assets/106346778/7e62ea36-a718-45c9-acea-740815c558de">
