@@ -131,6 +131,7 @@ In de UX-understand heb ik de functies van de huidige WOGO-website doorlopen, de
 > <img width="200" alt="Screenshot 2024-03-21 at 21 24 23" src="https://github.com/mcphendriks/wogo/assets/106346778/660eca43-6605-4264-bc0c-9d255d6a8138">
 
 
+
 # 3.0 Performance audit WOGO 
 📅 28-02-2024
 
@@ -260,7 +261,7 @@ Kortom, het gebruik van custom-code-programmeertalen biedt meer flexibiliteit en
 <img width="400" alt="Screenshot 2024-03-21 at 22 42 48" src="https://github.com/mcphendriks/wogo/assets/106346778/823bc8dd-af30-47cc-a092-673ba9f13c9e">
 <img width="400" alt="Screenshot 2024-03-21 at 22 43 00" src="https://github.com/mcphendriks/wogo/assets/106346778/5e5d7cf5-9e41-43b7-9cc9-ac489dad93ce">
 
-
+## 5.0 Chatbox WOGO geanalyseerd 
 
 
 
