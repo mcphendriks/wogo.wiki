@@ -12,6 +12,8 @@ In de briefing geef ik een duidelijke planning met belangrijke mijlmalen en tech
 
 ## 📅  26-02-2024 stand-up
 eerste design voorstel
+en tech-stack headless cms besproken
+kosten nog niet helder.
 
 ## 📅 13-03-2024:
 
