@@ -69,12 +69,50 @@ Ik heb het veldtype 'References, many' gebruikt omdat dit mij in staat stelt om 
 * [Voorbeeld sveltekit contentful project](https://github.com/Fedeorlandau/contentful-svelte-tailwind)
 
 
-## Remote user test script
+## Remote gebruikerstest
 📅 20-03-2024
 
 [Link naar gebruikerstest ](https://docs.google.com/forms/d/1oh2GTtoy5JkPwaYxrrDyjNrD0XqPWGVJDHPTJlvGOWc/prefill)
 
-##
+## Gebruikers test Zenit
+
+<img width="1104" alt="Screenshot 2024-03-30 at 22 52 45" src="https://github.com/mcphendriks/wogo/assets/106346778/0d5cc8c8-fa9d-4082-8771-0f7e0d79cba0">
+
+**Antwoord Zenit Senario 2:** 
+
+* Niet consistentie in inhoud ten opzichten van andere route, Route premium cocktail wandelen is staat geen start en einddatum bij. Daarnaast staat er wat de algehele cocktail walk inhoud en niet specifiek informatie over premium. Zenit moet helemaal naar beneden scroll om te achterhalen waar start en end tijd staan en ervaart dit als vervelend. Veel tekst en raakt verdwaal van informatie start en eindpunten. Onduidelijk hoe de start en eindpunten zijn en welke bars deelnemen.
+
+* Duur en km niet duidelijk, wat is de totale afstand in km? Voor iemand die niet goed kan lopen, geef tips of hint aan voor toegankelijk. (Loopafstanden aanbieden in eventuele filter in de toekomst)
+
+
+
+* Vraag: In hoeverre vind jij het belangrijk om te weten welke bars deelnemen? 
+Als je verkennen bent van de stad vind je het niet belangrijk om te weten welke bars deelnemen. Maar stel voor je wil specifiek een route kiezen en weten welke bar erbij zitten.**
+
+<img width="700" alt="Screenshot 2024-03-30 at 23 00 36" src="https://github.com/mcphendriks/wogo/assets/106346778/540d6c64-88b3-4571-97cc-0fe9d989d957">
+
+**Antwoord Zenit Senario 3:** 
+
+* Voor Zenit was het niet meteen helder dat ze zich bevond op de boekingspagina. Het is niet duidelijk voor de gebruiker dat ze een email met de route in de mail krijgt. Gebruikers wist niet waar ze moet beginnen er werd hierdoor twijfelachtig. 
+
+* Vergelijk de prijzen omdat het maar 3 routes waren, maar mocht er in de toekomst meer routes bijkomen, dan een filter toevoegen zodat ik makkelijk de prijs kan vergelijken.
+
+* Lettertype is klein bij routes.
+
+* Als je eenmaal op de route klik zie je niet meer duidelijk terug welke locatie het bevindt. 
+
+* Korte samenvatting aanbieden voor welk ticket ik heb gekozen, voordat ik naar ticket ga. (bijvoorbeeld door: Kort samen gevat zoals bijvoorbeeld tabel met tijd, uren, datum)
+
+* 
+
+
+## Gebruikers test Sascha
+
+
+
+
+
+
 
 ## Sprint review Team
 📅 21-03-2024
