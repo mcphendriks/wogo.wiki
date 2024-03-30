@@ -72,6 +72,8 @@ Ik heb het veldtype 'References, many' gebruikt omdat dit mij in staat stelt om 
 ## Remote user test script
 📅 20-03-2024
 
+[Link naar gebruikerstest ](https://docs.google.com/forms/d/1oh2GTtoy5JkPwaYxrrDyjNrD0XqPWGVJDHPTJlvGOWc/prefill)
+
 
 
 ## Sprint review Team
