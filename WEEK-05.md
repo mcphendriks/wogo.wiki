@@ -103,15 +103,28 @@ Als je verkennen bent van de stad vind je het niet belangrijk om te weten welke 
 
 * Korte samenvatting aanbieden voor welk ticket ik heb gekozen, voordat ik naar ticket ga. (bijvoorbeeld door: Kort samen gevat zoals bijvoorbeeld tabel met tijd, uren, datum)
 
-* 
+<img width="700" alt="Screenshot 2024-03-30 at 23 14 05" src="https://github.com/mcphendriks/wogo/assets/106346778/24ce38a7-1f66-437f-ac72-086af415475e">
 
+* Prijzen en groepsformaten lopen uit de pagina. (Responsive probleem WIX)
+* Prijs per persoon is duidelijk. 
+* Duidelijk wat kaartje inhoud kort samen gevat. 
+
+<img width="1130" alt="Screenshot 2024-03-30 at 23 16 17" src="https://github.com/mcphendriks/wogo/assets/106346778/98a5d2ae-f635-4acb-939c-d4790bdf6b76">
+
+* Website loopt vast bij het aanschaffen van giftcard.
+
+* Blogs niet leesbaar in Nederlands
+
+* Translation niet zichtbaar op mobiel, en de filter optie voor de blogs zijn ook niet zichtbaar. alleen in menu (responsive problemen Wix)
 
 ## Gebruikers test Sascha
 
+Sascha heeft een al gehele gebruikers test uitgevoerd: 
 
-
-
-
+* Video kwam niet tot zijn recht, benadrukt niet de beleving. 
+* Veel random elementen op website zorgen voor afleiding bij Sascha. 
+* Website draag niet key values van WOGO over
+* Teksten lang en moeilijk leesbaar.
 
 
 ## Sprint review Team
