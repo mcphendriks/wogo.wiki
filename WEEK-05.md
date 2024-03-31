@@ -69,12 +69,12 @@ Ik heb het veldtype 'References, many' gebruikt omdat dit mij in staat stelt om 
 * [Voorbeeld sveltekit contentful project](https://github.com/Fedeorlandau/contentful-svelte-tailwind)
 
 
-## Remote gebruikerstest
+## Remote Gebruikerstest
 📅 20-03-2024
 
 [Link naar gebruikerstest ](https://docs.google.com/forms/d/1oh2GTtoy5JkPwaYxrrDyjNrD0XqPWGVJDHPTJlvGOWc/prefill)
 
-## Gebruikers test Zenit
+### Gebruikers test Zenit
 
 <img width="1104" alt="Screenshot 2024-03-30 at 22 52 45" src="https://github.com/mcphendriks/wogo/assets/106346778/0d5cc8c8-fa9d-4082-8771-0f7e0d79cba0">
 
@@ -117,7 +117,7 @@ Als je verkennen bent van de stad vind je het niet belangrijk om te weten welke 
 
 * Translation niet zichtbaar op mobiel, en de filter optie voor de blogs zijn ook niet zichtbaar. alleen in menu (responsive problemen Wix)
 
-## Gebruikers test Sascha
+### Gebruikerstest Sascha
 
 Sascha heeft een al gehele gebruikers test uitgevoerd: 
 
