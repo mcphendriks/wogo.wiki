@@ -52,8 +52,9 @@ Nadelen
 
 Voordelen:
 
-●                Maakt interactie met het menu mogelijk zodra een onderdeel ervan focus krijgt, wat kan bijdragen aan een intuïtieve navigatie-ervaring.
+
 	●	 Vereist geen verborgen controls zoals checkboxes, wat de HTML-structuur vereenvoudigt.
+        ●	  Maakt interactie met het menu mogelijk zodra een onderdeel ervan focus krijgt, wat kan bijdragen aan een intuïtieve navigatie-ervaring.
 
 Nadelen:
 
