@@ -32,6 +32,51 @@ TODO:
 
 # 🎨 2.0 Bouwen 
 
+Voor het PE opbouwen van de navigatie heb ik gekeken naar 3 technieken voor het implementeren van een interactief menu zonder JavaScript. 
+Het gebruik van :checked met een verborgen checkbox, het toepassen van :focus-within voor directe focusmanagement, en het benutten van het :target pseudo-class gekoppeld aan ankerlinks. 
+
+1	Gebruik van :checked met een verborgen checkbox
+
+Voordelen:
+
+	●	Geeft je de mogelijkheid om een "toggle" functie te creëren waarmee gebruikers een menu kunnen openen/sluiten met duidelijke controle over de staat van het menu.
+	●	Verandert de URL niet, waardoor de gebruikerservaring soepel en ononderbroken blijft.
+
+Nadelen
+
+	●	Beperkte toegankelijkheid: Kan verwarrend zijn voor screenreader-gebruikers tenzij er gebruikt wordt gemaakt van ontworpen met ARIA-labels en juiste focusmanagement.
+	●	Vertrouwt op het manipuleren van verborgen elementen, wat minder intuïtief kan zijn voor het beheer en onderhoud van de code.
+	●	focus is lastiger te implementeren
+
+2. Toepassen van :focus-within voor focusmanagement
+
+Voordelen:
+
+●                Maakt interactie met het menu mogelijk zodra een onderdeel ervan focus krijgt, wat kan bijdragen aan een intuïtieve navigatie-ervaring.
+	●	 Vereist geen verborgen controls zoals checkboxes, wat de HTML-structuur vereenvoudigt.
+
+Nadelen:
+
+	●	Onbedoelde activatie: Menu's kunnen onbedoeld worden geactiveerd of gedeactiveerd wanneer gebruikers door de pagina tabben, wat tot verwarring kan leiden.
+	●	Beperkte browserondersteuning: Oudere browsers ondersteunen :focus-within mogelijk niet, wat de compatibiliteit beïnvloedt. 
+	●	 Door het gebruik van ankerlinks kan de tabvolgorde natuurlijker worden gemaakt, wat de toetsenbordnavigatie ten goede komt.
+
+3. Benutten van :target pseudo-class
+
+Voordelen:
+
+	●	Maakt het mogelijk om met eenvoudige CSS menu's te tonen/verbergen op basis van de huidige gefocuste ankerlink.
+
+Nadelen:
+
+	●	Elk gebruik van de toggle wijzigt de URL, wat kan leiden tot ongewenste gedragingen zoals onbedoeld scrollen en navigatiegeschiedenisproblemen.
+	●	Beperkte functionaliteit: Biedt minder controle over complexe interacties en dynamische inhoudsupdates vergeleken met JavaScript-oplossingen.
+
+In de praktijk is het vaak het beste om een hybride benadering te gebruiken, waarbij je de basisfunctionaliteit biedt met CSS en de gebruikerservaring en toegankelijkheid verbetert met een beetje JavaScript. Dit zorgt voor een robuuste oplossing die werkt voor de meeste gebruikers, ongeacht hun apparaat of browser.
+
+
+
+
 
 ## 2.0 Inrichten ontwikkel omgeving
 📅 13-03-2024
