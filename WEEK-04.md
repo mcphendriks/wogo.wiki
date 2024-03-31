@@ -75,9 +75,11 @@ Nadelen:
 
 In de praktijk is het vaak het beste om een hybride benadering te gebruiken, waarbij je de basisfunctionaliteit biedt met CSS en de gebruikerservaring en toegankelijkheid verbetert met een beetje JavaScript. Dit zorgt voor een robuuste oplossing die werkt voor de meeste gebruikers, ongeacht hun apparaat of browser.
 
+# Conclusie 
+Ik kies voor het :target element voor mijn menu omdat het simpel. Dit maakt mijn website toegankelijker en makkelijker te gebruiken, vooral met het toetsenbord. Ook al zijn er wat nadelen, maar door JavaScript toe te voegen zal de navigatie goed functioneren. 
 
-
-
+* [Code :focus-within](https://dev.to/gautamtiwari/how-to-make-a-responsive-hamburger-menu-using-css-only-3pg5)
+* [Code :target](https://dev.to/ljcdev/hamburger-css-no-js-2dfa)
 
 ## 2.0 Inrichten ontwikkel omgeving
 📅 13-03-2024
