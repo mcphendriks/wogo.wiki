@@ -35,7 +35,7 @@ Wat bied ik jou?
 - Een uitdagend afstudeerproject waarin je jouw kennis en vaardigheden kunt toepassen en uitbreiden.
 - Een unieke kans om ervaring op te doen met een echt project.
 - Genoeg bewijslast te verzamelen.
-- Leuke opdrachtgever en een team. 
+- Leuke opdrachtgever.
 
 Ben je enthousiast geworden en wil je meer weten of direct solliciteren? Stuur mij een bericht via Teams. 
 
