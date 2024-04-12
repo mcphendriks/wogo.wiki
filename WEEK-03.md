@@ -85,11 +85,42 @@ De voor en nadelen worden nadelen hiervan zijn:
 
 ## Van zijn de beperkingen van WOGO momenteel?
 
-## Wat betaald WOGO momenteel aan Wix?
+* Beperkte Creatieve Vrijheid in Thema's
+WIX biedt een breed scala aan thema's en een drag-and-drop interface, maar voor bedrijven met specifieke branding- of designvereisten kan dit beperkend zijn. De behoefte aan unieke, op maat gemaakte designs kan moeilijk te realiseren zijn binnen de structuur van een standaard WIX-thema.
+
+* Problemen met het Reserveringssysteem
+Probleem: Het handmatig moeten wijzigen van boekingen door het personeel, omdat klanten dit niet zelf kunnen, leidt tot inefficiëntie en verhoogt de werklast voor het team.
+
+* Problemen met de Chatbox
+Probleem: Het handmatig moeten beantwoorden van alle chatberichten kan leiden tot lange wachttijden voor gebruikers, wat de klanttevredenheid kan beïnvloeden.
+
+* Responsive Problemen
+Probleem: WOGO ondervindt problemen met de responsiviteit van hun WIX-website, wat betekent dat de website niet altijd goed wordt weergegeven of functioneert op verschillende apparaten en schermformaten. Dit kan leiden tot een suboptimale gebruikerservaring, vooral gezien het groeiende gebruik van mobiele apparaten voor het zoeken en boeken van uitgaansgelegenheden.
+
+**Conclusie**
+Het huidige CMS biedt Wogo een gebruiksvriendelijke en kosteneffectieve oplossing voor contentbeheer en online zichtbaarheid. Echter, beperkingen in aanpasbaarheid, schaalbaarheid en veiligheid vereisen zorgvuldige overweging. 
+
+
+### Wat betaald WOGO momenteel aan Wix?
 	●	jaarlijks iets van 300 euro voor t wix premium abbonoment
 	●	⁠jaarlijks 15 euro ofzo voor de website naam
 	●	⁠en dan voor t mailing systeem 35 per maand
 	●	⁠en dus commisie van 1-2% per transactie geloof ik
+
+### Waarom ik kies voor een headless CMS aanpak:
+
+**Creativiteit**
+
+Op technologisch heeft WOGO  totale vrijheid nodig om onze visie op de digitale merkbeleving voor WOGO te realiseren. Traditionele WIX zijn beperkt in wat mogelijk is aan de voorkant. Dit komt door de manier waarop de voorkant direct verbonden is met de achterkant, waardoor een groot deel van het formaat en de ontwerpen wordt bepaald. Bij een headless CMS is dit niet het geval.
+
+Dankzij de architectuur van een headless CMS beheer je al je content in één apart systeem, en laad je deze vervolgens via API’s in naar de verschillende frontends . Op deze manier verkrijgt u meer creatieve vrijheid en flexibiliteit , omdat de front-end nu niet langer beperkt wordt door de standaardoplossingen die gelden voor een traditioneel CMS, zoals WIX. Precies wat we nodig hadden voor dit project.
+
+**Een solide CMS voor flexibel contentbeheer**
+Omdat de front-end voor dit project zo ambitieus is, moesten we kiezen voor een solide back-end-optie die eenvoudig in te stellen is . Er zijn veel traditionele CMS’en waarvoor het tijdrovend is om de servers in te richten en het CMS te installeren en configureren. Gelukkig zijn er inmiddels ook veel SaaS (Software as a Service) CMS’en waarvan het inrichten van de backend dankzij het gebruik van plug-and-play veel minder tijd kost. Daardoor konden we het grootste deel van onze tijd in de front-end investeren en zo de merkbeleving perfectioneren.
+
+
+
+
 
 
 
