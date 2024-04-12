@@ -63,6 +63,37 @@ Wat betreft Astro, hoewel het dicht bij webstandaarden ligt, heb ik ervoor gekoz
 ### 3.0 CMS
 📅 06-03-2024
 
+**Headless CMS Vergelijking voor WOGO**
+
+## Huidige Content management system WOGO
+
+Momenteel maakt WOGO gebruik van het content management system(CMS) Wix. 
+- Zoekmachine optimalisatie is onmogelijk of heel erg beperkt omdat de frontend is opgebouwd uit kant-en-klare componenten. - Dynamische gegevens vormenen ander probleem, aangezien gekoppelde CMS-websites statisch zijn, wat betekent dat de Hypertext. 
+
+De voor en nadelen worden nadelen hiervan zijn: 
+
+**Voordelen:**
+- Gebruikersgemak: Het huidige CMS biedt een intuïtieve gebruikersinterface die het voor niet-technische gebruikers gemakkelijk maakt om content te beheren en te publiceren, wat essentieel is voor het onderhouden van de dynamische inhoud van Wogo.
+
+- Kostenbesparing: Door de eenvoudige contentbeheerfuncties kan Wogo zonder uitgebreide training content wijzigen, waardoor de afhankelijkheid van externe ontwikkelaars wordt verminderd en kosten worden bespaard.
+
+**Nadelen:**
+
+* Beperkte Aanpasbaarheid: Het CMS kan beperkingen hebben in termen van aanpasbaarheid en flexibiliteit, waardoor WOGO mogelijk niet in staat is om specifieke functionaliteiten of aangepaste ervaringen te implementeren die cruciaal kunnen zijn voor hun digitale strategie.
+
+* Schaalbaarheidsproblemen: Naarmate WOGO groeit, kan het huidige CMS moeite hebben om efficiënt te schalen, wat kan leiden tot prestatieproblemen of een verminderde gebruikerservaring.
+
+## Van zijn de beperkingen van WOGO momenteel?
+
+## Wat betaald WOGO momenteel aan Wix?
+	●	jaarlijks iets van 300 euro voor t wix premium abbonoment
+	●	⁠jaarlijks 15 euro ofzo voor de website naam
+	●	⁠en dan voor t mailing systeem 35 per maand
+	●	⁠en dus commisie van 1-2% per transactie geloof ik
+
+
+
+
 ### 4.0 Planning 
 📅 07-03-2024
 
