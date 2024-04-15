@@ -128,6 +128,10 @@ Vermijd het gebruik van het any type. Gebruik unknown als het type niet van tevo
 
 1. Doelstellingen van het project.
 
+Het herontwerpen en optimaliseren van de WOGO website om te voldoen aan de groeiende behoeften van het platform, met als kernpunten het verbeteren van de laadtijden en responsiviteit, en het integreren van nieuwe functies.Deze functies omvatten het boeken van individuele bars met specifieke cocktails, een realtime synchronisatie met de reserveringssystemen van bar-eigenaren, en een verbeterde chatbox met AI-ondersteuning voor efficiënte klantinteracties. 
+
+Het project moet binnen 9 weken af zijn. 
+
 
 2. Bepaal de scope: wat wordt wel en niet meegenomen in het project?
 
