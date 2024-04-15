@@ -4,7 +4,9 @@
 
 ## Code Conventie Afspraken 
 📅 15-04-2024 
-1. Project Structuur
+
+**1. Project Structuur**
+
 1.1. Bestandsindeling
 Volg de principes van atomic design om componenten te structureren:
 
@@ -30,6 +32,31 @@ src/
 ├── styles/
 ```
 
+**2. Naamgevingsconventies**
+
+2.1. Algemeen
+* Gebruik Engelse benamingen voor alle code elementen.
+* Bestandsnamen voor CSS: Kebab-case (bijv. navigation-list).
+* Bestandsnamen voor Svelte componenten: PascalCase (bijv. UserProfile.svelte).
+* JavaScript/TypeScript variabelen en functies: camelCase (bijv. getUserData).
+
+
+**3. TypeScript Conventies**
+
+3.1. Typing
+Gebruik altijd expliciete types voor variabelen, parameters en return types.
+Definieer interfaces voor objecten en complexe datastructuren.
+
+```
+interface User {
+  id: string;
+  name: string;
+  age: number;
+}
+```
+
+3.2. Gebruik van any
+Vermijd het gebruik van het any type. Gebruik unknown als het type niet van tevoren bekend is en voer type checks uit.
 
 
 ## Team Canvas 
