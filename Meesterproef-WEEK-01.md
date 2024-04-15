@@ -126,15 +126,16 @@ Vermijd het gebruik van het any type. Gebruik unknown als het type niet van tevo
 
 ### Doelstellingen en Scope Definiëren
 
-1. Opdrachtomschrijving
-1. * 1. WOGO wil een oplossing implementeren om plaatsconflicten tussen het reserveringssysteem van de website en de agenda van de cocktailbars te voorkomen. 
-1. * 2. WOGO wil een oplossing voor het responsive problemen
-1. * 3. WOGO wil een oplossing voor het handmatig menselijke inbreng in een chatbox.
-1. * 4. WOGO wil een oplossing voor het reserveringssysteem voor losse tickets bij een specifieke bar, gericht op individuele aankopen van prepaid drankjes.
-1. * 5. WOGO wil een oplossing voor het ongemak dat gebruikers momenteel ervaren doordat ze beperkt zijn in hun mogelijkheid om zelf boekingen te wijzigen.
-1. * 6. WOGO wil een giftcard-systeem 
-1. * 7. WOGO wil een oplossing implementeren voor het eenvoudig plaatsen van reviews, 
-1. * 8. WOGO wil een oplossing voor een login-systeem
+1. Opdrachtomschrijving:
+
+ * 1. WOGO wil een oplossing implementeren om plaatsconflicten tussen het reserveringssysteem van de website en de agenda van de cocktailbars te voorkomen. 
+ * 2. WOGO wil een oplossing voor het responsive problemen
+ * 3. WOGO wil een oplossing voor het handmatig menselijke inbreng in een chatbox.
+ * 4. WOGO wil een oplossing voor het reserveringssysteem voor losse tickets bij een specifieke bar, gericht op individuele aankopen van prepaid drankjes.
+ * 5. WOGO wil een oplossing voor het ongemak dat gebruikers momenteel ervaren doordat ze beperkt zijn in hun mogelijkheid om zelf boekingen te wijzigen.
+ * 6. WOGO wil een giftcard-systeem 
+ * 7. WOGO wil een oplossing implementeren voor het eenvoudig plaatsen van reviews, 
+ * 8. WOGO wil een oplossing voor een login-systeem
 
 * 9. WOGO wil een volledig nieuwe dynamische, app-like gebruikersinterface (UI):
 * 9.1. Homepagina
