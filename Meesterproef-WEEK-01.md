@@ -121,4 +121,9 @@ Vermijd het gebruik van het any type. Gebruik unknown als het type niet van tevo
 * Elke twee weken een Sprint review
 * Elke 3 weken een Kampvuur-sessie.
 
+## Planning 
+📅 15-04-2024 
+
+
+
 
