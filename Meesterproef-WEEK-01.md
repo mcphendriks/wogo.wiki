@@ -95,7 +95,7 @@ Vermijd het gebruik van het any type. Gebruik unknown als het type niet van tevo
 
 
 
-[css-rule-order](https://9elements.com/css-rule-order/)
+* [🔗 CSS-rule-order](https://9elements.com/css-rule-order/)
 
 ## Team Canvas 
 📅 15-04-2024 
