@@ -4,3 +4,5 @@
 📅 15-04-2024 
 
 ## Code Conventie Afspraken 
+
+## Team Canvas 
