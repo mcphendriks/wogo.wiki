@@ -68,6 +68,34 @@ Vermijd het gebruik van het any type. Gebruik unknown als het type niet van tevo
 * Gebruik zinvolle naamgeving waaruit blijkt wat de CSS-code doet of waar het voor gebruikt wordt.
 * Webpagina’s zijn responsive voor telefoon, tablet en desktop
 
+4.1. CSS Order: 
+
+1. 
+
+<img width="500" alt="Screenshot 2023-12-06 at 11 27 23" src="https://github.com/r20222/back-to-static-site-generation/assets/106346778/f27b7af6-932f-4ddd-b3ec-071e86b1bab1">
+
+2. 
+
+<img width="500" alt="Screenshot 2023-12-06 at 11 29 07" src="https://github.com/r20222/back-to-static-site-generation/assets/106346778/c9a856f7-b52a-4b5d-8e7a-759187880c44">
+
+3.
+
+<img width="200" alt="Screenshot 2023-12-06 at 11 29 53" src="https://github.com/r20222/back-to-static-site-generation/assets/106346778/dc22ec64-c113-48f2-b218-5dd22a0d58d0">
+
+4. 
+
+<img width="500" alt="Screenshot 2023-12-06 at 11 30 19" src="https://github.com/r20222/back-to-static-site-generation/assets/106346778/1daac34a-320a-4896-8fb1-2e4c0aff8057">
+
+5.
+
+<img width="150" alt="Screenshot 2023-12-06 at 11 31 05" src="https://github.com/r20222/back-to-static-site-generation/assets/106346778/7634c1c3-8ae4-478f-9937-c534ffac3a08">
+
+
+
+
+
+
+[css-rule-order](https://9elements.com/css-rule-order/)
 
 ## Team Canvas 
 📅 15-04-2024 
