@@ -99,3 +99,23 @@ Vermijd het gebruik van het any type. Gebruik unknown als het type niet van tevo
 
 ## Team Canvas 
 📅 15-04-2024 
+
+## Team Afspraken 
+* Documentatie bijhouden in de Readme en Wiki.
+* Voortdurende communicatie via Teams.
+* Elk teamlid zorgt ervoor dat je de dagelijkse voortgang volgt, en indien nodig je planning bijwerkt in het projectboard.
+* Branch-namingconventie: Feature/Naam van het teamlid/Issue nummer/Naam van de feature. (bijv. feature/Michelle/43/navigation)
+
+1. * Prefix "feature/": Geeft aan dat de branch gericht is op nieuwe functionaliteiten.
+1. * Naam van het teamlid: Specificeert de persoon die verantwoordelijk is voor deze branch.
+1. * Issue nummer: Verbindt de branch met een specifiek issue of ticket in het trackingsysteem.
+1. * Naam van de feature: Geeft een beknopte beschrijving van de functionaliteit die wordt ontwikkeld.
+
+* Codebeoordeling: Elke teamlid bekijkt je PR en keurt en goed voordat de code wordt samengevoegd.[Voorbeeld PR-schrijven](https://athenian.com/blog/why-pull-request-size-matters)
+* Issue-koppeling: Koppel PR's aan gerelateerde GitHub-issues om de traceerbaarheid en communicatie te verbeteren
+* Merge-strategie: Merge pull request.
+* Elke maandag een Stand-up
+* Elke twee weken een Sprint review
+* Elke 3 weken een Kampvuur-sessie.
+
+
