@@ -58,6 +58,16 @@ interface User {
 3.2. Gebruik van any
 Vermijd het gebruik van het any type. Gebruik unknown als het type niet van tevoren bekend is en voer type checks uit.
 
+4. CSS Conventies: 
+
+* Gebruik voor CSS-code altijd een apart bestand en zet dus geen CSS in je HTML-code.
+* Gebruik in je CSS-code geen !important.
+* CSS-code wordt in lower case geschreven.
+* Maak in je CSS-code zo weinig mogelijk gebruik van id selectors (#).
+* Voorzie je CSS-code zoveel mogelijk van zinvol commentaar.
+* Gebruik zinvolle naamgeving waaruit blijkt wat de CSS-code doet of waar het voor gebruikt wordt.
+* Webpagina’s zijn responsive voor telefoon, tablet en desktop
+
 
 ## Team Canvas 
 📅 15-04-2024 
