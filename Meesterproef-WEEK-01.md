@@ -100,6 +100,9 @@ Vermijd het gebruik van het any type. Gebruik unknown als het type niet van tevo
 ## Team Canvas 
 📅 15-04-2024 
 
+![image](https://github.com/mcphendriks/wogo/assets/74552944/4f1aff4d-940d-4ed6-9093-17865c9b6846)
+
+
 ## Team Afspraken 
 * Documentatie bijhouden in de Readme en Wiki.
 * Voortdurende communicatie via Teams.
