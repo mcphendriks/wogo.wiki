@@ -58,7 +58,7 @@ interface User {
 3.2. Gebruik van any
 Vermijd het gebruik van het any type. Gebruik unknown als het type niet van tevoren bekend is en voer type checks uit.
 
-4. CSS Conventies: 
+**4. CSS Conventies:**
 
 * Gebruik voor CSS-code altijd een apart bestand en zet dus geen CSS in je HTML-code.
 * Gebruik in je CSS-code geen !important.
