@@ -161,6 +161,15 @@ De website wordt voorzien met diverse pagina's, waaronder een Homepage,  Ticketp
 
 3. Bepaal de scope: wat wordt wel en niet meegenomen in het project?
 
+| 🔴 Must-have | 🔵 Wont-have |
+| ------------- | ------------- |
+| [COCKTAIL ROUTES PAGE] Als potentiële klant van WOGO wil ik een duidelijk en gemakkelijk toegankelijk overzicht kunnen bekijken van verschillende cocktailwandeling-routes, zodat ik gemotiveerd raak om een boeking te plaatsen vanwege het gemak en de duidelijkheid die het biedt.  | Content Cell  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 ### Tijdsinschatting en Mijlpalen Vaststellen
 
 1. Maak een grove schatting van de tijd die nodig is voor elke fase van het project.
