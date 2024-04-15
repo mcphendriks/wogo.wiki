@@ -124,6 +124,19 @@ Vermijd het gebruik van het any type. Gebruik unknown als het type niet van tevo
 ## Planning 
 📅 15-04-2024 
 
+### Doelstellingen en Scope Definiëren
+
+1. Doelstellingen van het project.
 
 
+2. Bepaal de scope: wat wordt wel en niet meegenomen in het project?
 
+### Tijdsinschatting en Mijlpalen Vaststellen
+
+1. Maak een grove schatting van de tijd die nodig is voor elke fase van het project.
+2. Stel belangrijke data vast waarop mijlpalen bereikt moeten zijn.
+
+### Taken Opsplitsen en Toewijzen
+
+1.Brainstorm met het team over alle taken die volbracht moeten worden.
+2. Wijs elke taak toe aan een teamlid met de juiste expertise.
