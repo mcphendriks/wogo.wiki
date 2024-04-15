@@ -166,5 +166,5 @@ De website wordt voorzien met diverse pagina's, waaronder een Homepage,  Ticketp
 
 ### Taken Opsplitsen en Toewijzen
 
-1.Brainstorm met het team over alle taken die volbracht moeten worden.
+1. Brainstorm met het team over alle taken die volbracht moeten worden.
 2. Wijs elke taak toe aan een teamlid met de juiste expertise.
