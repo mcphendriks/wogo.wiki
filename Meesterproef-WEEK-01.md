@@ -126,7 +126,22 @@ Vermijd het gebruik van het any type. Gebruik unknown als het type niet van tevo
 
 ### Doelstellingen en Scope Definiëren
 
-1. Doelstellingen van het project.
+1. Opdrachtomschrijving
+* 1. WOGO wil een oplossing implementeren om plaatsconflicten tussen het reserveringssysteem van de website en de agenda van de cocktailbars te voorkomen. 
+* 1. WOGO wil een oplossing voor het responsive problemen
+* 1. WOGO wil een oplossing voor het handmatig menselijke inbreng in een chatbox.
+* 1. WOGO wil een oplossing voor het reserveringssysteem voor losse tickets bij een specifieke bar, gericht op individuele aankopen van prepaid drankjes.
+* 1. WOGO wil een oplossing voor het ongemak dat gebruikers momenteel ervaren doordat ze beperkt zijn in hun mogelijkheid om zelf boekingen te wijzigen.
+* 1. WOGO wil een giftcard-systeem 
+* 1. WOGO wil een oplossing implementeren voor het eenvoudig plaatsen van reviews, 
+* 1. WOGO wil een oplossing voor een login-systeem
+
+* 1. WOGO wil een volledig nieuwe dynamische, app-like gebruikersinterface (UI)
+
+
+
+
+2. Doelstellingen van het project.
 
 Het herontwerpen en optimaliseren van de WOGO website om te voldoen aan de groeiende behoeften van het platform, met als kernpunten het verbeteren van de laadtijden en responsiviteit, en het integreren van nieuwe functies. Deze functies omvatten het boeken van individuele bars met specifieke cocktails, een realtime synchronisatie met de reserveringssystemen van bar-eigenaren, en een verbeterde chatbox met AI-ondersteuning voor efficiënte klantinteracties. 
 
@@ -135,7 +150,9 @@ De website wordt voorzien met diverse pagina's, waaronder een Homepage, gedetail
 
 
 
-2. Bepaal de scope: wat wordt wel en niet meegenomen in het project?
+
+
+3. Bepaal de scope: wat wordt wel en niet meegenomen in het project?
 
 ### Tijdsinschatting en Mijlpalen Vaststellen
 
