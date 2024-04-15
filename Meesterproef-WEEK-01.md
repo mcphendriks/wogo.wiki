@@ -104,6 +104,7 @@ Vermijd het gebruik van het any type. Gebruik unknown als het type niet van tevo
 
 
 ## Team Afspraken 
+* Werkdagen: Sanne & Trisjan: Maandag en Vrijdag. Michelle: Elke dag
 * Documentatie bijhouden in de Readme en Wiki.
 * Voortdurende communicatie via Teams.
 * Elk teamlid zorgt ervoor dat je de dagelijkse voortgang volgt, en indien nodig je planning bijwerkt in het projectboard.
