@@ -180,9 +180,15 @@ De website wordt voorzien met diverse pagina's, waaronder een Homepage,  Ticketp
 
 ### Tijdsinschatting en Mijlpalen Vaststellen
 
-1. Maak een grove schatting van de tijd die nodig is voor elke fase van het project.
-2. Stel belangrijke data vast waarop mijlpalen bereikt moeten zijn.
+Een grove schatting van Mijlpalen vastgesteld: 
 
+<img width="500" alt="Screenshot 2024-04-16 at 09 54 05" src="https://github.com/mcphendriks/wogo/assets/106346778/1eaef00c-cc5b-44ce-bbaf-598d0021458d">
+
+Taken gekoppeld aan Mijlpalen:
+
+<img width="500" alt="Screenshot 2024-04-16 at 09 54 05" src="https://github.com/mcphendriks/wogo/assets/106346778/1eaef00c-cc5b-44ce-bbaf-598d0021458d">
+
+ 
 ### Taken Opsplitsen en Toewijzen
 
 1. Brainstorm met het team over alle taken die volbracht moeten worden.
