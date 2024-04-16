@@ -163,12 +163,14 @@ De website wordt voorzien met diverse pagina's, waaronder een Homepage,  Ticketp
 
 | 🔴 Must-have | 🔵 Wont-have |
 | ------------- | ------------- |
-| [COCKTAIL ROUTES PAGE] Als potentiële klant van WOGO wil ik een duidelijk en gemakkelijk toegankelijk overzicht kunnen bekijken van verschillende cocktailwandeling-routes, zodat ik gemotiveerd raak om een boeking te plaatsen vanwege het gemak en de duidelijkheid die het biedt.  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| [COCKTAIL ROUTES PAGE] Als potentiële klant van WOGO wil ik een duidelijk en gemakkelijk toegankelijk overzicht kunnen bekijken van verschillende cocktailwandeling-routes, zodat ik gemotiveerd raak om een boeking te plaatsen vanwege het gemak en de duidelijkheid die het biedt.  | [VERTALING]Als een internationale bezoeker van de WOGO website wil ik de inhoud van de website kunnen lezen in mijn voorkeurstaal, zodat ik de aangeboden informatie volledig kan begrijpen.  |
+| - | [GIFTCARD] Als klant van WOGO wil ik online eenvoudig een cadeaubon kunnen kopen en schenken. |[REVIEW] Als gebruiker wil ik na de cocktailwalk de mogelijkheid hebben om mijn ervaring te delen en een beoordeling achter te laten.
+| -
+| - | [CHATBOX] Als gebruiker van WOGO wil ik via de website toegang hebben tot een AI-gestuurde chatbox die mijn vragen direct beantwoordt en gepersonaliseerde ondersteuning biedt. 
+| - | [LOGIN]Als terugkerende gebruiker wil ik kunnen inloggen op de website, zodat ik toegang heb tot mijn persoonlijke instellingen en reserveringsgeschiedenis.  |
+| -| [RESERVERING] Als gebruiker van WOGO wil ik eenvoudig een cocktailticket kunnen reserveren voor een specifieke bar of evenement.  |
+| Content Cell  | [BETALING SYSTEEM ]Als gebruiker wil ik een ticket van de cocktailwalk willen kopen, zodat ik de activiteit kan plannen wat past binnen ons budget.  |
+| Content Cell  | [LOYALITEITEN PUNTEN SYSTEEM] Als frequente klant van WOGO wil ik loyaliteitspunten kunnen verdienen en inwisselen bij elke aankoop of boeking die ik doe via de website |
 
 ### Tijdsinschatting en Mijlpalen Vaststellen
 
