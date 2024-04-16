@@ -167,10 +167,10 @@ De website wordt voorzien met diverse pagina's, waaronder een Homepage,  Ticketp
 | [WORK WITH US PAGE] Als bar- of merkeigenaar wil ik meer informatie vinden over hoe ik kan samenwerken met WOGO en wat de voordelen zijn. | [GIFTCARD] Als klant van WOGO wil ik online eenvoudig een cadeaubon kunnen kopen en schenken. |[REVIEW] Als gebruiker wil ik na de cocktailwalk de mogelijkheid hebben om mijn ervaring te delen en een beoordeling achter te laten.
 | [PREPAID DRINKS RESERVERINGSYSTEEM] Als klant wil ik losse tickets kunnen kopen voor specifieke bars en prepaid drankjes via de website, zodat ik gemakkelijk kan plannen en betalen voor mijn uitjes.
 | [ABOUT PAGINA] Als nieuwe gebruiker wil ik meer te weten komen over WOGO en wat het platform te bieden heeft. | [CHATBOX] Als gebruiker van WOGO wil ik via de website toegang hebben tot een AI-gestuurde chatbox die mijn vragen direct beantwoordt en gepersonaliseerde ondersteuning biedt. 
-| [LOYALITEITEN PUNTEN SYSTEEM] Als frequente klant van WOGO wil ik loyaliteitspunten kunnen verdienen en inwisselen bij elke aankoop of boeking die ik doe via de website  | [LOGIN]Als terugkerende gebruiker wil ik kunnen inloggen op de website, zodat ik toegang heb tot mijn persoonlijke instellingen en reserveringsgeschiedenis.  |
+|  |
 |  [GROUP OUTINGS] Als klant van WOGO wil ik gemakkelijk een cocktailwalk voor mijn groep kunnen boeken door simpelweg een datum en locatie te kiezen, zodat we samen kunnen genieten van heerlijke cocktails en onvergetelijke momenten tijdens een gezellige activiteit.| [RESERVERING] Als gebruiker van WOGO wil ik eenvoudig een cocktailticket kunnen reserveren voor een specifieke bar of evenement.  |
 | [BLOG PAGE] Als gebruiker wil ik toegang hebben tot artikelen en updates over cocktailtrends en evenementen.  | [BETALING SYSTEEM ]Als gebruiker wil ik een ticket van de cocktailwalk willen kopen, zodat ik de activiteit kan plannen wat past binnen ons budget.  |
-|  | |
+|  | [LOYALITEITEN PUNTEN SYSTEEM] Als frequente klant van WOGO wil ik loyaliteitspunten kunnen verdienen en inwisselen bij elke aankoop of boeking die ik doe via de website  | [LOGIN]Als terugkerende gebruiker wil ik kunnen inloggen op de website, zodat ik toegang heb tot mijn persoonlijke instellingen en reserveringsgeschiedenis.|
 |  |  | 
 |  | | 
 | | | 
