@@ -34,3 +34,5 @@ Feature/Naam van het teamlid/Issue nummer/Naam van de feature. (bijv. feature/Mi
 build – changes that affect the build system or external dependencies
 revert – reverts a previous commit
 * Elke 3 weken een Kampvuur-sessie.
+
+[Conventies van FDND Agency](https://github.com/fdnd-agency/.github/wiki/Conventies)
