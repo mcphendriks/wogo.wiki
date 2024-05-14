@@ -1,6 +1,10 @@
 **🕛 13-05-2024 t/m 17-05-2024**
 
 # Analyseren 🔎
+<img width="500" alt="Screenshot 2024-05-13 at 10 32 04" src="https://github.com/mcphendriks/wogo/assets/106346778/a6abdf85-5768-4b2c-bee8-c56ba41c4ddf">
+
+<img width="500" alt="Screenshot 2024-05-14 at 10 47 00" src="https://github.com/mcphendriks/wogo/assets/106346778/977cfd21-f2ef-42b6-bd77-1331a0e5fa22">
+
 
 ## Retrospective Sprint 1 & Sprint 2 
 
