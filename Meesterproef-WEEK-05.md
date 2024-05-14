@@ -6,19 +6,21 @@
 ## Retrospective Sprint 1 & Sprint 2 
 
 **Wat ging goed?** 
-- De taken waren duidelijk verdeeld onder teamleden. Regelmatig updates geven aan elkaar en elke week het projectboard doornemen.
-- Iedereen is productief en reageert snel in de chat.
-- Iedereen is op de teamwerkdagen aanwezig.
-- Iedereen is behulpzaam en niemand veroordeel elkaar.  
+* De taken waren duidelijk verdeeld onder teamleden. Regelmatig updates geven aan elkaar en elke week het projectboard doornemen.
+* Iedereen is productief en reageert snel in de chat.
+* Iedereen is op de teamwerkdagen aanwezig.
+* Iedereen is behulpzaam en niemand veroordeelt elkaar. 
+* Algemeen goed gevoel van tevredenheid over het project en enthousiasme voor de resterende sprints.
+
 
 **Wat ging niet goed?**
-- Toegang tot Contentful duurde langer. Verder kon het hele team overal bij. 
-De communicatie ging goed.
-- Projectboard was in eerste instantie niet duidelijk, maar door het projectboard samen te doorlopen en wekelijkse de taken te bespreken werd het overzichtelijk.
-- Niet veel pull-request gedaan, waardoor je niet goed kon traceren wat je allemaal hebt gedaan(Michelle)
+* Toegang tot Contentful duurde langer dan verwacht, hoewel voor de rest wel overal toegang voor is.
+* Het projectboard was eerst niet duidelijk, maar werd overzichtelijker na gezamenlijke doorloop en wekelijkse taakbesprekingen.
+* Er werden niet veel pull-requests gedaan, waardoor het moeilijk was om de voortgang van te traceren(Michelle)
 
 
 **Welke successen hebben we deze periode behaald?**
+
 
 Taken in de eerste sprint zijn afgerond:
 
@@ -28,6 +30,8 @@ Taken in de eerste sprint zijn afgerond:
 
 
 Taken tweede sprint:
+
+<img width="600" alt="Screenshot 2024-05-14 at 11 39 43" src="https://github.com/mcphendriks/wogo/assets/106346778/d7972fda-0da3-4f67-82ae-9fa3f1d7e74a">
 
 <img width="1212" alt="Screenshot 2024-05-14 at 10 47 00" src="https://github.com/mcphendriks/wogo/assets/106346778/43354b7f-b76d-454a-b489-f78a328fbf9e">
 
@@ -48,25 +52,25 @@ Taken Michelle:
 - Aanpassingen review opdrachtgever. 
 
 
-
-
 **Welke lessen kunnen we trekken uit zowel onze successen als mislukkingen?**
-Michelle: De taken niet in geschat en daardoor meerdere taken zijn. 
-Sanne: De
-Trisjan: De data ontbrak waardoor je niet verdder kan en had ik dit beter kunnen door eerder vragen. 
+Michelle: Het inschatten van taken was niet reel, waardoor er meer taken opstapelden dan verwacht en sommige taken vertraging opliepen.
+Trisjan: Het ontbreken van benodigde data verhinderde voortgang; in de toekomst zou dit eerder aangekaart moeten worden door Trisjan.
 
 
 **Hoe kunnen we deze lessen toepassen in toekomstige projecten?**
-Wat gaan we de volgende keer anders doen?
 
-**Zijn er aanpassingen die we willen maken in onze aanpak of processen?**
-**Zijn er nieuwe tools of methoden die we willen uitproberen?**
-**Hoe voelt iedereen zich over het huidige project?**
+- Betere taakinschattingen en voortdurende evaluatie van benodigdheden en voortgang om vertragingen te voorkomen.
+- Regelmatig controleren of alle benodigde middelen beschikbaar zijn voor het starten van taken.
+- Implementeren van meer gestructureerde check-ins voor taakvoortgang.
+Overwegen van het gebruik van een nieuw tool voor projectmanagement dat beter geschikt is voor onze behoeften.
 
-**Voelt iedereen zich betrokken en gemotiveerd?**
 **Zijn er zorgen over de werkdruk of de teamdynamiek?**
+
+Werkdruk is een aandachtspunt, vooral iedereen zich overweldigd voelen door de hoeveelheid werk.
+
 **Hoe kunnen we elkaar beter ondersteunen?**
 
+Meer onderlinge hulp en mogelijk het toewijzen van mentors voor degenen die nieuw zijn met bepaalde taken of tools en door dagelijkse laten weten welke taken er zijn afgerond voor die dag. 
    
 
 
