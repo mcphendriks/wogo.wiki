@@ -19,8 +19,35 @@ De communicatie ging goed.
 
 
 **Welke successen hebben we deze periode behaald?**
- Taken in de eerste sprint zijn afgerond. 
-Taken in de sprint zijn niet allemaal afgerond. Wat we volgende keer gaan doen om toch te zorgen dat taken afkomen is door ook dagelijks een update te geven aan elkaar als we klaar zijn, zodat we ook weten wat er die dag is gedaan.
+
+Taken in de eerste sprint zijn afgerond:
+
+<img width="500" alt="Screenshot 2024-05-14 at 11 20 26" src="https://github.com/mcphendriks/wogo/assets/106346778/a731b342-2adb-46f4-82c2-c9606e2f5487">
+
+<img width="1472" alt="Screenshot 2024-05-14 at 11 22 51" src="https://github.com/mcphendriks/wogo/assets/106346778/e24124ef-a43f-4b43-9bf7-1ddf8ded79f3">
+
+
+Taken tweede sprint:
+
+<img width="1212" alt="Screenshot 2024-05-14 at 10 47 00" src="https://github.com/mcphendriks/wogo/assets/106346778/43354b7f-b76d-454a-b489-f78a328fbf9e">
+
+Bovenstaande taken zijn afgerond, maar de andere taken worden meegenomen naar Sprint 3: 
+
+
+Taken Sanne:
+- Detail pagina bouwen
+- Design aanpassen na review
+
+Taken Trisjan:
+- About pagina bouwen 
+
+Taken Michelle:
+- ⁠Bouwen work with us pagina
+- ⁠Contact formulier (plan intake)
+- Design About page
+- Aanpassingen review opdrachtgever. 
+
+
 
 
 **Welke lessen kunnen we trekken uit zowel onze successen als mislukkingen?**
