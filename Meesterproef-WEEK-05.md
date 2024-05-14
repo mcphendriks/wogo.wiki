@@ -53,7 +53,7 @@ Taken Michelle:
 
 
 **Welke lessen kunnen we trekken uit zowel onze successen als mislukkingen?**
-Michelle: Het inschatten van taken was niet reel, waardoor er meer taken opstapelden dan verwacht en sommige taken vertraging opliepen.
+Michelle: Het inschatten van taken was niet reëel, waardoor er meer taken opstapelden dan verwacht en sommige taken vertraging opliepen.
 Trisjan: Het ontbreken van benodigde data verhinderde voortgang; in de toekomst zou dit eerder aangekaart moeten worden door Trisjan.
 
 
