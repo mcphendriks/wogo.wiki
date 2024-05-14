@@ -6,7 +6,7 @@
 ## Retrospective Sprint 1 & Sprint 2 
 
 **Wat ging goed?** 
--De taken waren duidelijk verdeeld onder teamleden. Regelmatig updates geven aan elkaar en elke week het projectboard doornemen.
+- De taken waren duidelijk verdeeld onder teamleden. Regelmatig updates geven aan elkaar en elke week het projectboard doornemen.
 - Iedereen is productief en reageert snel in de chat.
 - Iedereen is op de teamwerkdagen aanwezig.
 - Iedereen is behulpzaam en niemand veroordeel elkaar.  
