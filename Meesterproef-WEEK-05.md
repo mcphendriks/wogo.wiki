@@ -12,6 +12,9 @@
 
 ## Week Planning
 
+<img width="1381" alt="Screenshot 2024-05-23 at 11 17 42" src="https://github.com/mcphendriks/wogo/assets/106346778/8d45727e-1b1e-423c-9af9-d6e293b42f9d">
+
+
 # Analyseren 🔎
 📅 13-05-2024
 
@@ -84,6 +87,7 @@ Werkdruk is een aandachtspunt, vooral iedereen zich overweldigd voelen door de h
 **Hoe kunnen we elkaar beter ondersteunen?**
 
 Meer onderlinge hulp en mogelijk het toewijzen van mentors voor degenen die nieuw zijn met bepaalde taken of tools en door dagelijkse laten weten welke taken er zijn afgerond voor die dag. 
-   
+ 
+## Bouwfase
 
 
