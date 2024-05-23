@@ -214,6 +214,12 @@ Tot slot heb ik ervoor gezorgd dat de juiste componenten worden gekoppeld aan de
 <TicketCard />
 ```
 
+## Optimaliseren van de Query door performance problemen?
+
+Het inladen van de pagina duurt best lang op advies van Joost hierna te kijken omdat dit mogelijk te maken heeft met de lange query. De query kan namelijk ervoor zorgen dat performance achteruit gaat. In de query worden alle pagina data en componenten opgehaald. 
+
+
+
 ### Materiaal 
 * [sveltekit-how-do-i-do-slug-based-dynamic-routing](https://stackoverflow.com/questions/65930303/sveltekit-how-do-i-do-slug-based-dynamic-routing)
 * ChatGPT
