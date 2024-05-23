@@ -93,6 +93,8 @@ Meer onderlinge hulp en mogelijk het toewijzen van mentors voor degenen die nieu
 
 ### Rebase naar een clean sveltekit project met slugs
 
+Wij hebben even met Justus gezeten over de opbouw van het project. We hebben samen met Justus voor gezorgd dat de codebase netter is door een [slug] map toe te voegen. Alle pagina's die we maken komen in de folder "pages" en de data van de pages wordt ingeladen in de server file van de slug.
+
 
 
 
