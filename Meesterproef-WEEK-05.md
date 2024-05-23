@@ -149,7 +149,7 @@ Stap 2:
 
 Stap 3:
 
-Dit codefragment zorgt ervoor dat de Svelte-applicatie flexibel en dynamisch kan reageren op verschillende URL-slugs door de juiste componenten weer te geven. Het importeren van de componenten, het exporteren van data, het definiëren van componentMap, en het dynamisch selecteren van de component zorgt ervoor dat de applicatie robuust en schaalbaar is, waardoor onderhoud en uitbreiding vereenvoudigd worden. 
+Eerst heb ik ervoor gezorgd dat de dynamische component worden gerenderd, op basis van component wordt bepaald door de waarde van een slug in de data prop.
 
 ```
 <script>
@@ -194,6 +194,29 @@ Vervolgens heb door onderstaande code ervoor gezorgd dat de juiste componenten w
 
 <svelte:component this={Component} {items} />
 ```
+Stap 4: 
+
+Pagina's aangemaakt onder de folder pages: 
+
+<img width="200" alt="Screenshot 2024-05-23 at 12 31 01" src="https://github.com/mcphendriks/wogo/assets/106346778/2e418561-4200-49e0-a21e-d6b4295a9ed3">
+
+Onderstaand laat ik de componenten in van de Home-pagina en stuur ik de items de juiste items(componenten van de homepagina) op basis van de slug(home) mee van de componenten:  
+
+```
+<script>
+  import { Hero, TicketCard } from '$lib/index'
+  export let items
+</script>
+
+<svelte:head>
+  <title>{items[0].title}</title>
+</svelte:head>
+
+<Hero {items} />
+
+<TicketCard />
+```
+
 
 
 
