@@ -4,8 +4,8 @@
 
 | Dag  | Taken |
 | ------------- | ------------- |
-| MAANDAG 20/04|  |
-| DINSDAG 21/04  | |
+| MAANDAG 20/04| 1e Pinkster dag |
+| DINSDAG 21/04  | Eigen Project |
 | WOENSDAG 22/04  |   |
 | DONDERDAG 23/04  |  |
 | VRIJDAG 24/04  |  |
