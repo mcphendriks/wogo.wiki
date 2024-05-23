@@ -1,6 +1,7 @@
 🕛 **22-04-2024 t/m 26-04-2024**
 
-# Vrijdag 26-04-2024
+# Stand-up Opdrachtgever: 
+📅 26-04-2024
 ## Feedback sessie met opdrachtgever (online)
 Op de dag van 26-04 hebben wij om 09:30 in de ochtend een meeting gehad met de opdrachtgever. Hierbij hebben Sanne en Trisjan kennis gemaakt met de opdrachtgever en zichzelf. Daarnaast hebben we individueel ons werk gepresenteerd aan de opdrachtgever. Michelle heeft haar (live) homepage laten zien die ze gebouwd heeft. Trisjan liet zijn design zien van de kaarten en het overzichtspagina die hij in Figma heeft gemaakt. Sanne liet haar design zien van de detailpagina die zij gemaakt heeft in Figma. Wij hebben per persoon nuttige feedback gekregen uit deze meeting.
 
