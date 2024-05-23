@@ -116,6 +116,8 @@ Vermijd het gebruik van het any type. Gebruik unknown als het type niet van tevo
 ## Team Canvas 
 📅 15-04-2024 
 
+Als aller eerste stap in dit blok hebben we als team samen een teamcanvas gemaakt. Hierin hebben we de normen en waarden van het team besproken en hebben we onze zwaktes en sterktes bespreekbaar gemaakt. Ook hebben we een aantal belangrijke regels opgesteld als team waar we ons aan zullen houden om zo het respect naar elkaar toe te waarborgen. Het team canvas is hieronder te zien.
+
 ![image](https://github.com/mcphendriks/wogo/assets/74552944/4f1aff4d-940d-4ed6-9093-17865c9b6846)
 
 
