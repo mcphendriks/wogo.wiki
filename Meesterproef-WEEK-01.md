@@ -1,5 +1,16 @@
 🕛 **15-04-2024 t/m 19-04-2024**
 
+### Taken per dag 
+
+| Dag  | Taken |
+| ------------- | ------------- |
+| MAANDAG 15/04|  - Sprintplanning uitleg, Sanne & Trisjan uitleg gegeven over het project, gedeeld in teams, Figma en Projectboard doorgenomen, teamcanvas samen gesteld, Code Conventie afspraken vastgesteld en team afspraken gemaakt |
+| DINSDAG 16/04  |   |
+| WOENSDAG 17/04  |   |
+| DONDERDAG 18/04  |   |
+| VRIJDAG 19/04  |   |
+
+
 # Analysefase 
 
 ## Code Conventie Afspraken 
@@ -124,7 +135,7 @@ Vermijd het gebruik van het any type. Gebruik unknown als het type niet van tevo
 
 ## Planning 
 📅 15-04-2024 
-
+4
 ### Doelstellingen en Scope Definiëren
 
 1. Opdrachtomschrijving:
@@ -188,8 +199,34 @@ Taken gekoppeld aan Mijlpalen:
 
 <img width="500" alt="Screenshot 2024-04-16 at 09 54 05" src="https://github.com/mcphendriks/wogo/assets/106346778/1eaef00c-cc5b-44ce-bbaf-598d0021458d">
 
- 
-### Taken Opsplitsen en Toewijzen
+## Team afspraken 
+📅 16-04-2024
+We hebben nog 9 weken te gaan. Hierbij een aantal details:
+- Elke week een stand-up op maandag met de opdrachtgever:
+- Elke twee weken een sprint review met de opdrachtgever op maandag(totaal 4 sprints)
+- Elke twee weken een Retrospect met het team op maandag
+- Kampvuur-sessie: VRIJDAG 14/06
+- Laatste week 10-06-2024 t/m 14-06-2024: Readme schrijven, Oplevering Project, laatste testfase?
+
+🕛 UREN
+- Michelle:  24u p/w 
+- Sanne: 16 p/w
+- Trisjan: 16 p/w
+
+
+#### Taken Sprint 1: 
+
+<img width="600" alt="Screenshot 2024-05-23 at 10 02 01" src="https://github.com/mcphendriks/wogo/assets/106346778/da4bfb79-db8b-4b18-b29a-00a40099b0c1">
+
+
+#### Taken Opsplitsen en Toewijzen
 
 1. Brainstorm met het team over alle taken die volbracht moeten worden.
 2. Wijs elke taak toe aan een teamlid met de juiste expertise.
+
+
+
+
+
+
+
