@@ -6,8 +6,8 @@
 | ------------- | ------------- |
 | MAANDAG 20/04| 1e Pinkster dag |
 | DINSDAG 21/04  | Eigen Project |
-| WOENSDAG 22/04  |   |
-| DONDERDAG 23/04  |  |
-| VRIJDAG 24/04  |  |
+| WOENSDAG 22/04  | Sanne & Trisjan geholpen met het opzetten van het project, Refactor navbar en Hero section van HomePage, Opzet Card component  |
+| DONDERDAG 23/04  | Portfolio |
+| VRIJDAG 24/04  | Documentatie & Wiki & Portflow |
 
 ## Week Planning
