@@ -5,11 +5,10 @@
 | Dag  | Taken |
 | ------------- | ------------- |
 | MAANDAG 15/04|  - Sprintplanning uitleg, Sanne & Trisjan uitleg gegeven over het project, gedeeld in teams, Figma en Projectboard doorgenomen, teamcanvas samen gesteld, Code Conventie afspraken vastgesteld en team afspraken gemaakt |
-| DINSDAG 16/04  |   |
-| WOENSDAG 17/04  |   |
-| DONDERDAG 18/04  |   |
-| VRIJDAG 19/04  |   |
-
+| DINSDAG 16/04  | Project planning met Trisjan, Gekeken wat er per taak nodig is.|
+| WOENSDAG 17/04  |  Persoonlijk Project |
+| DONDERDAG 18/04  |  Persoonlijk Project |
+| VRIJDAG 19/04  |  Team overleg |
 
 # Analysefase 
 
@@ -217,15 +216,6 @@ We hebben nog 9 weken te gaan. Hierbij een aantal details:
 #### Taken Sprint 1: 
 
 <img width="600" alt="Screenshot 2024-05-23 at 10 02 01" src="https://github.com/mcphendriks/wogo/assets/106346778/da4bfb79-db8b-4b18-b29a-00a40099b0c1">
-
-
-#### Taken Opsplitsen en Toewijzen
-
-1. Brainstorm met het team over alle taken die volbracht moeten worden.
-2. Wijs elke taak toe aan een teamlid met de juiste expertise.
-
-
-
 
 
 
