@@ -103,15 +103,99 @@ In Contentful kunnen we maximaal 20 modellen aanmaken. Hierdoor is het niet moge
 
 Samen met Justus overlegd hoe we dit het beste per pagina kunnen aanpakken. Justus gaf aan dat wij de volgende aanpak moesten volgen: Dat je op basis van de slug parameter, de juiste gegevens voor de pagina moet ophalen en deze terug moet geven, de volgende stap is dat de juiste items in de componenten per pagina meegestuurd moeten worden. 
 
+<img width="345" alt="Screenshot 2024-05-23 at 11 30 31" src="https://github.com/mcphendriks/wogo/assets/106346778/6ac09150-3922-463c-9428-b4bc61a317d4">
 
 
-<img width="1069" alt="Screenshot 2024-05-23 at 11 33 59" src="https://github.com/mcphendriks/wogo/assets/106346778/f25c0fcb-5581-4da2-b53e-40f179ff8f1f">
 
 **Structuur in Contentful:**
 
 Het model "pages" ziet er in Contentful als volgt uit:
 
+
 <img width="1069" alt="Screenshot 2024-05-23 at 11 33 59" src="https://github.com/mcphendriks/wogo/assets/106346778/f25c0fcb-5581-4da2-b53e-40f179ff8f1f">
+
+**Code:**
+
+Stap 1: 
+
+Gezorgd dat alle links dezelfde slug hebben als die van de pagina's in Contentful: 
+
+<img width="1079" alt="Screenshot 2024-05-23 at 12 05 44" src="https://github.com/mcphendriks/wogo/assets/106346778/a5b4358a-1da2-49e7-8e1e-6b2a58922804">
+
+Stap 2: 
+
+**Slug in de query verwerkt en return gestuurd naar de page.svelte file:**
+
+[page.server @[slug]](https://github.com/fdnd-agency/wogo/pull/12/files#diff-3ae9d417d8526dff9610e037dc4f83a8251ac73921259d31130d60902c8b34bd)
+```
+    pageCollection(where: {slug:"${params.slug}"}) {
+      items {
+        slug
+        title
+}
+
+  return {
+      pageData: items,
+      slug: params.slug
+  };
+```
+
+**Slug in de query(query navigation staat in Layout.server fil) verwerkt en return gestuurd naar de navigation component file. De slug komt overeen met de slug van de pagina's. De slug worden ingevuld in Contentful zelf:**
+
+[header.svelte component ](https://github.com/fdnd-agency/wogo/blob/feature/michelle/navigation/src/lib/components/organisms/Header.svelte)
+```
+<Link href={link.slug} title={link.title} aria-label={link.label} noHover={true} />
+```
+
+Stap 3:
+
+Dit codefragment zorgt ervoor dat de Svelte-applicatie flexibel en dynamisch kan reageren op verschillende URL-slugs door de juiste componenten weer te geven. Het importeren van de componenten, het exporteren van data, het definiëren van componentMap, en het dynamisch selecteren van de component zorgt ervoor dat de applicatie robuust en schaalbaar is, waardoor onderhoud en uitbreiding vereenvoudigd worden. 
+
+```
+<script>
+ import { WorkWithUs, HomePage, GroupOutings, OverviewPage } from '$lib/index'
+  export let data
+
+ const componentMap = {
+    home: HomePage,
+    walks: OverviewPage,
+    'work-with-us': WorkWithUs,
+    'group-outings': GroupOutings,
+  }
+  
+ const Component = componentMap[data.slug] || HomePage
+</script>
+
+<svelte:component this={Component} />
+```
+
+Stap 4: 
+
+Vervolgens heb door onderstaande code ervoor gezorgd dat de juiste componenten worden gekoppeld aan de pagina's op basis van de slug in de URL. Bijvoorbeeld, als de slug 'home' is, zal HomePage component worden gebruikt. 
+
+
+```
+<script>
+  import { WorkWithUs, HomePage, GroupOutings, OverviewPage } from '$lib/index'
+  export let data
+
+  const componentMap = {
+    home: HomePage,
+    walks: OverviewPage,
+    'work-with-us': WorkWithUs,
+    'group-outings': GroupOutings,
+  }
+  
+  const items = data.pageData.find((pageDataItem) => pageDataItem.slug === data.slug)
+    .componentsCollection.items
+    
+  const Component = componentMap[data.slug] || HomePage
+</script>
+
+<svelte:component this={Component} {items} />
+```
+
+
 
 
 
