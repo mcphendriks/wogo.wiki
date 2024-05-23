@@ -6,7 +6,7 @@
 | ------------- | ------------- |
 | MAANDAG 13/04| Retrospective  |
 | DINSDAG 14/04  | Eigen Project |
-| WOENSDAG 15/04  |  Wij hebben even met Justus gezeten over de opbouw van het project. We hebben samen met Justus voor gezorgd dat de codebase netter is door een [slug] map toe te voegen. Alle pagina's die we maken komen in de folder "pages" en de data van de pages wordt ingeladen in de server file van de slug. Jouw code is nu even weg, omdat deze dus overgezet wordt naar pages. Je code is wel gewoon bewaard, maar dan weet je dat! Het is dus handig om eerst even een pull te doen vanuit de release-candidate.  |
+| WOENSDAG 15/04  | Clean project opzetten |
 | DONDERDAG 16/04  | Eigen Project |
 | VRIJDAG 17/04  | Data structure aangepast |
 
@@ -89,5 +89,10 @@ Werkdruk is een aandachtspunt, vooral iedereen zich overweldigd voelen door de h
 Meer onderlinge hulp en mogelijk het toewijzen van mentors voor degenen die nieuw zijn met bepaalde taken of tools en door dagelijkse laten weten welke taken er zijn afgerond voor die dag. 
  
 ## Bouwfase ⚙️
+📅 15-04-2024
+
+### Rebase naar een clean sveltekit project met slugs
+
+
 
 
