@@ -95,14 +95,29 @@ Meer onderlinge hulp en mogelijk het toewijzen van mentors voor degenen die nieu
 
 [Commit Justus](https://github.com/fdnd-agency/wogo/commit/325667d75288d39866a71acdfc8d6495fbea3825) 
 
-In Contentful is het maar mogelijk om 20 modellen aan te maken, vandaar wat we niet voor elke pagina een model kunnen aanmaken. In overleg met Justus gekeken naar een oplossing hiervoor. We hebben 1 model aangemaakt genaamd "pages" en pages kan voor elke pagina gebruikt worden, dit ziet er ongeveer zo uit in contentful. 
+**Beperking in Contentful:**
 
-Wij hebben met Justus gezeten over de opbouw van het project. We hebben samen met Justus voor gezorgd dat de codebase netter is door een [slug] map toe te voegen. Alle pagina's die we maken komen in de folder "pages" en de data van de pages wordt ingeladen in de server file van de slug.
+In Contentful kunnen we maximaal 20 modellen aanmaken. Hierdoor is het niet mogelijk om voor elke pagina een apart model te creëren. Hiervoor heb ik 1 "pages" model aangemaakt, dit model is herbruikbaar voor elk pagina. Omdat niemand van ons weet hoe we het beste de logica hiervan kunnen verwerken hebben we Justus om hulp gevraagd. Onze eerste aanpak was om een page aan te maken met een route met een apart server bestand en een apart page bestand, maar hierdoor wordt het niet dynamische voor zowel de componenten en de pagina's zelf. 
+
+**Oplossing gezocht met Justus:**
+
+Samen met Justus overlegd hoe we dit het beste per pagina kunnen aanpakken. Justus gaf aan dat wij de volgende aanpak moesten volgen: Dat je op basis van de slug parameter, de juiste gegevens voor de pagina moet ophalen en deze terug moet geven, de volgende stap is dat de juiste items in de componenten per pagina meegestuurd moeten worden. 
+
+
+
+<img width="1069" alt="Screenshot 2024-05-23 at 11 33 59" src="https://github.com/mcphendriks/wogo/assets/106346778/f25c0fcb-5581-4da2-b53e-40f179ff8f1f">
+
+**Structuur in Contentful:**
+
+Het model "pages" ziet er in Contentful als volgt uit:
 
 <img width="1069" alt="Screenshot 2024-05-23 at 11 33 59" src="https://github.com/mcphendriks/wogo/assets/106346778/f25c0fcb-5581-4da2-b53e-40f179ff8f1f">
 
 
-<img width="345" alt="Screenshot 2024-05-23 at 11 30 31" src="https://github.com/mcphendriks/wogo/assets/106346778/f183280b-88de-4559-ade5-376e5a38ed37">
+
+
+
+
 
 
 
