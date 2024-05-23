@@ -93,8 +93,16 @@ Meer onderlinge hulp en mogelijk het toewijzen van mentors voor degenen die nieu
 
 ### Rebase naar een clean sveltekit project met slugs
 
-Wij hebben even met Justus gezeten over de opbouw van het project. We hebben samen met Justus voor gezorgd dat de codebase netter is door een [slug] map toe te voegen. Alle pagina's die we maken komen in de folder "pages" en de data van de pages wordt ingeladen in de server file van de slug.
+[Commit Justus](https://github.com/fdnd-agency/wogo/commit/325667d75288d39866a71acdfc8d6495fbea3825) 
 
+In Contentful is het maar mogelijk om 20 modellen aan te maken, vandaar wat we niet voor elke pagina een model kunnen aanmaken. In overleg met Justus gekeken naar een oplossing hiervoor. We hebben 1 model aangemaakt genaamd "pages" en pages kan voor elke pagina gebruikt worden, dit ziet er ongeveer zo uit in contentful. 
+
+Wij hebben met Justus gezeten over de opbouw van het project. We hebben samen met Justus voor gezorgd dat de codebase netter is door een [slug] map toe te voegen. Alle pagina's die we maken komen in de folder "pages" en de data van de pages wordt ingeladen in de server file van de slug.
+
+<img width="1069" alt="Screenshot 2024-05-23 at 11 33 59" src="https://github.com/mcphendriks/wogo/assets/106346778/f25c0fcb-5581-4da2-b53e-40f179ff8f1f">
+
+
+<img width="345" alt="Screenshot 2024-05-23 at 11 30 31" src="https://github.com/mcphendriks/wogo/assets/106346778/f183280b-88de-4559-ade5-376e5a38ed37">
 
 
 
