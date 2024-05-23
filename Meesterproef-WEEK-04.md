@@ -3,7 +3,7 @@
 ## Feedbacksessie met Berat
 Tijdens de feedbacksessie op onze designs hebben Michelle, Sanne & Trisjan de designs gepresenteerd. Wij hebben uit deze sessie de volgende feedback gekregen:
 
-HOMEPAGE (michelle)
+HOMEPAGE (Michelle)
 
 - Waarom "non-alcoholic cocktails"en geen mocktails?
 - Space tussen de tekst (explore the cocktail walks)
