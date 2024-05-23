@@ -88,6 +88,6 @@ Werkdruk is een aandachtspunt, vooral iedereen zich overweldigd voelen door de h
 
 Meer onderlinge hulp en mogelijk het toewijzen van mentors voor degenen die nieuw zijn met bepaalde taken of tools en door dagelijkse laten weten welke taken er zijn afgerond voor die dag. 
  
-## Bouwfase
+## Bouwfase ⚙️
 
 
