@@ -114,17 +114,19 @@ Het model "pages" ziet er in Contentful als volgt uit:
 
 <img width="1069" alt="Screenshot 2024-05-23 at 11 33 59" src="https://github.com/mcphendriks/wogo/assets/106346778/f25c0fcb-5581-4da2-b53e-40f179ff8f1f">
 
-**Code:**
+**Implementatie van Dynamische Pagina's met Slugs in Svelte en Contentful**
 
-Stap 1: 
+Hier leg ik stap voor stap uit hoe ik dynamische pagina's heb opgezet met behulp van slugs in een Svelte- en Contentful-project. Deze aanpak zorgt ervoor dat elke pagina unieke content kan weergeven gebaseerd op de slug in de URL.
 
-Gezorgd dat alle links dezelfde slug hebben als die van de pagina's in Contentful: 
+_Stap 1: Slugs Synchroniseren in Contentful_
 
-<img width="1079" alt="Screenshot 2024-05-23 at 12 05 44" src="https://github.com/mcphendriks/wogo/assets/106346778/a5b4358a-1da2-49e7-8e1e-6b2a58922804">
+Allereerst heb ik ervoor gezorgd dat alle links dezelfde slug hebben als die van de pagina's in Contentful. Dit houdt in dat de slugs in Contentful exact overeenkomen met die van de pagina's op de website.
 
-Stap 2: 
+<img width="600" alt="Screenshot 2024-05-23 at 12 05 44" src="https://github.com/mcphendriks/wogo/assets/106346778/a5b4358a-1da2-49e7-8e1e-6b2a58922804">
 
-**Slug in de query verwerkt en return gestuurd naar de page.svelte file:**
+_Stap 2: Slug in de Query en Return naar de Page.svelte File_
+ 
+Vervolgens heb ik de slug in de GraphQL-query verwerkt en deze teruggestuurd naar de page.svelte file. De query ziet er als volgt uit:
 
 [page.server @[slug]](https://github.com/fdnd-agency/wogo/pull/12/files#diff-3ae9d417d8526dff9610e037dc4f83a8251ac73921259d31130d60902c8b34bd)
 ```
@@ -140,16 +142,18 @@ Stap 2:
   };
 ```
 
-**Slug in de query(query navigation staat in Layout.server fil) verwerkt en return gestuurd naar de navigation component file. De slug komt overeen met de slug van de pagina's. De slug worden ingevuld in Contentful zelf:**
+Stap 3: Slug in de Navigatie Component
+De slug wordt ook in de query voor navigatie (in de Layout.server file) verwerkt en teruggestuurd naar de navigatiecomponent. Dit zorgt ervoor dat de slugs in de navigatie overeenkomen met de slugs van de pagina's in Contentful.
 
 [header.svelte component ](https://github.com/fdnd-agency/wogo/blob/feature/michelle/navigation/src/lib/components/organisms/Header.svelte)
 ```
 <Link href={link.slug} title={link.title} aria-label={link.label} noHover={true} />
 ```
 
-Stap 3:
+Stap 4: Dynamische Componenten Renderen
+Daarna heb ik ervoor gezorgd dat de juiste componenten worden gerenderd op basis van de slug in de URL. Hiervoor heb ik een component map gebruikt die de juiste component koppelt aan elke slug.
 
-Eerst heb ik ervoor gezorgd dat de dynamische component worden gerenderd, op basis van component wordt bepaald door de waarde van een slug in de data prop.
+
 
 ```
 <script>
@@ -169,10 +173,8 @@ Eerst heb ik ervoor gezorgd dat de dynamische component worden gerenderd, op bas
 <svelte:component this={Component} />
 ```
 
-Stap 4: 
-
-Vervolgens heb door onderstaande code ervoor gezorgd dat de juiste componenten worden gekoppeld aan de pagina's op basis van de slug in de URL. Bijvoorbeeld, als de slug 'home' is, zal HomePage component worden gebruikt. 
-
+Stap 5: Pagina's en Componenten Koppelen
+Tot slot heb ik ervoor gezorgd dat de juiste componenten worden gekoppeld aan de pagina's op basis van de slug in de URL. De onderstaande code laat zien hoe de juiste items (componenten) worden meegegeven aan de Home-pagina: 
 
 ```
 <script>
@@ -194,14 +196,9 @@ Vervolgens heb door onderstaande code ervoor gezorgd dat de juiste componenten w
 
 <svelte:component this={Component} {items} />
 ```
-Stap 4: 
-
-Pagina's aangemaakt onder de folder pages: 
 
 <img width="200" alt="Screenshot 2024-05-23 at 12 31 01" src="https://github.com/mcphendriks/wogo/assets/106346778/2e418561-4200-49e0-a21e-d6b4295a9ed3">
-
-Onderstaand laat ik de componenten in van de Home-pagina en stuur ik de items de juiste items(componenten van de homepagina) op basis van de slug(home) mee van de componenten:  
-
+ 
 ```
 <script>
   import { Hero, TicketCard } from '$lib/index'
@@ -216,6 +213,10 @@ Onderstaand laat ik de componenten in van de Home-pagina en stuur ik de items de
 
 <TicketCard />
 ```
+
+### Materiaal 
+* [sveltekit-how-do-i-do-slug-based-dynamic-routing](https://stackoverflow.com/questions/65930303/sveltekit-how-do-i-do-slug-based-dynamic-routing)
+* ChatGPT
 
 
 
