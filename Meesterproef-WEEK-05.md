@@ -4,11 +4,11 @@
 
 | Dag  | Taken |
 | ------------- | ------------- |
-| MAANDAG 20/04|  |
-| DINSDAG 21/04  | |
-| WOENSDAG 22/04  |   |
-| DONDERDAG 23/04  |  |
-| VRIJDAG 24/04  |  |
+| MAANDAG 13/04|  |
+| DINSDAG 14/04  | |
+| WOENSDAG 15/04  |  Wij hebben even met Justus gezeten over de opbouw van het project. We hebben samen met Justus voor gezorgd dat de codebase netter is door een [slug] map toe te voegen. Alle pagina's die we maken komen in de folder "pages" en de data van de pages wordt ingeladen in de server file van de slug. Jouw code is nu even weg, omdat deze dus overgezet wordt naar pages. Je code is wel gewoon bewaard, maar dan weet je dat! Het is dus handig om eerst even een pull te doen vanuit de release-candidate.  |
+| DONDERDAG 16/04  |  |
+| VRIJDAG 17/04  |  |
 
 ## Week Planning
 
