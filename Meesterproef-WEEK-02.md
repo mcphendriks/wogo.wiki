@@ -1,5 +1,15 @@
 🕛 **22-04-2024 t/m 26-04-2024**
 
+### Taken per dag 
+
+| Dag  | Taken |
+| ------------- | ------------- |
+| MAANDAG 22/04| Ziek |
+| DINSDAG 23/04  | Ziek |
+| WOENSDAG 24/04  | Ziek  |
+| DONDERDAG 25/04  | Ziek  |
+| VRIJDAG 26/04  |  Stand-up opdrachtgever |
+
 # Stand-up Opdrachtgever: 
 📅 26-04-2024
 ## Feedback sessie met opdrachtgever (online)
