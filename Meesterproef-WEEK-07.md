@@ -204,4 +204,9 @@ Ik heb natuurlijk meerderen Primary buttons, dus hierna ga ik kijken wat ik wil 
 * [Commit Button: Oud](https://github.com/fdnd-agency/wogo/commit/dd2dfde02470096c2af7b40c511bb12178a21b5a)
 * [Commit Button Nieuw](https://github.com/fdnd-agency/wogo/commit/465a68d77b107e1e0bec14b07f88f46bcf2ec52d)
 
+* https://vercel.com/docs/beginner-sveltekit/working-with-components
+* https://techhub.iodigital.com/articles/going-beyond-constants-with-custom-properties 
+* https://stackoverflow.com/questions/67852559/pass-svelte-component-as-props 
+
+
 
