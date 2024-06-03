@@ -1,6 +1,6 @@
-🕛  **03-06-2024 t/m 07-06-2024**
-
 # Kampvuursessie
+🕛  **03-06-2024**
+
 ## 1. Samenwerking
 ### Wat ging goed?
 - De communicatie verliep goed. 
