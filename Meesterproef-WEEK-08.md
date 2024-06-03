@@ -48,8 +48,8 @@ Inzet in het project was top, je hebt ons heel vaak geholpen en heel veel in je 
 ****Tips:****
 Door het resetten van de codebase liepen we een beetje vertraging op, maar dit is achteraf alleen maar goed geweest. Daardoor hebben wij een goede basis kunnen neerzetten, maar was het soms een beetje frustrerend omdat we niet verder konden. 
 
-#### Trisjan
-Feedback van Sanne:
+### Trisjan
+#### Feedback van Sanne:
 
 ****Tops:****
 Fijne communicatie en goed bereikbaar via Teams. Je bent altijd aardig geweest en respectvol. Zelfs terwijl je nog bezig was met je CMD opdracht of je reparatie heb je ervoor gezorgd dat je je afgesproken taken voor WOGO hebt gedaan. 
@@ -65,8 +65,8 @@ Je inzet was er altijd en je snapt dingen heel snel als ik je iets uitleg. Als j
 ****Tips:****
 Soms weet je niet waar je moet beginnen omdat de taakdan iets te groot is, daardoor verlies je het overzicht en misschien een beetje motivatie. Als je eerder om hulp vragen of de taak opslitst in kleinere taken zou dit stress kunnen besparen. 
 
-#### Sanne
-Feedback van Michelle:
+### Sanne
+#### Feedback van Michelle:
 
 ****Tops:****
 Ondanks dat je vastliep en onzekerheden die zich voordeden, heb je continue geprobeerd om je in te zetten. Qua design ben je sterk, je ziet snel of er consistentie ontbreekt in het design en maakt hier dan meteen taken voor aan. Je hebt ook veel inzicht in HTML en CSS. Je voelt je verantwoordelijk, communiceert goed en was altijd bereikbaar. Je hebt ook het inzicht gehad dat de data begrijpen misschien toch iets te hoog gegrepen is in dit project in het tijdsbestek dat er was en kwam erachter dat het daarom efficiënter was om dit los te laten en met Mockdata te bouwen. 
@@ -74,7 +74,7 @@ Ondanks dat je vastliep en onzekerheden die zich voordeden, heb je continue gepr
 ****Tips:****
 Misschien had je je wel kunnen verdiepen in data, om dit te kunnen begrijpen. Ook omdat je dit in het werkveld ook gaat tegenkomen, maar aan de andere kant heb je je grens daarin aangegeven. 
 
-Feedback van Trisjan:
+#### Feedback van Trisjan:
 
 ****Tops:****
 Ondanks veel stress met dit project heb je toch doorgezet. Als je ergens tegenaanloopt vraag je goed aan docenten of leerlingen om te helpen. Je bent goed in designen en je ziet snel qua design wat er mist of ontbreekt. 
