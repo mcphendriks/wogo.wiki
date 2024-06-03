@@ -72,7 +72,6 @@ Feedback van Michelle:
 Ondanks dat je vastliep en onzekerheden die zich voordeden, heb je continue geprobeerd om je in te zetten. Qua design ben je sterk, je ziet snel of er consistentie ontbreekt in het design en maakt hier dan meteen taken voor aan. Je hebt ook veel inzicht in HTML en CSS. Je voelt je verantwoordelijk, communiceert goed en was altijd bereikbaar. Je hebt ook het inzicht gehad dat de data begrijpen misschien toch iets te hoog gegrepen is in dit project in het tijdsbestek dat er was en kwam erachter dat het daarom efficiënter was om dit los te laten en met Mockdata te bouwen. 
  
 ****Tips****
-
 Misschien had je je wel kunnen verdiepen in data, om dit te kunnen begrijpen. Ook omdat je dit in het werkveld ook gaat tegenkomen, maar aan de andere kant heb je je grens daarin aangegeven. 
 
 Feedback van Trisjan:
