@@ -1,8 +1,8 @@
 🕛  **03-06-2024 t/m 07-06-2024**
 
-## Kampvuursessie
-### 1. Samenwerking
-#### Wat ging goed?
+# Kampvuursessie
+## 1. Samenwerking
+### Wat ging goed?
 - De communicatie verliep goed. 
 - We hielden elkaar goed op de hoogte in Teams en iedereen was bereikbaar
 - We hielpen elkaar als iemand ergens tegen aanliep. 
@@ -10,28 +10,28 @@
 - Elke vrijdag een sprintreview gedaan om te kijken welke taken er gesloten konden worden.
 - Elke maandag een standup gedaan om te kijken waar iemand tegenaan liep, en welke taken we gingen opppakken in die week.
 
-#### Wat ging minder goed?
+### Wat ging minder goed?
 - Soms te lang vastzitten op probleem.
 - Aan de late kant de codebase gereset. Daardoor is er vertraging opgelopen en de data niet optijd opgehaald. Aan de andere kant is dit ook iets wat positief is geweest, omdat de basis die nu staat ook wel echt goed is. dit is fijn voor de volgende studenten die aan dit project gaan werken, maar ook voor de opdrachtgever. 
 
-### 2. Fases DLC
-#### Analyse fase
+## 2. Fases DLC
+### Analyse fase
 Het projectboard vond Trisjan in het begin lastig te overzien en was overweldigend, maar later vond hij dit wel fijn werken. In het begin was er niet duidelijk wat er echt moest gebeuren en daardoor had Sanne geen overzicht. Daarom hebben we besloten om elke maandag het projectboard te doorlopen en te bespreken wat er per week moest gebeuren. Dit heeft uiteindelijk geholpen bij het overzichtelijk krijgen van de taken. 
 
-#### Ontwerpfase
+### Ontwerpfase
 De ontwerpfase ging erg goed, we hebben de designs optijd opgeleverd en daardoor hebben wij snel feedback kunnen krijgen van de opdrachtgever. Wij hebben ook een design review met Berat gedaan en vanuit zowelde opdrachtgever als Berat kwam fijne feedback waar we iets mee konden. We hebben deze feedback gelijk doorgevoerd en opgepakt.
 
-#### Developmentfase 
+### Developmentfase 
 Tijdens de development fase hadden wij wat tegenslagen en wat vetragingen opgelopen. Ondanks alles zijn we allemaal doorgegaan en zijn wij het blijven proberen. We hebben elkaar wederom goed geholpen als er iets niet lukte. De vertragingen waren vooral dat door het resetten van de codebase de data erg laat pas beschikbaar was. En daarom was het voor Sanne en voor Trisjan soms lastig om verder te kunnen. Ook was er niet genoeg tijd om datastructuur te begrijpen naast alle taken die gedaan moesten worden. We hadden veel onverwachtse errors die moeilijk op te lossen waren. Het aantal taken die we hadden was wel realistisch, maar door de vertragingen hebben wij uiteindelijk kwaliteit boven kwantiteit gekozen. 
 
-#### Integratiefase
+### Integratiefase
 Wij hebben de website van WOGO niet optijd live gezet. Hierdoor was het voor de leraren moeilijker om onze code vanuit een Pull Request te testen en echt goed te zien wat de status was van het project. Wij wisten in het begin niet hoe wij vanuit de FDND-agency repository de website online moesten zetten. Uiteindelijk is dit gelukt. 
 
-#### Testfase
+### Testfase
 We hadden onze componenten iets vaker tijdens het coderen al moeten testen, maar doordat wij geen livelink hadden had dit niet heel veel zin. Wel hebben wij tussendoor soms getest qua performance en accessibility, maar de uitkomt daarvan is niet helemaal waterdicht. Na  dat de website online is gezet, hebben wij de website uitvoerig getest op alle aspecten. 
 
-### 3. Individuele feedback
-#### Michelle
+## 3. Individuele feedback
+### Michelle
 Feedback van Sanne:
 
 ****Tops:****
