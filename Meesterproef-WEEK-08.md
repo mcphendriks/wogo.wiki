@@ -34,11 +34,11 @@ We hadden onze componenten iets vaker tijdens het coderen al moeten testen, maar
 ### Michelle
 #### Feedback van Sanne:
 
-> Tops:
-Je hebt het project echt supergoed begeleid. Je stond altijd voor ons klaar als we vastliepen en hielp ons altijd. Daarnaast ben je altijd bereikbaar en heb je duidelijk gecommuniceerd. Ik vind de skills die jij hebt om je ergens in vast te bijten erg inspirerend en daar zou ik echt nog wat van kunnen leren.
+Tops:
+> Je hebt het project echt supergoed begeleid. Je stond altijd voor ons klaar als we vastliepen en hielp ons altijd. Daarnaast ben je altijd bereikbaar en heb je duidelijk gecommuniceerd. Ik vind de skills die jij hebt om je ergens in vast te bijten erg inspirerend en daar zou ik echt nog wat van kunnen leren.
 
-****Tips:****
-Soms wil je misschien iets te veel, terwijl daar dan eigenlijk achteraf geen tijd voor blijkt te zijn. Ook ben je soms misschien iets te lief voor ons geweest en stond je eigenlijk altijd gelijk voor ons klaar, waardoor je eigen werk bleef liggen en je dit in je eigen tijd nog moest oppakken. 
+Tips:
+> Soms wil je misschien iets te veel, terwijl daar dan eigenlijk achteraf geen tijd voor blijkt te zijn. Ook ben je soms misschien iets te lief voor ons geweest en stond je eigenlijk altijd gelijk voor ons klaar, waardoor je eigen werk bleef liggen en je dit in je eigen tijd nog moest oppakken. 
 
 Feedback van Trisjan:
 
