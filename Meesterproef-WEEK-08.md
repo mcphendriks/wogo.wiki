@@ -1,7 +1,7 @@
 🕛  **03-06-2024 t/m 07-06-2024**
 
 ## Kampvuursessie
-### 1. Hoe ging de samenwerking
+### 1. Samenwerking
 #### Wat ging goed?
 - De communicatie verliep goed. 
 - We hielden elkaar goed op de hoogte in Teams en iedereen was bereikbaar
