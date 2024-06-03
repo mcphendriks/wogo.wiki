@@ -1,1 +1,90 @@
 🕛  **03-06-2024 t/m 07-06-2024**
+
+## Kampvuursessie
+### 1. Hoe ging de samenwerking
+#### Wat ging goed?
+- De communicatie verliep goed. 
+- We hielden elkaar goed op de hoogte in Teams en iedereen was bereikbaar
+- We hielpen elkaar als iemand ergens tegen aanliep. 
+- We zijn respectvol met elkaar omgegaan. 
+- Elke vrijdag een sprintreview gedaan om te kijken welke taken er gesloten konden worden.
+- Elke maandag een standup gedaan om te kijken waar iemand tegenaan liep, en welke taken we gingen opppakken in die week.
+
+#### Wat ging minder goed?
+- Soms te lang vastzitten op probleem.
+- Aan de late kant de codebase gereset. Daardoor is er vertraging opgelopen en de data niet optijd opgehaald. Aan de andere kant is dit ook iets wat positief is geweest, omdat de basis die nu staat ook wel echt goed is. dit is fijn voor de volgende studenten die aan dit project gaan werken, maar ook voor de opdrachtgever. 
+
+### 2. Fases DLC
+#### Analyse fase
+Het projectboard vond Trisjan in het begin lastig te overzien en was overweldigend, maar later vond hij dit wel fijn werken. In het begin was er niet duidelijk wat er echt moest gebeuren en daardoor had Sanne geen overzicht. Daarom hebben we besloten om elke maandag het projectboard te doorlopen en te bespreken wat er per week moest gebeuren. Dit heeft uiteindelijk geholpen bij het overzichtelijk krijgen van de taken. 
+
+#### Ontwerpfase
+De ontwerpfase ging erg goed, we hebben de designs optijd opgeleverd en daardoor hebben wij snel feedback kunnen krijgen van de opdrachtgever. Wij hebben ook een design review met Berat gedaan en vanuit zowelde opdrachtgever als Berat kwam fijne feedback waar we iets mee konden. We hebben deze feedback gelijk doorgevoerd en opgepakt.
+
+#### Developmentfase 
+Tijdens de development fase hadden wij wat tegenslagen en wat vetragingen opgelopen. Ondanks alles zijn we allemaal doorgegaan en zijn wij het blijven proberen. We hebben elkaar wederom goed geholpen als er iets niet lukte. De vertragingen waren vooral dat door het resetten van de codebase de data erg laat pas beschikbaar was. En daarom was het voor Sanne en voor Trisjan soms lastig om verder te kunnen. Ook was er niet genoeg tijd om datastructuur te begrijpen naast alle taken die gedaan moesten worden. We hadden veel onverwachtse errors die moeilijk op te lossen waren. Het aantal taken die we hadden was wel realistisch, maar door de vertragingen hebben wij uiteindelijk kwaliteit boven kwantiteit gekozen. 
+
+#### Integratiefase
+Wij hebben de website van WOGO niet optijd live gezet. Hierdoor was het voor de leraren moeilijker om onze code vanuit een Pull Request te testen en echt goed te zien wat de status was van het project. Wij wisten in het begin niet hoe wij vanuit de FDND-agency repository de website online moesten zetten. Uiteindelijk is dit gelukt. 
+
+#### Testfase
+We hadden onze componenten iets vaker tijdens het coderen al moeten testen, maar doordat wij geen livelink hadden had dit niet heel veel zin. Wel hebben wij tussendoor soms getest qua performance en accessibility, maar de uitkomt daarvan is niet helemaal waterdicht. Na  dat de website online is gezet, hebben wij de website uitvoerig getest op alle aspecten. 
+
+### 3. Individuele feedback
+#### Michelle
+Feedback Sanne:
+
+****Tops****
+- Je hebt het project echt supergoed begeleid. Je stond altijd voor ons klaar als we vastliepen en hielp ons altijd. Daarnaast ben je altijd bereikbaar en heb je duidelijk gecommuniceerd. Ik vind de skills die jij hebt om je ergens in vast te bijten erg inspirerend en daar zou ik echt nog wat van kunnen leren.
+
+****Tips****
+- Soms wil je misschien iets te veel, terwijl daar dan eigenlijk achteraf geen tijd voor blijkt te zijn. Ook ben je soms misschien iets te lief voor ons geweest en stond je eigenlijk altijd gelijk voor ons klaar, waardoor je eigen werk bleef liggen en je dit in je eigen tijd nog moest oppakken. 
+
+Feedback Trisjan:
+****Tops****
+Inzet in het project was top, je hebt ons heel vaak geholpen en heel veel in je eigen tijd eraan gewerkt, terwijl dit dan eigenlijk een dag was voor het individuele project. Je manier van communiceren was erg fijn. 
+
+****Tips****
+Door het resetten van de codebase liepen we een beetje vertraging op, maar dit is achteraf alleen maar goed geweest. Daardoor hebben wij een goede basis kunnen neerzetten, maar was het soms een beetje frustrerend omdat we niet verder konden. 
+
+#### Trisjan
+Feedback Sanne:
+****Tops****
+Fijne communicatie en goed bereikbaar via Teams. Je bent altijd aardig geweest en respectvol. Zelfs terwijl je nog bezig was met je CMD opdracht of je reparatie heb je ervoor gezorgd dat je je afgesproken taken voor WOGO hebt gedaan. 
+
+****Tips****
+Misschien zou je de volgende keer eerder hulp kunnen vragen als je ergens tegen aanloopt. 
+
+Feedback Michelle:
+****Tops****
+je inzet was er altijd en je snapt dingen heel snel als ik je iets uitleg. Als je niet naar school kon komen liet je dat altijd netjes weten via Teams, dus de communicatie en verantwoording daarin was erg goed.  
+
+****Tips****
+Soms weet je niet waar je moet beginnen omdat de taakdan iets te groot is, daardoor verlies je het overzicht en misschien een beetje motivatie. Als je eerder om hulp vragen of de taak opslitst in kleinere taken zou dit stress kunnen besparen. 
+
+#### Sanne
+Feedback Michelle:
+****Tops****
+Ondanks dat je vastliep en onzekerheden die zich voordeden, heb je continue geprobeerd om je in te zetten. Qua design ben je sterk, je ziet snel of er consistentie ontbreekt in het design en maakt hier dan meteen taken voor aan. Je hebt ook veel inzicht in HTML en CSS. Je voelt je verantwoordelijk, communiceert goed en was altijd bereikbaar. Je hebt ook het inzicht gehad dat de data begrijpen misschien toch iets te hoog gegrepen is in dit project in het tijdsbestek dat er was en kwam erachter dat het daarom efficiënter was om dit los te laten en met Mockdata te bouwen. 
+ 
+****Tips****
+Misschien had je je wel kunnen verdiepen in data, om dit te kunnen begrijpen. Ook omdat je dit in het werkveld ook gaat tegenkomen, maar aan de andere kant heb je je grens daarin aangegeven. 
+
+Feedback Trisjan:
+****Tops****
+Ondanks veel stress met dit project heb je toch doorgezet. Als je ergens tegenaanloopt vraag je goed aan docenten of leerlingen om te helpen. Je bent goed in designen en je ziet snel qua design wat er mist of ontbreekt. 
+
+****Tips****
+x 
+
+
+
+
+
+
+
+
+
+
+
+
