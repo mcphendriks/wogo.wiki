@@ -32,9 +32,9 @@ We hadden onze componenten iets vaker tijdens het coderen al moeten testen, maar
 
 ## 3. Individuele feedback
 ### Michelle
-Feedback van Sanne:
+#### Feedback van Sanne:
 
-****Tops:****
+> Tops:
 Je hebt het project echt supergoed begeleid. Je stond altijd voor ons klaar als we vastliepen en hielp ons altijd. Daarnaast ben je altijd bereikbaar en heb je duidelijk gecommuniceerd. Ik vind de skills die jij hebt om je ergens in vast te bijten erg inspirerend en daar zou ik echt nog wat van kunnen leren.
 
 ****Tips:****
