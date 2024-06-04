@@ -16,8 +16,6 @@
 
 Op de dag van Maandag 15 April hebben we een start gemaakt aan het project van de opdrachtgever Wogo. Michelle is hier al voorheen mee bezig geweest. Michelle heeft de nieuwkomers (Sanne & Trisjan) een kleine briefing gegeven over het bedrijf Wogo. Zij gaf ons een rondleiding in de repository en liet ons haar code zien die ze tot nu geschreven had. Michelle gaf ons daarna een rondleiding in het projectboard en liet alle taken zien. Sanne kwam al snel met een aanbeveling om 2 taken te combineren naar 1 taak omdat ze overeen komen en nog steeds klein genoeg zijn als ze samen 1 taak worden.
 
-
-
 ## Code Conventie Afspraken 
 📅 15-04-2024 
 
@@ -139,6 +137,9 @@ Als aller eerste stap in dit blok hebben we als team samen een teamcanvas gemaak
 * Elke maandag een Stand-up
 * Elke twee weken een Sprint review
 * Elke 3 weken een Kampvuur-sessie.
+
+## Hoe Werkt het Project board?
+
 
 ## Planning 
 📅 15-04-2024 
