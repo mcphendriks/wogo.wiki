@@ -1,5 +1,15 @@
 **🕛 27-05-2024 t/m 31-05-2024**
 
+## Taken per dag 
+
+| Dag  | Taken | reflectie|
+| ------------- | ------------- | ------------- |
+| MAANDAG 27/05|  | |
+| DINSDAG 28/05  | | |
+| WOENSDAG 29/05  |  | |
+| DONDERDAG 30/04  |  |  |
+| VRIJDAG 31/04  |   | |
+
 ## Bouwen 🔨
 
 # Flexibele  Button Componenten met SvelteKit
