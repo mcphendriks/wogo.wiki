@@ -1,6 +1,6 @@
 **🕛 27-05-2024 t/m 31-05-2024**
 
-## Taken per dag 
+## Takenlijst met reflectie
 
 | Dag  | Taken | reflectie|
 | ------------- | ------------- | ------------- |
