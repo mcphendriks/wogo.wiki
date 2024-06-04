@@ -211,6 +211,7 @@ De website wordt voorzien met diverse pagina's, waaronder een Homepage,  Ticketp
 * Board: Overview: Geeft een totaaloverzicht van alle projecttaken
 
 [Link naar Board →](https://github.com/users/mcphendriks/projects/17/views/1)
+
 [Link naar Overview →](https://github.com/users/mcphendriks/projects/17/views/21)
 
 * Sprints: Taken gegroepeerd per sprint
