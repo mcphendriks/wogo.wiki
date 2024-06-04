@@ -1,5 +1,13 @@
+
+
+
+
+
+
+
+
 # Kampvuursessie
-🕛  **03-06-2024**
+📅  **03-06-2024**
 
 ## 1. Samenwerking
 ### Wat ging goed?
