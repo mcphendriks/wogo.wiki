@@ -259,7 +259,15 @@ Rekening gehouden met uren:
 ## Takenlijst met reflectie
 
 
-<img width="600" alt="Screenshot 2024-06-04 at 09 48 09" src="https://github.com/mcphendriks/wogo/assets/106346778/31bcfd9b-2c8e-4b5d-8bdc-0c5e2aecf7b5">
+<img width="1000" alt="Screenshot 2024-06-04 at 09 48 09" src="https://github.com/mcphendriks/wogo/assets/106346778/31bcfd9b-2c8e-4b5d-8bdc-0c5e2aecf7b5">
+
+| Dag  | Taken |
+| ------------- | ------------- |
+| MAANDAG 15/04|  - Sprintplanning uitleg, Sanne & Trisjan uitleg gegeven over het project, gedeeld in teams, Figma en Projectboard doorgenomen, teamcanvas samen gesteld, Code Conventie afspraken vastgesteld en team afspraken gemaakt |
+| DINSDAG 16/04  | Project planning met Trisjan, Gekeken wat er per taak nodig is.|
+| WOENSDAG 17/04  |  Persoonlijk Project |
+| DONDERDAG 18/04  |  Persoonlijk Project |
+| VRIJDAG 19/04  |  Team overleg |
 
 
 
