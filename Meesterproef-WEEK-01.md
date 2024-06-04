@@ -138,13 +138,58 @@ Als aller eerste stap in dit blok hebben we als team samen een teamcanvas gemaak
 * Elke twee weken een Sprint review
 * Elke 3 weken een Kampvuur-sessie.
 
-## Hoe Werkt het Project board?
+## Hoe Werkt het Project board & Hoe heb ik het ingericht?
+
+**Labels**
+
+* Developmentfase: Bepaalt de fase van de ontwikkeling (bijv. Ontwerp, Ontwikkeling, Testen)
+* MosCOW: Prioriteitsmodel (Must Have, Should Have, Could Have, Would Have)
+* Sprints: Tijdsblokken waarin gewerkt wordt aan projectdoelen
+* Weeks: Weken binnen een sprint
+* Workday: Dagen binnen een week
+* Scheduled hours: Geplande uren voor een taak
+* Actual hours: Bestede uren aan een taak
+* Pages: Paginaomschrijving
+
+ **Groepering:**
+
+* Board: Overview: Geeft een totaaloverzicht van alle projecttaken
+* Sprints: Groepeert taken per sprint
+
+1. **Takenlijst:**
+
+* Schrijf alle taken op die je moet doen, groot en klein per pages (In de overview zijn de taken gegroepeerd op pages)
+* Grote taken in kleinere verdeeld.
+* Development fase labels gekoppeld aan taken.
+
+2. **Taken geprioriteerd**
+
+* De MosCOW-methode (Must Have, Should Have, Could Have, Would Have) gebruikt.
+
+3. **Schat de benodigde tijd in:**
+
+* Bekeken met het team hoeveel tijd nodig voor een taak?
+
+4. **Plan je taken in:**
+
+Rekening gehouden met uren: 
+
+🕛 UREN
+- Michelle:  24u p/w 
+- Sanne: 16 p/w
+- Trisjan: 16 p/w
+
+* 1. taken over de beschikbare tijd verdeeld in sprint
+* 2. taken in de sprint verdeeld onder de weken
+* 3. taken in de weken verdeeld in onder de dagen
+* 4. na het afronden actual hours labels gekoppeld, zodat ik kan reflecteren op realistische plannen.
 
 
 ## Planning 
 📅 15-04-2024 
-4
-### Doelstellingen en Scope Definiëren
+
+
+## Doelstellingen en Scope Definiëren
 
 1. Opdrachtomschrijving:
 
