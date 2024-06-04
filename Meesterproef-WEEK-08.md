@@ -11,6 +11,9 @@
 | DONDERDAG 06/04  |  |  |
 | VRIJDAG 07/04  |   | |
 
+<img width="800" alt="Screenshot 2024-06-04 at 10 24 33" src="https://github.com/mcphendriks/wogo/assets/106346778/637868dc-2aa9-473e-9002-c7a5438edd05">
+
+
 
 # Kampvuursessie
 📅  **03-06-2024**
