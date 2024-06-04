@@ -1,9 +1,14 @@
 
 
+## Takenlijst met reflectie
 
-
-
-
+| Dag  | Taken | reflectie|
+| ------------- | ------------- | ------------- |
+| MAANDAG 27/05|  | |
+| DINSDAG 28/05  | | |
+| WOENSDAG 29/05  |  | |
+| DONDERDAG 30/04  |  |  |
+| VRIJDAG 31/04  |   | |
 
 
 # Kampvuursessie
