@@ -1,6 +1,6 @@
 🕛 **15-04-2024 t/m 19-04-2024**
 
-### Taken per dag 
+## Taken per dag 
 
 | Dag  | Taken |
 | ------------- | ------------- |
@@ -138,6 +138,61 @@ Als aller eerste stap in dit blok hebben we als team samen een teamcanvas gemaak
 * Elke twee weken een Sprint review
 * Elke 3 weken een Kampvuur-sessie.
 
+
+## Planning 
+📅 15-04-2024 
+
+## Doelstellingen en Scope Definiëren
+
+1. Opdrachtomschrijving:
+
+ * 1. WOGO wil een oplossing implementeren om plaatsconflicten tussen het reserveringssysteem van de website en de agenda van de cocktailbars te voorkomen. 
+ * 2. WOGO wil een oplossing voor het responsive problemen
+ * 3. WOGO wil een oplossing voor het handmatig menselijke inbreng in een chatbox.
+ * 4. WOGO wil een oplossing voor het reserveringssysteem voor losse tickets bij een specifieke bar, gericht op individuele aankopen van prepaid drankjes.
+ * 5. WOGO wil een oplossing voor het ongemak dat gebruikers momenteel ervaren doordat ze beperkt zijn in hun mogelijkheid om zelf boekingen te wijzigen.
+ * 6. WOGO wil een giftcard-systeem 
+ * 7. WOGO wil een oplossing implementeren voor het eenvoudig plaatsen van reviews, 
+ * 8. WOGO wil een oplossing voor een login-systeem
+
+* 9. WOGO wil een volledig nieuwe dynamische, app-like gebruikersinterface (UI):
+* 9.1. Homepagina
+* 9.2. About pagina
+* 9.3. Ticketpagina's
+* 9.4. Work-with-us pagina met subpagina's voor "Are you a bar" en "Are you a brand"
+* 9.5. Work-with-us pagina met subpagina's voor "Are you a bar" en "Are you a brand"
+* 9.6. Groepsuitjes pagina
+* 9.7. Blog Pagina
+
+
+
+2. Doelstellingen van het project.
+
+Het herontwerpen en optimaliseren van de WOGO website om te voldoen aan de groeiende behoeften van het platform, met als kernpunten het verbeteren van de laadtijden en responsiviteit, en het integreren van nieuwe functies. Deze functies omvatten het boeken van individuele bars met specifieke cocktails, een realtime synchronisatie met de reserveringssystemen van bar-eigenaren, en een verbeterde chatbox met AI-ondersteuning voor efficiënte klantinteracties. 
+
+De website wordt voorzien met diverse pagina's, waaronder een Homepage,  Ticketpagina's, en een Work-with-us pagina met subpagina's voor "Are you a bar" en "Are you a brand". Daarnaast komt er een How-it-works pagina, een pagina voor Groepsuitjes met een contactformulier, en secties voor About, Blog, Giftcard, een Reserveringssysteem en een Betalingssysteem.
+
+
+3. Bepaal de scope: wat wordt wel en niet meegenomen in het project?
+
+| 🔴 Must-have | 🔵 Wont-have |
+| ------------- | ------------- |
+| [COCKTAIL ROUTES PAGE] Als potentiële klant van WOGO wil ik een duidelijk en gemakkelijk toegankelijk overzicht kunnen bekijken van verschillende cocktailwandeling-routes, zodat ik gemotiveerd raak om een boeking te plaatsen vanwege het gemak en de duidelijkheid die het biedt.  | [VERTALING]Als een internationale bezoeker van de WOGO website wil ik de inhoud van de website kunnen lezen in mijn voorkeurstaal, zodat ik de aangeboden informatie volledig kan begrijpen.  |
+| [WORK WITH US PAGE] Als bar- of merkeigenaar wil ik meer informatie vinden over hoe ik kan samenwerken met WOGO en wat de voordelen zijn. | [GIFTCARD] Als klant van WOGO wil ik online eenvoudig een cadeaubon kunnen kopen en schenken. |[REVIEW] Als gebruiker wil ik na de cocktailwalk de mogelijkheid hebben om mijn ervaring te delen en een beoordeling achter te laten.
+| [PREPAID DRINKS RESERVERINGSYSTEEM] Als klant wil ik losse tickets kunnen kopen voor specifieke bars en prepaid drankjes via de website, zodat ik gemakkelijk kan plannen en betalen voor mijn uitjes.
+| [ABOUT PAGINA] Als nieuwe gebruiker wil ik meer te weten komen over WOGO en wat het platform te bieden heeft. | [CHATBOX] Als gebruiker van WOGO wil ik via de website toegang hebben tot een AI-gestuurde chatbox die mijn vragen direct beantwoordt en gepersonaliseerde ondersteuning biedt. 
+|  |
+|  [GROUP OUTINGS] Als klant van WOGO wil ik gemakkelijk een cocktailwalk voor mijn groep kunnen boeken door simpelweg een datum en locatie te kiezen, zodat we samen kunnen genieten van heerlijke cocktails en onvergetelijke momenten tijdens een gezellige activiteit.| [RESERVERING] Als gebruiker van WOGO wil ik eenvoudig een cocktailticket kunnen reserveren voor een specifieke bar of evenement.  |
+| [BLOG PAGE] Als gebruiker wil ik toegang hebben tot artikelen en updates over cocktailtrends en evenementen.  | [BETALING SYSTEEM ]Als gebruiker wil ik een ticket van de cocktailwalk willen kopen, zodat ik de activiteit kan plannen wat past binnen ons budget.  |
+|  | [LOYALITEITEN PUNTEN SYSTEEM] Als frequente klant van WOGO wil ik loyaliteitspunten kunnen verdienen en inwisselen bij elke aankoop of boeking die ik doe via de website  | [LOGIN]Als terugkerende gebruiker wil ik kunnen inloggen op de website, zodat ik toegang heb tot mijn persoonlijke instellingen en reserveringsgeschiedenis.|
+|  |  | 
+|  | | 
+| | | 
+| | | 
+| | |
+| | |  
+
+
 ## Hoe Werkt het Project board & Hoe heb ik het ingericht?
 
 **Labels**
@@ -179,70 +234,10 @@ Rekening gehouden met uren:
 - Sanne: 16 p/w
 - Trisjan: 16 p/w
 
-* 1. taken over de beschikbare tijd verdeeld in sprint
-* 2. taken in de sprint verdeeld onder de weken
-* 3. taken in de weken verdeeld in onder de dagen
-* 4. na het afronden actual hours labels gekoppeld, zodat ik kan reflecteren op realistische plannen.
-
-
-## Planning 
-📅 15-04-2024 
-
-
-## Doelstellingen en Scope Definiëren
-
-1. Opdrachtomschrijving:
-
- * 1. WOGO wil een oplossing implementeren om plaatsconflicten tussen het reserveringssysteem van de website en de agenda van de cocktailbars te voorkomen. 
- * 2. WOGO wil een oplossing voor het responsive problemen
- * 3. WOGO wil een oplossing voor het handmatig menselijke inbreng in een chatbox.
- * 4. WOGO wil een oplossing voor het reserveringssysteem voor losse tickets bij een specifieke bar, gericht op individuele aankopen van prepaid drankjes.
- * 5. WOGO wil een oplossing voor het ongemak dat gebruikers momenteel ervaren doordat ze beperkt zijn in hun mogelijkheid om zelf boekingen te wijzigen.
- * 6. WOGO wil een giftcard-systeem 
- * 7. WOGO wil een oplossing implementeren voor het eenvoudig plaatsen van reviews, 
- * 8. WOGO wil een oplossing voor een login-systeem
-
-* 9. WOGO wil een volledig nieuwe dynamische, app-like gebruikersinterface (UI):
-* 9.1. Homepagina
-* 9.2. About pagina
-* 9.3. Ticketpagina's
-* 9.4. Work-with-us pagina met subpagina's voor "Are you a bar" en "Are you a brand"
-* 9.5. Work-with-us pagina met subpagina's voor "Are you a bar" en "Are you a brand"
-* 9.6. Groepsuitjes pagina
-* 9.7. Blog Pagina
-
-
-
-
-
-
-2. Doelstellingen van het project.
-
-Het herontwerpen en optimaliseren van de WOGO website om te voldoen aan de groeiende behoeften van het platform, met als kernpunten het verbeteren van de laadtijden en responsiviteit, en het integreren van nieuwe functies. Deze functies omvatten het boeken van individuele bars met specifieke cocktails, een realtime synchronisatie met de reserveringssystemen van bar-eigenaren, en een verbeterde chatbox met AI-ondersteuning voor efficiënte klantinteracties. 
-
-De website wordt voorzien met diverse pagina's, waaronder een Homepage,  Ticketpagina's, en een Work-with-us pagina met subpagina's voor "Are you a bar" en "Are you a brand". Daarnaast komt er een How-it-works pagina, een pagina voor Groepsuitjes met een contactformulier, en secties voor About, Blog, Giftcard, een Reserveringssysteem en een Betalingssysteem.
-
-
-3. Bepaal de scope: wat wordt wel en niet meegenomen in het project?
-
-| 🔴 Must-have | 🔵 Wont-have |
-| ------------- | ------------- |
-| [COCKTAIL ROUTES PAGE] Als potentiële klant van WOGO wil ik een duidelijk en gemakkelijk toegankelijk overzicht kunnen bekijken van verschillende cocktailwandeling-routes, zodat ik gemotiveerd raak om een boeking te plaatsen vanwege het gemak en de duidelijkheid die het biedt.  | [VERTALING]Als een internationale bezoeker van de WOGO website wil ik de inhoud van de website kunnen lezen in mijn voorkeurstaal, zodat ik de aangeboden informatie volledig kan begrijpen.  |
-| [WORK WITH US PAGE] Als bar- of merkeigenaar wil ik meer informatie vinden over hoe ik kan samenwerken met WOGO en wat de voordelen zijn. | [GIFTCARD] Als klant van WOGO wil ik online eenvoudig een cadeaubon kunnen kopen en schenken. |[REVIEW] Als gebruiker wil ik na de cocktailwalk de mogelijkheid hebben om mijn ervaring te delen en een beoordeling achter te laten.
-| [PREPAID DRINKS RESERVERINGSYSTEEM] Als klant wil ik losse tickets kunnen kopen voor specifieke bars en prepaid drankjes via de website, zodat ik gemakkelijk kan plannen en betalen voor mijn uitjes.
-| [ABOUT PAGINA] Als nieuwe gebruiker wil ik meer te weten komen over WOGO en wat het platform te bieden heeft. | [CHATBOX] Als gebruiker van WOGO wil ik via de website toegang hebben tot een AI-gestuurde chatbox die mijn vragen direct beantwoordt en gepersonaliseerde ondersteuning biedt. 
-|  |
-|  [GROUP OUTINGS] Als klant van WOGO wil ik gemakkelijk een cocktailwalk voor mijn groep kunnen boeken door simpelweg een datum en locatie te kiezen, zodat we samen kunnen genieten van heerlijke cocktails en onvergetelijke momenten tijdens een gezellige activiteit.| [RESERVERING] Als gebruiker van WOGO wil ik eenvoudig een cocktailticket kunnen reserveren voor een specifieke bar of evenement.  |
-| [BLOG PAGE] Als gebruiker wil ik toegang hebben tot artikelen en updates over cocktailtrends en evenementen.  | [BETALING SYSTEEM ]Als gebruiker wil ik een ticket van de cocktailwalk willen kopen, zodat ik de activiteit kan plannen wat past binnen ons budget.  |
-|  | [LOYALITEITEN PUNTEN SYSTEEM] Als frequente klant van WOGO wil ik loyaliteitspunten kunnen verdienen en inwisselen bij elke aankoop of boeking die ik doe via de website  | [LOGIN]Als terugkerende gebruiker wil ik kunnen inloggen op de website, zodat ik toegang heb tot mijn persoonlijke instellingen en reserveringsgeschiedenis.|
-|  |  | 
-|  | | 
-| | | 
-| | | 
-| | |
-| | |  
-
-### Tijdsinschatting en Mijlpalen Vaststellen
+* 4.1. taken over de beschikbare tijd verdeeld in sprint
+* 4.2. taken in de sprint verdeeld onder de weken
+* 4.3. taken in de weken verdeeld in onder de dagen
+* 4.4. na het afronden actual hours labels gekoppeld, zodat ik kan reflecteren op realistische plannen.
 
 Een grove schatting van Mijlpalen vastgesteld: 
 
