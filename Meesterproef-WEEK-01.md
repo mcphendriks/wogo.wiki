@@ -145,10 +145,6 @@ Als aller eerste stap in dit blok hebben we als team samen een teamcanvas gemaak
 - Sanne: 16 p/w
 - Trisjan: 16 p/w
 
-
-## Planning 
-📅 15-04-2024 
-
 ## Doelstellingen en Scope Definiëren
 
 <details>
@@ -200,6 +196,8 @@ De website wordt voorzien met diverse pagina's, waaronder een Homepage,  Ticketp
 | [BLOG PAGE] Als gebruiker wil ik toegang hebben tot artikelen en updates over cocktailtrends en evenementen.  | [BETALING SYSTEEM ]Als gebruiker wil ik een ticket van de cocktailwalk willen kopen, zodat ik de activiteit kan plannen wat past binnen ons budget.  |
 |  | [LOYALITEITEN PUNTEN SYSTEEM] Als frequente klant van WOGO wil ik loyaliteitspunten kunnen verdienen en inwisselen bij elke aankoop of boeking die ik doe via de website  | [LOGIN]Als terugkerende gebruiker wil ik kunnen inloggen op de website, zodat ik toegang heb tot mijn persoonlijke instellingen en reserveringsgeschiedenis.|
 
+## Planning 
+📅 15-04-2024 
 
 ## Hoe Werkt het Project board & Hoe heb ik het ingericht?
 
