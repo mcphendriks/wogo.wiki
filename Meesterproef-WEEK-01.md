@@ -255,14 +255,6 @@ Rekening gehouden met uren:
 * 4.3. taken in de weken verdeeld in onder de dagen
 * 4.4. na het afronden actual hours labels gekoppeld, zodat ik kan reflecteren op realistische plannen.
 
-Een grove schatting van Mijlpalen vastgesteld: 
-
-<img width="500" alt="Screenshot 2024-04-16 at 09 54 05" src="https://github.com/mcphendriks/wogo/assets/106346778/1eaef00c-cc5b-44ce-bbaf-598d0021458d">
-
-Taken gekoppeld aan Mijlpalen:
-
-<img width="500" alt="Screenshot 2024-04-16 at 09 54 05" src="https://github.com/mcphendriks/wogo/assets/106346778/1eaef00c-cc5b-44ce-bbaf-598d0021458d">
-
 
 ## Takenlijst met reflectie
 
