@@ -1,14 +1,15 @@
+**🕛 03-05-2024 t/m 07-05-2024**
 
 
 ## Takenlijst met reflectie
 
 | Dag  | Taken | reflectie|
 | ------------- | ------------- | ------------- |
-| MAANDAG 27/05|  | |
-| DINSDAG 28/05  | | |
-| WOENSDAG 29/05  |  | |
-| DONDERDAG 30/04  |  |  |
-| VRIJDAG 31/04  |   | |
+| MAANDAG 03/05|  | |
+| DINSDAG 04/05  | | |
+| WOENSDAG 05/05  |  | |
+| DONDERDAG 06/04  |  |  |
+| VRIJDAG 07/04  |   | |
 
 
 # Kampvuursessie
