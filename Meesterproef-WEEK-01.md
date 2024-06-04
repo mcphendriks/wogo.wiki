@@ -259,6 +259,8 @@ Rekening gehouden met uren:
 ## Takenlijst met reflectie
 
 
+<img width="600" alt="Screenshot 2024-06-04 at 09 48 09" src="https://github.com/mcphendriks/wogo/assets/106346778/31bcfd9b-2c8e-4b5d-8bdc-0c5e2aecf7b5">
+
 
 
 
