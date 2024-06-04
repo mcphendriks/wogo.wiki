@@ -120,23 +120,30 @@ Als aller eerste stap in dit blok hebben we als team samen een teamcanvas gemaak
 
 
 ## Team Afspraken 
+📅 16-04-2024
+
 * Werkdagen: Sanne & Trisjan: Maandag en Vrijdag. Michelle: Maandag, Dinsdag en Vrijdag
 * Documentatie bijhouden in de Readme en Wiki.
 * Voortdurende communicatie via Teams.
 * Elk teamlid zorgt ervoor dat je de dagelijkse voortgang volgt, en indien nodig je planning bijwerkt in het projectboard.
-* Branch-namingconventie: Feature/Naam van het teamlid/Issue nummer/Naam van de feature. (bijv. feature/Michelle/43/navigation)
+* Branch-namingconventie: feature/naam van het teamlid/issue nummer/naam van de feature. (bijv. feature/Michelle/43/navigation)
+* Codebeoordeling: Elke teamlid bekijkt je PR en keurt en goed voordat de code wordt samengevoegd.
 
-1. * Prefix "feature/": Geeft aan dat de branch gericht is op nieuwe functionaliteiten.
-1. * Naam van het teamlid: Specificeert de persoon die verantwoordelijk is voor deze branch.
-1. * Issue nummer: Verbindt de branch met een specifiek issue of ticket in het trackingsysteem.
-1. * Naam van de feature: Geeft een beknopte beschrijving van de functionaliteit die wordt ontwikkeld.
+[Voorbeeld PR-schrijven](https://athenian.com/blog/why-pull-request-size-matters)
 
-* Codebeoordeling: Elke teamlid bekijkt je PR en keurt en goed voordat de code wordt samengevoegd.[Voorbeeld PR-schrijven](https://athenian.com/blog/why-pull-request-size-matters)
 * Issue-koppeling: Koppel PR's aan gerelateerde GitHub-issues om de traceerbaarheid en communicatie te verbeteren
 * Merge-strategie: Merge pull request.
-* Elke maandag een Stand-up
-* Elke twee weken een Sprint review
-* Elke 3 weken een Kampvuur-sessie.
+
+- Elke week een stand-up op maandag met de opdrachtgever:
+- Elke twee weken een sprint review met de opdrachtgever op maandag(totaal 4 sprints)
+- Elke twee weken een Retrospect met het team op maandag
+- Kampvuur-sessie: VRIJDAG 14/06
+- Laatste week: 10-06-2024 t/m 14-06-2024: Readme schrijven, Oplevering Project, laatste testfase?
+
+🕛 UREN
+- Michelle:  24u p/w 
+- Sanne: 16 p/w
+- Trisjan: 16 p/w
 
 
 ## Planning 
@@ -144,29 +151,37 @@ Als aller eerste stap in dit blok hebben we als team samen een teamcanvas gemaak
 
 ## Doelstellingen en Scope Definiëren
 
-1. Opdrachtomschrijving:
+<details>
 
- * 1. WOGO wil een oplossing implementeren om plaatsconflicten tussen het reserveringssysteem van de website en de agenda van de cocktailbars te voorkomen. 
- * 2. WOGO wil een oplossing voor het responsive problemen
- * 3. WOGO wil een oplossing voor het handmatig menselijke inbreng in een chatbox.
- * 4. WOGO wil een oplossing voor het reserveringssysteem voor losse tickets bij een specifieke bar, gericht op individuele aankopen van prepaid drankjes.
- * 5. WOGO wil een oplossing voor het ongemak dat gebruikers momenteel ervaren doordat ze beperkt zijn in hun mogelijkheid om zelf boekingen te wijzigen.
- * 6. WOGO wil een giftcard-systeem 
- * 7. WOGO wil een oplossing implementeren voor het eenvoudig plaatsen van reviews, 
- * 8. WOGO wil een oplossing voor een login-systeem
+<summary>Opdrachtomschrijving</summary>
 
-* 9. WOGO wil een volledig nieuwe dynamische, app-like gebruikersinterface (UI):
-* 9.1. Homepagina
-* 9.2. About pagina
-* 9.3. Ticketpagina's
-* 9.4. Work-with-us pagina met subpagina's voor "Are you a bar" en "Are you a brand"
-* 9.5. Work-with-us pagina met subpagina's voor "Are you a bar" en "Are you a brand"
-* 9.6. Groepsuitjes pagina
-* 9.7. Blog Pagina
+* WOGO wil een oplossing implementeren om plaatsconflicten tussen het reserveringssysteem van de website en de agenda van de cocktailbars te voorkomen. 
+* WOGO wil een oplossing voor het responsive problemen
+* WOGO wil een oplossing voor het handmatig menselijke inbreng in een chatbox.
+* WOGO wil een oplossing voor het reserveringssysteem voor losse tickets bij een specifieke bar, gericht op individuele aankopen van prepaid drankjes.
+* WOGO wil een oplossing voor het ongemak dat gebruikers momenteel ervaren doordat ze beperkt zijn in hun mogelijkheid om zelf boekingen te wijzigen.
+* WOGO wil een giftcard-systeem 
+* WOGO wil een oplossing implementeren voor het eenvoudig plaatsen van reviews. 
+* WOGO wil een oplossing voor een login-systeem**
+* WOGO wil een volledig nieuwe dynamische, app-like gebruikersinterface (UI)
+
+</details>
+
+<details>
+
+<summary>Opdracht omschrijving pagina's</summary>
+
+* About pagina
+* Ticketpagina's
+* Work-with-us pagina met subpagina's voor "Are you a bar" en "Are you a brand"
+* Work-with-us pagina met subpagina's voor "Are you a bar" en "Are you a brand"
+* Groepsuitjes pagina
+* Blog Pagina
+
+</details>
 
 
-
-2. Doelstellingen van het project.
+### Doelstellingen van het project.
 
 Het herontwerpen en optimaliseren van de WOGO website om te voldoen aan de groeiende behoeften van het platform, met als kernpunten het verbeteren van de laadtijden en responsiviteit, en het integreren van nieuwe functies. Deze functies omvatten het boeken van individuele bars met specifieke cocktails, een realtime synchronisatie met de reserveringssystemen van bar-eigenaren, en een verbeterde chatbox met AI-ondersteuning voor efficiënte klantinteracties. 
 
@@ -181,16 +196,9 @@ De website wordt voorzien met diverse pagina's, waaronder een Homepage,  Ticketp
 | [WORK WITH US PAGE] Als bar- of merkeigenaar wil ik meer informatie vinden over hoe ik kan samenwerken met WOGO en wat de voordelen zijn. | [GIFTCARD] Als klant van WOGO wil ik online eenvoudig een cadeaubon kunnen kopen en schenken. |[REVIEW] Als gebruiker wil ik na de cocktailwalk de mogelijkheid hebben om mijn ervaring te delen en een beoordeling achter te laten.
 | [PREPAID DRINKS RESERVERINGSYSTEEM] Als klant wil ik losse tickets kunnen kopen voor specifieke bars en prepaid drankjes via de website, zodat ik gemakkelijk kan plannen en betalen voor mijn uitjes.
 | [ABOUT PAGINA] Als nieuwe gebruiker wil ik meer te weten komen over WOGO en wat het platform te bieden heeft. | [CHATBOX] Als gebruiker van WOGO wil ik via de website toegang hebben tot een AI-gestuurde chatbox die mijn vragen direct beantwoordt en gepersonaliseerde ondersteuning biedt. 
-|  |
 |  [GROUP OUTINGS] Als klant van WOGO wil ik gemakkelijk een cocktailwalk voor mijn groep kunnen boeken door simpelweg een datum en locatie te kiezen, zodat we samen kunnen genieten van heerlijke cocktails en onvergetelijke momenten tijdens een gezellige activiteit.| [RESERVERING] Als gebruiker van WOGO wil ik eenvoudig een cocktailticket kunnen reserveren voor een specifieke bar of evenement.  |
 | [BLOG PAGE] Als gebruiker wil ik toegang hebben tot artikelen en updates over cocktailtrends en evenementen.  | [BETALING SYSTEEM ]Als gebruiker wil ik een ticket van de cocktailwalk willen kopen, zodat ik de activiteit kan plannen wat past binnen ons budget.  |
 |  | [LOYALITEITEN PUNTEN SYSTEEM] Als frequente klant van WOGO wil ik loyaliteitspunten kunnen verdienen en inwisselen bij elke aankoop of boeking die ik doe via de website  | [LOGIN]Als terugkerende gebruiker wil ik kunnen inloggen op de website, zodat ik toegang heb tot mijn persoonlijke instellingen en reserveringsgeschiedenis.|
-|  |  | 
-|  | | 
-| | | 
-| | | 
-| | |
-| | |  
 
 
 ## Hoe Werkt het Project board & Hoe heb ik het ingericht?
@@ -255,24 +263,13 @@ Taken gekoppeld aan Mijlpalen:
 
 <img width="500" alt="Screenshot 2024-04-16 at 09 54 05" src="https://github.com/mcphendriks/wogo/assets/106346778/1eaef00c-cc5b-44ce-bbaf-598d0021458d">
 
-## Team afspraken 
-📅 16-04-2024
-We hebben nog 9 weken te gaan. Hierbij een aantal details:
-- Elke week een stand-up op maandag met de opdrachtgever:
-- Elke twee weken een sprint review met de opdrachtgever op maandag(totaal 4 sprints)
-- Elke twee weken een Retrospect met het team op maandag
-- Kampvuur-sessie: VRIJDAG 14/06
-- Laatste week 10-06-2024 t/m 14-06-2024: Readme schrijven, Oplevering Project, laatste testfase?
 
-🕛 UREN
-- Michelle:  24u p/w 
-- Sanne: 16 p/w
-- Trisjan: 16 p/w
+## Takenlijst met reflectie
 
 
-#### Taken Sprint 1: 
 
-<img width="600" alt="Screenshot 2024-05-23 at 10 02 01" src="https://github.com/mcphendriks/wogo/assets/106346778/da4bfb79-db8b-4b18-b29a-00a40099b0c1">
+
+
 
 
 
