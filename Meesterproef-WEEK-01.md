@@ -116,7 +116,7 @@ Vermijd het gebruik van het any type. Gebruik unknown als het type niet van tevo
 
 Als aller eerste stap in dit blok hebben we als team samen een teamcanvas gemaakt. Hierin hebben we de normen en waarden van het team besproken en hebben we onze zwaktes en sterktes bespreekbaar gemaakt. Ook hebben we een aantal belangrijke regels opgesteld als team waar we ons aan zullen houden om zo het respect naar elkaar toe te waarborgen. Het team canvas is hieronder te zien.
 
-![image](https://github.com/mcphendriks/wogo/assets/74552944/4f1aff4d-940d-4ed6-9093-17865c9b6846)
+<img width="1149" alt="Screenshot 2024-06-05 at 20 28 13" src="https://github.com/mcphendriks/wogo/assets/106346778/feae7459-22ee-4ad3-baaf-bbbc2c86f8cc">
 
 
 ## Team Afspraken 
