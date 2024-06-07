@@ -112,6 +112,38 @@ Om te experimenteren met en verfijnen van je queries, gebruik de Contentful Grap
 
 ```
 
+### Let op drafts!!! 
+
+Zorg dat er geen concept (draft) is anders krijg je volgende error: 
+
+```
+{
+      "message": "Query execution error. Link from entry '2eY5Xnd7J6V4CCkosCghHo' to entry '5gwv7Zc9RK2mvWdkot5vXw' on field 'components' within type 'ItemCollection' cannot be resolved",
+      "extensions": {
+        "contentful": {
+          "code": "UNRESOLVABLE_LINK",
+          "documentationUrl": "https://ctfl.io/graphql-api-error-unresolvable-link",
+          "requestId": "6fccfe11-13a1-43e0-9067-873b61f04828",
+          "details": {
+            "type": "ItemCollection",
+            "field": "components",
+            "linkType": "Entry",
+            "linkId": "5gwv7Zc9RK2mvWdkot5vXw",
+            "linkingEntryId": "2eY5Xnd7J6V4CCkosCghHo"
+          }
+
+```
+
+Valideer de Link:
+
+Zorg ervoor dat de entry of asset die je linkt gepubliceerd is en geen concept (draft) is.
+Controleer of de gelinkte entry of asset de juiste gegevens bevat en niet binnenkort verwijderd of gewijzigd zal worden.
+
+Gebruik van Validatie in Contentful:
+
+Maak gebruik van de validatieopties in Contentful om ervoor te zorgen dat links alleen naar geldige en gepubliceerde entries verwijzen.
+Voeg validatieregels toe aan je contenttypes om te voorkomen dat er ongeldige links worden opgeslagen.
+
 
 ### Materiaal: 
 
