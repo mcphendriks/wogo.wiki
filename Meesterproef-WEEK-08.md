@@ -6,7 +6,7 @@
 | Dag  | Taken | reflectie|
 | ------------- | ------------- | ------------- |
 | MAANDAG 03/05| Planning besproken, de laatste lootjes besproken. <img width="801"  src="https://github.com/mcphendriks/wogo/assets/106346778/74913b11-dc4e-434d-a923-5289e1fcf953">| |
-| DINSDAG 04/05  | Trisjan geholpen met de Query voor filter, contentful logica heeft Trisjan zelf aangepast <img width="300" src="https://github.com/mcphendriks/wogo/assets/106346778/4b39e5ce-9bc5-425b-b317-e4301f92714b"> <img width="400" src="https://github.com/mcphendriks/wogo/assets/106346778/366df9a4-070c-48af-b5e8-e6d1c1a20090">| test|
+| DINSDAG 04/05  | Trisjan geholpen met de Query voor filter, contentful logica heeft Trisjan zelf aangepast <img width="300" src="https://github.com/mcphendriks/wogo/assets/106346778/4b39e5ce-9bc5-425b-b317-e4301f92714b"> <img width="400" src="https://github.com/mcphendriks/wogo/assets/106346778/366df9a4-070c-48af-b5e8-e6d1c1a20090">| |
 | WOENSDAG 05/05  |  | |
 | DONDERDAG 06/04  |  |  |
 | VRIJDAG 07/04  |   | |
