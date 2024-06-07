@@ -33,6 +33,90 @@ DETAILPAGE (sanne)
 - Cruciale info in de hero section (tijdsduur bijvoorbeeld)
 
 
-## GraphQL Queries
+## Hoe GraphQL API gebruiken in Contentful?
+
+<img width="400" src="https://github.com/mcphendriks/wogo/assets/106346778/9a22ad8c-1ac6-48e8-9f1d-bad91246fed8">
+
+### Wat als je een query wilt maken?
+
+Je kunt beginnen met een eenvoudige query om content op te halen. Bijvoorbeeld, om alle blogposts op te halen, zou je de volgende query kunnen gebruiken:
+
+```
+{
+  blogPostCollection {
+    items {
+      title
+      content
+    }
+  }
+}
+
+
+```
+
+### Wat als je een error krijgt die te zwaar is?
+Je kunt een limit parameter toevoegen om het aantal resultaten te beperken en zo de query lichter te maken:
+
+```
+{
+  blogPostCollection(limit: 10) {
+    items {
+      title
+      content
+    }
+  }
+}
+```
+
+
+
+### Wat als je een specifieke post wilt ophalen?
+
+```
+{
+  blogPostCollection(where: { sys: { id: "jouw-post-id" } }) {
+    items {
+      title
+      content
+    }
+  }
+}
+
+```
+
+### Wat als je een error krijgt bij complexe queries?
+Gebruik fragmenten om je queries op te delen en overzichtelijk te maken:
+
+```
+{
+  blogPostCollection {
+    items {
+      ...BlogPostFields
+    }
+  }
+}
+
+fragment BlogPostFields on BlogPost {
+  title
+  content
+  author {
+    name
+  }
+}
+```
+
+### Gebruik de Playground
+
+```
+Om te experimenteren met en verfijnen van je queries, gebruik de Contentful GraphQL Playground. Deze tool helpt je bij het testen en valideren van je queries.
+
+```
+
+
+### Materiaal: 
+
+* [what-is-graphql](https://www.contentful.com/blog/what-is-graphql/)
+* [query-complexity-limits](https://www.contentful.com/developers/docs/references/graphql/#/introduction/query-complexity-limits)
+* [graphql-playground](https://www.contentful.com/marketplace/app/graphql-playground/)
 
 
