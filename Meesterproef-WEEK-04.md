@@ -32,3 +32,7 @@ DETAILPAGE (sanne)
 - Nederlands en engelse tekst (?)
 - Cruciale info in de hero section (tijdsduur bijvoorbeeld)
 
+
+## GraphQL Queries
+
+
