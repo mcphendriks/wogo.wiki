@@ -15,7 +15,11 @@ MEIVAKANTIE
 * Sanne: Na het bekijken van de taken welke wel en niet haalbaar zijn in deze periode en het iets te minimaliseren heb ik voorgesteld om bepaalde taken los te laten en de prio te verschuiven naar "Want to have". Bijvoorbeeld de wil om Typescript te implementeren, terwijl wij dit allemaal niet beheersen en de onderzoeken naar moeilijke functionaliteiten waar wij niet aan toekomen.
 
 ### 13-05-2024
-* Michelle: Bezig geweest met het CMS systeem in te richten en de homepage.  
+* Michelle: Bezig geweest met het CMS systeem in te richten en de homepage. En update gestuurd: 
+
+<img width="600" alt="Screenshot 2024-06-08 at 07 54 06" src="https://github.com/mcphendriks/wogo/assets/106346778/c2ac58b6-6324-4bae-82f2-c1569e388a91">
+
+
 * Trisjan: Tickets en filtersysteem nog niet af, maar wel goed op weg. Wel al een Pull request gedaan die meteen goed gekeurd werd. 
 * Sanne: Aangegeven in de standup dat ik moeite heb met dat er meerdere repositories zijn waaruit gewerkt word en dit gewoon niet efficient is. Ook na de standup met de docenten daarom toch besloten om het hele project over te zetten naar FDND-agency, zodat dubbel werk hierdoor word voorkomen en de manier van werken efficiënter is. Ook aangegeven dat Typescript misschien nu niet slim is binnen het tijdsbestek dat we hebben, aangezien wij hier alledrie niet genoeg van afweten. Dit hebben wij daarom niet toegepast. 
 
@@ -29,4 +33,11 @@ De codebase staat gelukkig en we kunnen vandaag dus echt verder met Contentful e
 * Michelle: Bezig geweest met optimaliseren van de homepage, carousel en een probleem met de images. Helaas op discard geklikt van stashed changes waardoor er code verloren is. Gaat dit proberen te fixen en gaat daarna een pull request schrijven voor de homepage. 
 * Trisjan: Problemen met het bouwen van een filter zonder server side data, geprobeerd met mockdata maar nog zonder effect. Ook een kleine een beetje stress over de voortgang van het project.
 * Sanne: Problemen gehad met errors en daardoor erg teleurgesteld dat het mij niet lukt om deze errors op te lossen en Contentful onder de knie te krijgen. In een videocall met Justus geprobeerd om meer grip te krijgen op het probleem, daardoor gevonden waar het probleem lag. Ook fijn geweest voor iets meer vertrouwen in mijn bewijslast en mentale staat. Ik ga verder met het About this walk component. 
+
+
+### 05-06-204
+Als team taken doorgenomen en voor de laatste sprint(4) taken aangemaakt en alles laatste veranderingen gedocumenteerd. 
+Michelle: Michelle heeft een update gegeven via team: 
+<img width="200" alt="Screenshot 2024-06-07 at 20 45 33" src="https://github.com/mcphendriks/wogo/assets/106346778/ca8d1dcc-4d6c-4dfc-b21f-e0918d6ffb25">
+
 
