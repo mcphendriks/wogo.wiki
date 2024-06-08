@@ -21,9 +21,9 @@
 ## Stand-up met de opdrachtgever
 📅 22-04-204
 
-![Uploading 
-<img width="200" alt="Screenshot 2024-06-08 at 16 43 49" src="https://github.com/mcphendriks/wogo/assets/106346778/5f84bd83-1fc7-477f-9def-badd9dda926b">
-Screenshot 2024-06-08 at 16.43.36.png…]()
+<img width="422" alt="Screenshot 2024-06-08 at 16 43 36" src="https://github.com/mcphendriks/wogo/assets/106346778/e8c105b2-0d3a-4215-ae1e-413ada11581e">
+
+<img width="200" alt="Screenshot 2024-06-08 at 16 43 49" src="https://github.com/mcphendriks/wogo/assets/106346778/3166911f-377f-4a53-ac2f-f5011e560ac3">
 
 
 In deze feedbacksessie hebben we besproken wat de status op dit moment is, wat we tot nu toe hebben staan en wat de opdrachtgever de komende periode nog kan verwachten. 
