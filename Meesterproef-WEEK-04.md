@@ -49,10 +49,22 @@ De verschuiving van de linker naar de rechter schets is een verbetering omdat he
 <img width="234" alt="Screenshot 2024-06-08 at 16 42 24" src="https://github.com/mcphendriks/wogo/assets/106346778/f7c36018-978b-4d9f-a1ac-540acd9836f7">
 
 
-## Work with us page
+## What We DO
 <img width="237" alt="Screenshot 2024-06-08 at 16 42 35" src="https://github.com/mcphendriks/wogo/assets/106346778/047dc89f-fe7d-4e62-9556-89180acc21de">
 <img width="234" alt="Screenshot 2024-06-08 at 16 42 41" src="https://github.com/mcphendriks/wogo/assets/106346778/c43b43fd-7788-4fc1-b2f6-f6c3d6070ac8">
 
+Hier is een onderbouwing van de ontwerpkeuzes die zijn gemaakt van de linker naar de rechter schets hierboven
+
+De linker schets is minimalistisch met een eenvoudige lijst van opties (WALKS, BRANDS, BARS) die de gebruiker naar specifieke secties leiden.
+Snelle Navigatie: Het ontwerp is gericht op snelle navigatie zonder veel visuele afleiding, wat het gemakkelijk maakt voor gebruikers om snel de gewenste optie te vinden. Focus op Structuur: Het is duidelijk en gestructureerd, wat helpt bij het direct communiceren van de beschikbare opties aan de gebruiker.
+Rechter Schets
+
+De rechter schets biedt meer gedetailleerde informatie voor elke optie (BRANDS, Bars, Cocktail Walks), inclusief een korte beschrijving en een "Read More" knop.: Er zijn iconen toegevoegd voor elke sectie, wat visuele interesse creëert en helpt bij het sneller herkennen
+Call-to-Action Knoppen: De "Read More" knoppen zijn duidelijk zichtbaar en bieden een directe call-to-action, wat gebruikers uitnodigt om meer te ontdekken.
+
+Toegankelijkheid en Betrokkenheid: Door meer context en uitleg te bieden, worden gebruikers beter geïnformeerd en meer betrokken bij de inhoud. Dit kan leiden tot een hogere interactie en conversie.
+
+De uitgebreide beschrijvingen kunnen helpen bij het uitleggen van de voordelen en functies van elke sectie, wat vooral nuttig is voor nieuwe gebruikers die mogelijk niet bekend zijn met de diensten.
 
 
 - Waarom "non-alcoholic cocktails"en geen mocktails?
