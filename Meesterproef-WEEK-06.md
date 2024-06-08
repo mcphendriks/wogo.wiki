@@ -21,6 +21,8 @@
 ## Stand-up met de opdrachtgever
 📅 21-04-204
 
+Communiceer met de opdrachtgever de behaalde doelen 
+
 # Bouwen 🔨
 
 ## Navigatie optimaliseren & Testen: 
