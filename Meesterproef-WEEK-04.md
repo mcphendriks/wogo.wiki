@@ -1,5 +1,10 @@
 🕛 06-05-2024 t/m 10-05-2024
 
+
+## Gesprek opdrachtgever: 
+
+<img width="205" alt="Screenshot 2024-06-08 at 07 53 54" src="https://github.com/mcphendriks/wogo/assets/106346778/1f705761-84cb-44d4-933f-30d3ece0553f">
+
 ## Feedbacksessie met Berat
 Tijdens de feedbacksessie op onze designs hebben Michelle, Sanne & Trisjan de designs gepresenteerd. Wij hebben uit deze sessie de volgende feedback gekregen:
 
