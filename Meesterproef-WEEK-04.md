@@ -22,10 +22,32 @@ HOMEPAGE (Michelle)
 Tijdens het project heb ik meerdere presentaties gegeven aan opdrachtgevers en 1 design review gedaan met de opdrachtgever. In deze sessies heb ik mijn ontwerpkeuzes toegelicht en onderbouwd. Ik gebruikte Hifi-schetsen om mijn ideeën duidelijk over te brengen.
 
 
+Tijdens de presentatie onderbouwde ik de keuze voor die hebben geleid tot de verbetering van de linkse naar de rechtse schets:
+
+In de linker schets gebruikt ik een donkerbruine achtergrond met lichtbruine elementen en er is een duidelijke call-to-action knop "Book a walk".Het ontwerp is eenvoudig en leidt de gebruiker niet af. Ik miste visuele elementen die het aantrekkelijk maken voor de kopers en dit is minder uitnodigend. De prijs is opvallend weergegeven, wat de aandacht kan afleiden van de voordelen van de tour.
+
+Zie bron: https://www.thecreativemomentum.com/blog/why-product-images-are-so-important-in-ecommerce
+ 
+De rechter schets maakt gebruik van een afbeelding als achtergrond, wat een visueel aantrekkelijke en informatieve context biedt. De informatie is uitgebreid met extra details zoals het aantal cocktails inbegrepen in de tour.
+De call-to-action knop blijft prominent en duidelijk.
+
+De afbeelding helpt bij het creëren van een sfeer en context voor de tour, waardoor gebruikers een beter beeld krijgen van wat ze kunnen verwachten(dit vond de opdrachtgever heel fijn)Verbeterde informatie: Door extra details toe te voegen, zoals het aantal inbegrepen cocktails, wordt de waarde van de tour beter gecommuniceerd(dit wel behouden op advies van opdrachtgever en dit ook fijn is)
+
+De rechter schets maakt gebruik van visuele hiërarchie door de afbeelding te combineren met tekstuele informatie. Dit helpt gebruikers om snel de belangrijkste informatie te vinden.
+
+
+Beide ontwerpen hebben een duidelijke call-to-action knop, maar de rechter schets maakt gebruik van een contrastkleur en een duidelijke pijl, wat de knop aantrekkelijker en gebruiksvriendelijker maakt.
+
+De verschuiving van de linker naar de rechter schets is een verbetering omdat het gebruik van afbeeldingen en extra informatie bijdraagt aan een visueel aantrekkelijker.
+
 <img width="240" alt="Screenshot 2024-06-08 at 16 42 19" src="https://github.com/mcphendriks/wogo/assets/106346778/d645dfe6-095e-493b-8d8f-cd9e11397648">
 <img width="234" alt="Screenshot 2024-06-08 at 16 42 24" src="https://github.com/mcphendriks/wogo/assets/106346778/f7c36018-978b-4d9f-a1ac-540acd9836f7">
+
+
 <img width="237" alt="Screenshot 2024-06-08 at 16 42 35" src="https://github.com/mcphendriks/wogo/assets/106346778/047dc89f-fe7d-4e62-9556-89180acc21de">
 <img width="234" alt="Screenshot 2024-06-08 at 16 42 41" src="https://github.com/mcphendriks/wogo/assets/106346778/c43b43fd-7788-4fc1-b2f6-f6c3d6070ac8">
+
+## Work with us page
 <img width="518" alt="Screenshot 2024-06-08 at 16 42 59" src="https://github.com/mcphendriks/wogo/assets/106346778/280637b3-fc67-4f54-92ce-5d7fd509fba5">
 <img width="873" alt="Screenshot 2024-06-08 at 16 43 13" src="https://github.com/mcphendriks/wogo/assets/106346778/0b680e9e-ce4f-4d4b-b773-55cb1bf6d480">
 
