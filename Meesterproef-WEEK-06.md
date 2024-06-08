@@ -21,6 +21,11 @@
 ## Stand-up met de opdrachtgever
 📅 22-04-204
 
+![Uploading 
+<img width="200" alt="Screenshot 2024-06-08 at 16 43 49" src="https://github.com/mcphendriks/wogo/assets/106346778/5f84bd83-1fc7-477f-9def-badd9dda926b">
+Screenshot 2024-06-08 at 16.43.36.png…]()
+
+
 In deze feedbacksessie hebben we besproken wat de status op dit moment is, wat we tot nu toe hebben staan en wat de opdrachtgever de komende periode nog kan verwachten. 
 
 Wij hebben besproken met de opdrachtgever dat wij helaas wat vertraging hebben opgelopen met het project door bepaalde inzichten en daarom hebben gekozen voor kwaliteit boven kwantiteit. Dit houd in dat wij hebben aangegeven dat we minder pagina's kunnen opleveren dan vooraf afgesproken, maar hierdoor de kwaliteit van hetgeen wat we wel kunnen doen wordt verbeterd. 
