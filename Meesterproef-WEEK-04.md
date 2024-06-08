@@ -18,7 +18,7 @@
 ## Feedbacksessie met Berat
 Tijdens de feedbacksessie op onze designs hebben Michelle, Sanne & Trisjan de designs gepresenteerd. Wij hebben uit deze sessie de volgende feedback gekregen:
 
-HOMEPAGE (Michelle)
+### HOMEPAGE (Michelle)
 Tijdens het project heb ik meerdere presentaties gegeven aan opdrachtgevers en 1 design review gedaan met de opdrachtgever. In deze sessies heb ik mijn ontwerpkeuzes toegelicht en onderbouwd. Ik gebruikte Hifi-schetsen om mijn ideeën duidelijk over te brengen.
 
 
@@ -40,7 +40,7 @@ Beide ontwerpen hebben een duidelijke call-to-action knop, maar de rechter schet
 
 De verschuiving van de linker naar de rechter schets is een verbetering omdat het gebruik van afbeeldingen en extra informatie bijdraagt aan een visueel aantrekkelijker.
 
-### Brainstorming
+#### Brainstorming
 
 <img width="518" alt="Screenshot 2024-06-08 at 16 42 59" src="https://github.com/mcphendriks/wogo/assets/106346778/280637b3-fc67-4f54-92ce-5d7fd509fba5">
 <img width="873" alt="Screenshot 2024-06-08 at 16 43 13" src="https://github.com/mcphendriks/wogo/assets/106346778/0b680e9e-ce4f-4d4b-b773-55cb1bf6d480">
@@ -49,7 +49,7 @@ De verschuiving van de linker naar de rechter schets is een verbetering omdat he
 <img width="234" alt="Screenshot 2024-06-08 at 16 42 24" src="https://github.com/mcphendriks/wogo/assets/106346778/f7c36018-978b-4d9f-a1ac-540acd9836f7">
 
 
-## What We DO
+#### What We DO
 <img width="237" alt="Screenshot 2024-06-08 at 16 42 35" src="https://github.com/mcphendriks/wogo/assets/106346778/047dc89f-fe7d-4e62-9556-89180acc21de">
 <img width="234" alt="Screenshot 2024-06-08 at 16 42 41" src="https://github.com/mcphendriks/wogo/assets/106346778/c43b43fd-7788-4fc1-b2f6-f6c3d6070ac8">
 
@@ -80,8 +80,24 @@ De uitgebreide beschrijvingen kunnen helpen bij het uitleggen van de voordelen e
 - Horizontale scroll voor de how it works kaartjes.
 
 
-FEEDBACK (Trisjan)
+### Ticket overview page (Trisjan)
+Tijdens mijn presentatie heb ik onderbouwend verteld hoe ik op mijn ontwerp keuze ben gekomen en waarom ik de pagina en kaarten heb gemaakt zoals ze er uit zien.
 
+**De pagina zelf**
+
+Ik begon met het vertellen over de pagina zelf. Ik trok eerst de vergelijking met de oude ticket overview page. Zoals te zien in de screenshot hieronder heeft de ticketoverview page een video die afspeelt op de achtergrond. Dit zorgt voor veel onrust op het scherm en kan de eindgebruiker afleiden van het doel wat hij/zij wilt bereiken. Daarnaast is er nogmaals een hero met tekst. Deze is onnodig omdat het de slogan is van wogo en dus voegt het niks toe aan de overzichtspagina. Ook was de giftcard button om een giftcard aan te schaffen of te verzilveren onderaan de pagina wat het moeilijk maakt om deze te vinden. 
+Ik heb in mijn nieuw design de hero weg gehaald en de achtergrondvideo ook verwijderd. Daarnaast heb ik de giftcard button hoger op de pagina gezet zodat je direct ziet bij binnenkomst dat je een giftcard kan verzilveren of aanschaffen op de overview page.
+
+<img src="https://github.com/mcphendriks/wogo/assets/74552944/31d75392-bff1-4fe9-9612-7ace7e33a339" width=70%>
+
+**De cards**
+
+Op de oude pagina merkte ik vooral dat de hierarchie niet klopte en dat de kaart te veel informatie bevatte in een kleine ruimte, daarnaast was het ook niet super leesbaar door de font-weight en het contrast.
+In het nieuwe design heb ik de kaarten een image gegeven als achtergrond, je zult je vast afvragen: "Hoe is dit leesbaar met lichte images als je witte tekst gebruikt?". Ik heb een donkere overlay gezet op de image zodat de lichte tekst altijd leesbaar is vanwege de donkere overlay. Ook heb ik de randen wat ronder gemaakt ipv een hoekig zoals het oude kaartje. Een rondere rand is moderner en dat geeft de website het gevoel dat het modern is. Ik heb de button "Book now" gevuld met kleur en de "info" button leeg gemaakt. Dit heb ik gedaan omdat je de focus wilt zetten op het boeken van een ticket. Dit noemt men ook wel de "primary action", dit is een theorie die ik geleerd heb bij CMD. Daarnaast heb ik de description weg gelaten in het kaartje, dit heb ik gedaan omdat dit informatie is die je wilt lezen op de detailpage van de ticket. Dit kan je dus zien door op de info button te drukken. Dit maakt de kaart ook wat rustiger.
+
+<img src="https://github.com/mcphendriks/wogo/assets/74552944/31d75392-bff1-4fe9-9612-7ace7e33a339" width=70%>
+ 
+Daarna heb ik nog feedback gekregen van Berat en dat zijn de volgende punten hieronder:
 - Border radius consitent houden
 - Design button en link onderscheiden (design nalopen hiervan en overal consistent toepassen)
 - Aangeven aan kaartje als er 1 is geboekt. 
