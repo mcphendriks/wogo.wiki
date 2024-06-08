@@ -1,5 +1,14 @@
 🕛 06-05-2024 t/m 10-05-2024
 
+## Taken per dag 
+
+| Dag  | Taken |
+| ------------- | ------------- |
+| MAANDAG 06/05|   |
+| DINSDAG 07/05  | |
+| WOENSDAG 08/05  |   |
+| DONDERDAG 09/05  |   |
+| VRIJDAG 10/05  |  |
 
 ## Gesprek opdrachtgever: 
 📅 10-05-2024
