@@ -19,6 +19,7 @@
 Tijdens de feedbacksessie op onze designs hebben Michelle, Sanne & Trisjan de designs gepresenteerd. Wij hebben uit deze sessie de volgende feedback gekregen:
 
 HOMEPAGE (Michelle)
+Tijdens het project heb ik meerdere presentaties gegeven aan opdrachtgevers en 1 design review gedaan met de opdrachtgever. In deze sessies heb ik mijn ontwerpkeuzes toegelicht en onderbouwd. Ik gebruikte Hifi-schetsen om mijn ideeën duidelijk over te brengen.
 
 
 <img width="240" alt="Screenshot 2024-06-08 at 16 42 19" src="https://github.com/mcphendriks/wogo/assets/106346778/d645dfe6-095e-493b-8d8f-cd9e11397648">
@@ -27,6 +28,7 @@ HOMEPAGE (Michelle)
 <img width="234" alt="Screenshot 2024-06-08 at 16 42 41" src="https://github.com/mcphendriks/wogo/assets/106346778/c43b43fd-7788-4fc1-b2f6-f6c3d6070ac8">
 <img width="518" alt="Screenshot 2024-06-08 at 16 42 59" src="https://github.com/mcphendriks/wogo/assets/106346778/280637b3-fc67-4f54-92ce-5d7fd509fba5">
 <img width="873" alt="Screenshot 2024-06-08 at 16 43 13" src="https://github.com/mcphendriks/wogo/assets/106346778/0b680e9e-ce4f-4d4b-b773-55cb1bf6d480">
+
 
 - Waarom "non-alcoholic cocktails"en geen mocktails?
 - Space tussen de tekst (explore the cocktail walks)
