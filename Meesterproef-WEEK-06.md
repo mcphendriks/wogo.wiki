@@ -38,25 +38,6 @@ Contentful met uitleg en duidelijk instructies
 Opdracht delen in Github
 
 
-Pages 10
-Find a page…
-[Home](https://github.com/sannevanseeventer/wogo/wiki)
-[1. Analyseren](https://github.com/sannevanseeventer/wogo/wiki/1.-Analyseren)
-[2. Ontwerpen](https://github.com/sannevanseeventer/wogo/wiki/2.-Ontwerpen)
-[3. Bouwen](https://github.com/sannevanseeventer/wogo/wiki/3.-Bouwen)
-[4. Integreren](https://github.com/sannevanseeventer/wogo/wiki/4.-Integreren)
-[5. Testen](https://github.com/sannevanseeventer/wogo/wiki/5.-Testen)
-[6. Standups 🦿](https://github.com/sannevanseeventer/wogo/wiki/6.-Standups-%F0%9F%A6%BF)
-[7. Feedback](https://github.com/sannevanseeventer/wogo/wiki/7.-Feedback)
-[Feedback sessie 1](https://github.com/sannevanseeventer/wogo/wiki/7.-Feedback#feedback-sessie-1)
-[Toepasbare feedback](https://github.com/sannevanseeventer/wogo/wiki/7.-Feedback#toepasbare-feedback)
-[Niet toepasbaar](https://github.com/sannevanseeventer/wogo/wiki/7.-Feedback#niet-toepasbaar)
-[Design review met Berat.](https://github.com/sannevanseeventer/wogo/wiki/7.-Feedback#design-review-met-berat)
-[Feedback sessie 2](https://github.com/sannevanseeventer/wogo/wiki/7.-Feedback#feedback-sessie-2)
-[8. Retrospect](https://github.com/sannevanseeventer/wogo/wiki/8.-Retrospect)
-[9. Bewijslast](https://github.com/sannevanseeventer/wogo/wiki/9.-Bewijslast)
-Clone this wiki locally
-
 Communiceer met de opdrachtgever de behaalde doelen 
 
 # Bouwen 🔨
