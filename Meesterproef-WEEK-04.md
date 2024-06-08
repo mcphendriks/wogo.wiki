@@ -165,6 +165,10 @@ Voeg validatieregels toe aan je contenttypes om te voorkomen dat er ongeldige li
 ### Uitleg schets
 Voor het WOGO-project heb ik een carousel gebouwd die goed werkt op alle apparaten. Het was voor mij niet heel duidelijk hoe ik deze nu progressive enhanced en zonder JavaScript moest bouwen. Daarom heb ik een schets gemaakt om mijn gedachten en aanpak inzichtelijk te maken. 
 
+<img width="400" src="https://github.com/mcphendriks/wogo/assets/106346778/4bd21851-a232-45fd-9793-e5803db219bc">
+
+
+
 ### Overleg met Trisjan
 
 ### Pull-request
