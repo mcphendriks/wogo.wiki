@@ -26,7 +26,6 @@ HOMEPAGE (Michelle)
 <img width="237" alt="Screenshot 2024-06-08 at 16 42 35" src="https://github.com/mcphendriks/wogo/assets/106346778/047dc89f-fe7d-4e62-9556-89180acc21de">
 <img width="234" alt="Screenshot 2024-06-08 at 16 42 41" src="https://github.com/mcphendriks/wogo/assets/106346778/c43b43fd-7788-4fc1-b2f6-f6c3d6070ac8">
 <img width="518" alt="Screenshot 2024-06-08 at 16 42 59" src="https://github.com/mcphendriks/wogo/assets/106346778/280637b3-fc67-4f54-92ce-5d7fd509fba5">
-<img width="861" alt="Screenshot 2024-06-08 at 16 43 07" src="https://github.com/mcphendriks/wogo/assets/106346778/99546d7d-251a-487d-b5f7-05a9470b5ffe">
 <img width="873" alt="Screenshot 2024-06-08 at 16 43 13" src="https://github.com/mcphendriks/wogo/assets/106346778/0b680e9e-ce4f-4d4b-b773-55cb1bf6d480">
 
 - Waarom "non-alcoholic cocktails"en geen mocktails?
