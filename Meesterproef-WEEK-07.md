@@ -4,7 +4,7 @@
 
 | Dag  | Taken | reflectie|
 | ------------- | ------------- | ------------- |
-| MAANDAG 27/05|  | |
+| MAANDAG 27/05| Moktar advies gevraagd. | |
 | DINSDAG 28/05  | | |
 | WOENSDAG 29/05  |  | |
 | DONDERDAG 30/04  |  |  |
