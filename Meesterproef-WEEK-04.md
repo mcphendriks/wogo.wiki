@@ -144,6 +144,15 @@ Gebruik van Validatie in Contentful:
 Maak gebruik van de validatieopties in Contentful om ervoor te zorgen dat links alleen naar geldige en gepubliceerde entries verwijzen.
 Voeg validatieregels toe aan je contenttypes om te voorkomen dat er ongeldige links worden opgeslagen.
 
+## Carousel schets: 
+📅 06-05-2024
+
+### Uitleg schets
+Voor het WOGO-project heb ik een carousel gebouwd die goed werkt op alle apparaten. Het was voor mij niet heel duidelijk hoe ik deze nu progressive enhanced en zonder JavaScript moest bouwen. Daarom heb ik een schets gemaakt om mijn gedachten en aanpak inzichtelijk te maken. 
+
+### Overleg met Trisjan
+
+### Pull-request
 
 ### Materiaal: 
 
