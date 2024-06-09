@@ -97,6 +97,12 @@ Misschien had je je wel kunnen verdiepen in data, om dit te kunnen begrijpen. Oo
 Ondanks veel stress met dit project heb je toch doorgezet. Als je ergens tegenaanloopt vraag je goed aan docenten of leerlingen om te helpen. Je bent goed in designen en je ziet snel qua design wat er mist of ontbreekt. 
 
 
+## Toegankelijkheid. 
+
+
+## Performance verbeteringen. 
+
+
 
 
 
