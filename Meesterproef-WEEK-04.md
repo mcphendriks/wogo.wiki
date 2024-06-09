@@ -19,6 +19,14 @@
 Tijdens de feedbacksessie op onze designs hebben Michelle, Sanne & Trisjan de designs gepresenteerd. Wij hebben uit deze sessie de volgende feedback gekregen:
 
 ### HOMEPAGE (Michelle)
+
+<img width="200" alt="Screenshot 2024-06-09 at 18 21 21" src="https://github.com/mcphendriks/wogo/assets/106346778/dd6a2541-2853-4508-9405-42b605f449d3">
+<img width="200" alt="Screenshot 2024-06-09 at 18 23 40" src="https://github.com/mcphendriks/wogo/assets/106346778/71c61daa-a681-4eb7-8d3e-dfbfaf58701b">
+<img width="200" alt="Screenshot 2024-06-09 at 18 23 59" src="https://github.com/mcphendriks/wogo/assets/106346778/10c3ce84-b2b3-47e0-ac3a-012eaf4ab48f">
+<img width="200" alt="Screenshot 2024-06-09 at 18 24 26" src="https://github.com/mcphendriks/wogo/assets/106346778/57f90a93-df90-443e-8507-22b01033ddec">
+<img width="200" alt="Screenshot 2024-06-09 at 18 24 36" src="https://github.com/mcphendriks/wogo/assets/106346778/74d67072-3097-4ec1-833b-1ce6a6ac9c1b">
+
+
 Tijdens het project heb ik meerdere presentaties gegeven aan opdrachtgevers en 1 design review gedaan met de opdrachtgever. In deze sessies heb ik mijn ontwerpkeuzes toegelicht en onderbouwd. Ik gebruikte Hifi-schetsen om mijn ideeën duidelijk over te brengen.
 
 
