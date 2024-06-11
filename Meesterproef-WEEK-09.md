@@ -1,1 +1,4 @@
-🕛  **10-06-2024 t/m 14-06-2024**
+# Eindpresentatie Opdrachtgever
+📅 **14-06-2024**
+
+Op 14-06-2024 hebben wij de website van WOGO als team opgeleverd aan de opdrachtgever in Soho House Amsterdam. De presentatie verliep goed en de opdrachtgever was zeer tevreden met het resultaat. De nieuwe website is gebruiksvriendelijk, stijlvol en weerspiegelt de sfeer van WOGO Cocktailwalks. We hebben positieve feedback ontvangen over het ontwerp, de functionaliteit en het resultaat wat we uiteindelijk hebben bereikt. We zijn blij dat we aan de verwachtingen van de opdrachtgever hebben kunnen voldoen. De website blijft voor nu nog bij de opleiding FDND en andere studenten zullen hier volgend jaar weer mee verdergaan.
