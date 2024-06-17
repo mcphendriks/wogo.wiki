@@ -230,6 +230,12 @@ Gebruik van Validatie in Contentful:
 Maak gebruik van de validatieopties in Contentful om ervoor te zorgen dat links alleen naar geldige en gepubliceerde entries verwijzen.
 Voeg validatieregels toe aan je contenttypes om te voorkomen dat er ongeldige links worden opgeslagen.
 
+### Materiaal: 
+
+* [what-is-graphql](https://www.contentful.com/blog/what-is-graphql/)
+* [query-complexity-limits](https://www.contentful.com/developers/docs/references/graphql/#/introduction/query-complexity-limits)
+* [graphql-playground](https://www.contentful.com/marketplace/app/graphql-playground/)
+
 ## Carousel schets: 
 📅 06-05-2024
 
@@ -256,10 +262,5 @@ Enable JavaScript:
 
 
 
-### Materiaal: 
-
-* [what-is-graphql](https://www.contentful.com/blog/what-is-graphql/)
-* [query-complexity-limits](https://www.contentful.com/developers/docs/references/graphql/#/introduction/query-complexity-limits)
-* [graphql-playground](https://www.contentful.com/marketplace/app/graphql-playground/)
 
 
