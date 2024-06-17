@@ -99,6 +99,49 @@ Ondanks veel stress met dit project heb je toch doorgezet. Als je ergens tegenaa
 
 ## Toegankelijkheid. 
 
+### Toegankelijkheid verbeteringen.
+
+- De article elementen zijn vervangen door ul en li elementen voor een semantisch correctere weergave van een lijst.
+- een tabIndex="0" toegevoegd om de cards focusbaar te maken met toetsenbordnavigatie.
+- aria-label aan de index span om duidelijker te maken dat het om een stapnummer gaat.
+
+<img width="895" alt="Screenshot 2024-06-04 at 22 12 29" src="https://github.com/fdnd-agency/wogo/assets/106346778/e89015c4-0536-452b-a53e-4b2bd40eb030">
+
+
+**TODO:**
+Wanneer een asset wordt toegevoegd in Contentful, wordt deze bij elke kaart weergegeven in plaats van alleen bij de specifieke kaart waarvoor deze bedoeld is? Ik gebruik precies dezelfde data van de card voor de carousel en hier gebeurt het niet? 
+
+Query: 
+
+```
+image {
+... on Asset {
+    url
+    title
+   }
+ }
+```
+
+## Images
+
+Old
+<img width="200" alt="Screenshot 2024-06-04 at 21 23 43" src="https://github.com/fdnd-agency/wogo/assets/106346778/b32094fb-f3e8-4208-be79-20fc287638f5">
+
+New
+<img width="200" alt="Screenshot 2024-06-04 at 21 25 29" src="https://github.com/fdnd-agency/wogo/assets/106346778/2f0268dc-510d-40fb-9368-b2db2c48d0ed">
+
+<img width="200" alt="Screenshot 2024-06-04 at 21 25 45" src="https://github.com/fdnd-agency/wogo/assets/106346778/6aeb536b-b4c9-45a5-ba43-6665ffa734fc">
+
+Mobile: 
+<img width="200" alt="Screenshot 2024-06-04 at 21 25 45" src="https://github.com/fdnd-agency/wogo/assets/106346778/1c89f04c-662c-479e-8de2-8a01ab643615">
+
+## How to review
+
+Is dit een goede beschrijving voor het aria-label voor de screenreader: "Phone screen displaying the booking process for a walk"? Ik vind dit beter dan "books a walk" als aria-label omdat de screenreader dan niet duidelijk maakt dat het om een afbeelding gaat.
+
+<img width="200" alt="Screenshot 2024-06-04 at 21 10 22" src="https://github.com/fdnd-agency/wogo/assets/106346778/cc80ffd3-a495-43fd-8c11-85fd2c5310e5">
+
+
 ### Website is tabbar en navigatie kan ook gesloten worden met de tabbar. 
 
 <img width="300" alt="Screenshot 2024-06-17 at 10 23 17" src="https://github.com/mcphendriks/wogo/assets/106346778/6796bfaf-f8a3-4787-b3f6-c535e1127813">
