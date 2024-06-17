@@ -99,6 +99,19 @@ Ondanks veel stress met dit project heb je toch doorgezet. Als je ergens tegenaa
 
 ## Toegankelijkheid. 
 
+### Website is tabbar en navigatie kan ook gesloten worden met de tabbar. 
+
+<img width="300" alt="Screenshot 2024-06-17 at 10 23 17" src="https://github.com/mcphendriks/wogo/assets/106346778/6796bfaf-f8a3-4787-b3f6-c535e1127813">
+
+Ik heb focus-within gebruikt om het hamburger menu te sluiten en te openen. 
+
+
+De tekst wordt voorgelezen in de screenreader. 
+
+<img width="200" alt="Screenshot 2024-06-17 at 10 28 11" src="https://github.com/mcphendriks/wogo/assets/106346778/7e073e6f-e558-47b1-9c6e-6f64fd0811d5">
+
+<img width="474" alt="Screenshot 2024-06-17 at 10 30 05" src="https://github.com/mcphendriks/wogo/assets/106346778/21da84a3-6f51-4cb9-bcb6-ad64e20fd05f">
+
 
 ## Performance verbeteringen. 
 
