@@ -115,6 +115,20 @@ De tekst wordt voorgelezen in de screenreader.
 
 ## Performance verbeteringen. 
 
+Ik heb een poster attribuut toegevoegd aan het video element om de presentatie probleem om te lossen(in overleg met Krijn)  doordat een afbeelding snel wordt weergegeven, wordt laadtijd vermindert.
+
+Daarnaast heb ik het video bestand verkleind van:
+
+Original Size: 128,781,190 bytes (128.8 MB on disk)
+New Size: 5,631,938 bytes (5.6 MB on disk)
+
+## Images
+
+Het probleem was dat er eerst 5 hero-sectie items waren, maar nu worden er nog maar 2 weergegeven, en zelfs dit is nog niet perfect. Ik weet niet precies hoe ik dit probleem moet oplossen. Ik heb ook een animatie op de ```<h1>``` die later inlaadt. Misschien kan dit problemen veroorzaken voor de Largest Contentful Paint (LCP)?(Animatie is gebouwd met CSS)
+
+<img width="758" alt="Screenshot 2024-06-04 at 22 46 13" src="https://github.com/fdnd-agency/wogo/assets/106346778/6241c805-e47d-42b7-b3f1-95dd66ab022c">
+
+
 
 
 
