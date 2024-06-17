@@ -239,10 +239,22 @@ Voor het WOGO-project heb ik een carousel gebouwd die goed werkt op alle apparat
 <img width="400" src="https://github.com/mcphendriks/wogo/assets/106346778/4bd21851-a232-45fd-9793-e5803db219bc">
 
 
-
-### Overleg met Trisjan
-
 ### Pull-request
+
+Bug indicators: Bij het klikken op een indicator in de carrousel verplaatsen de indicatoren zich niet naar de geselecteerde slide.
+
+Inspo @Zenit @Krijn
+
+disable JavaScript:
+- buttons vallen weg
+- hint gebruiken voor naar rechts scrollen
+<img width="500" alt="Screenshot 2024-06-12 at 15 48 25" src="https://github.com/fdnd-agency/wogo/assets/106346778/850862dc-590d-413f-8a80-94ce965c675c">
+
+Enable JavaScript:
+- buttons en indicators zichtbaar
+<img width="600" alt="Screenshot 2024-06-12 at 15 47 58" src="https://github.com/fdnd-agency/wogo/assets/106346778/94713165-4d11-4f96-9819-da9e703f4c3a">
+
+
 
 ### Materiaal: 
 
