@@ -103,6 +103,17 @@ Ik heb in mijn nieuw design de hero weg gehaald en de achtergrondvideo ook verwi
 Op de oude pagina merkte ik vooral dat de hierarchie niet klopte en dat de kaart te veel informatie bevatte in een kleine ruimte, daarnaast was het ook niet super leesbaar door de font-weight en het contrast.
 In het nieuwe design heb ik de kaarten een image gegeven als achtergrond, je zult je vast afvragen: "Hoe is dit leesbaar met lichte images als je witte tekst gebruikt?". Ik heb een donkere overlay gezet op de image zodat de lichte tekst altijd leesbaar is vanwege de donkere overlay. Ook heb ik de randen wat ronder gemaakt ipv een hoekig zoals het oude kaartje. Een rondere rand is moderner en dat geeft de website het gevoel dat het modern is. Ik heb de button "Book now" gevuld met kleur en de "info" button leeg gemaakt. Dit heb ik gedaan omdat je de focus wilt zetten op het boeken van een ticket. Dit noemt men ook wel de "primary action", dit is een theorie die ik geleerd heb bij CMD. Daarnaast heb ik de description weg gelaten in het kaartje, dit heb ik gedaan omdat dit informatie is die je wilt lezen op de detailpage van de ticket. Dit kan je dus zien door op de info button te drukken. Dit maakt de kaart ook wat rustiger.
 
+### CMD principes die ik heb gebruikt
+Ik heb bij het meelopen van CMD mijn design skills verder ontwikkeld. Dit kwam goed van pas bij de ontwerp fase van dit project. Ik heb de volgende principes toegepast bij het desigen:
+- **Primary action**: 
+Dit houdt in dat je de actie die je wilt dat de gebruiker maakt, makkelijker en duidelijk maakt. Bij het card design is de "book now" button de primary action want je wilt als bedrijf zijnde de ticket verkopen. Ik heb dus gebruik gemaakt van een button die opgevuld is ten opzichte van de "info" button die leeg is van binnen. Dit heb ik gedaan zodat de book now button meer opvalt.
+- **Appearance follows behaviour**:
+Dit houdt in dat je de actie van een knop duidelijk maakt doormiddel van een tekst of image. De tekst van de button van het boeken van de de ticket is kort en krachtig. Het spreekt verteld duidelijk wat er gaat gebeuren als je erop drukt.
+- **Contrast**:
+Dit houdt in dat de kleur van de voorgrond en achtergrond genoeg verschillen in lichte en donkere kleur. Op de achtergrond van de tickets heb ik een afbeelding gebruikt om dit visueel aantrekkelijk te maken. Maar de tekst moet wel leesbaar blijven. Ik heb dus gebruik gemaakt van een donkere overlay op de afbeelding zodat de tekst altijd leesbaar blijft omdat de kleur van de tekst licht is.
+- **Consistency matters**:
+Dit houdt in dat er consistentie zit in elementen die het zelfde doen. Alle tickets hebben dezelfde design met dezelfde buttons en fonts (sizes). Dit zorgt voor consistentie aangezien de tickets allemaal hetzelfde doel hebben. 
+
 <img src="https://github.com/mcphendriks/wogo/assets/74552944/31d75392-bff1-4fe9-9612-7ace7e33a339" width=70%>
  
 Daarna heb ik nog feedback gekregen van Berat en dat zijn de volgende punten hieronder:
